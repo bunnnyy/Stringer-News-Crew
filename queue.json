@@ -246,10 +246,10 @@
       "title": "Make the scene readable: thinner fog, more ambient light, less camcorder grain",
       "spec": "specs/p1-readability.md",
       "assigned": "Stringer · Build",
-      "merged": false,
+      "merged": true,
       "passes": false,
       "commit": null,
-      "notes": "Gap from three merge reports (street-block fog, walk silhouette, viewfinder too dark/grainy). Tuning only.",
+      "notes": "Gap from three merge reports (street-block fog, walk silhouette, viewfinder too dark/grainy). Tuning only. Merged 2026-12-13: ambient 0.20, fog 0.025, noiseMax 0.175. Dead-light corner stays dark through the viewfinder until lit: Manager chose option C (leave it; lighting the victim is the staging). Options A (post exposure 0) / B (ambient 0.30) kept for the gate.",
       "files_checked": null
     },
     {
