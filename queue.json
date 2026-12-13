@@ -224,18 +224,32 @@
       "batch": 1,
       "areas": [
         "staging",
-        "project",
+        "project"
+      ],
+      "title": "Lit flares really light the victim and props near them",
+      "spec": "specs/p1-flare-light.md",
+      "assigned": "Stringer · Build",
+      "merged": true,
+      "passes": false,
+      "commit": null,
+      "notes": "Gap from p1-victim-props merge: the dead-light corner stays black with flares lit. Uses the spare 4th real light (cop car has none). Merged 2026-12-13: EditMode 9/9, exactly 4 real lights; before/after shows the victim lit. Readability pass split out to p1-readability.",
+      "files_checked": null
+    },
+    {
+      "id": "p1-readability",
+      "batch": 1,
+      "areas": [
         "world",
         "render",
         "recording"
       ],
-      "title": "Lit flares light the victim and props; scene made readable (lighter fog, more ambient, less grain)",
-      "spec": "specs/p1-flare-light.md",
+      "title": "Make the scene readable: thinner fog, more ambient light, less camcorder grain",
+      "spec": "specs/p1-readability.md",
       "assigned": "Stringer · Build",
       "merged": false,
       "passes": false,
       "commit": null,
-      "notes": "Gap from p1-victim-props merge: the dead-light corner stays black with flares lit. Uses the spare 4th real light (cop car has none).",
+      "notes": "Gap from three merge reports (street-block fog, walk silhouette, viewfinder too dark/grainy). Tuning only.",
       "files_checked": null
     },
     {
