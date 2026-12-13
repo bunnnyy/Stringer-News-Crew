@@ -405,10 +405,10 @@
       "title": "Grab dot painted on the surface; lift from that point (replaces the outline)",
       "spec": "specs/p2-grab-dot.md",
       "assigned": "Stringer · Build",
-      "merged": false,
+      "merged": true,
       "passes": false,
       "commit": null,
-      "notes": "Director pick \"A - Dot on the surface\"; follow-up from p2-first-person.",
+      "notes": "Director pick \"A - Dot on the surface\"; follow-up from p2-first-person. Merged 2026-12-13 (done inside the p2-first-person change): pooled 5 cm surface dot, AddForceAtPosition at the grabbed point, label spaces; EditMode 21/21, PlayMode 6/6.",
       "files_checked": null
     },
     {
@@ -440,7 +440,7 @@
       ],
       "title": "Shoulder bag hotbar: pick, place with a preview, H to drop",
       "spec": "specs/p2-bag-hotbar.md",
-      "assigned": null,
+      "assigned": "Stringer · Build",
       "merged": false,
       "passes": false,
       "commit": null,
