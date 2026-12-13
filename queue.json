@@ -295,7 +295,8 @@
       "areas": [
         "debug",
         "shared",
-        "project"
+        "project",
+        "tools"
       ],
       "title": "Frame-time overlay (F3), a perf log in builds, and one speed test",
       "spec": "specs/p1-perf-probe.md",
@@ -303,7 +304,7 @@
       "merged": false,
       "passes": false,
       "commit": null,
-      "notes": "User: 'Yes please' to adding speed tests and a frame-time log; 'dont overtest/overcheck stuff please, Goal is to get the game going'. One speed test only, full suite only.",
+      "notes": "User: 'Yes please' to adding speed tests and a frame-time log; 'dont overtest/overcheck stuff please, Goal is to get the game going'. One speed test only, full suite only. Scope: 1-5 accepted; 6 change: rename company Stringer / product Stringer News Crew; headless preview build must not repoint the desktop shortcut.",
       "files_checked": null
     },
     {
