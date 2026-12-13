@@ -569,10 +569,10 @@
       "title": "Staging pays off: pop-ups, bigger prop values, three combos, deadpan hints",
       "spec": "specs/p2-staging-payoffs.md",
       "assigned": "Stringer · Build",
-      "merged": false,
+      "merged": true,
       "passes": false,
       "commit": null,
-      "notes": "Prototype 1 revision. Director: \"Yes, queue them\" (2026-12-13). Scope: all 9 accepted. Test-change approval: GradingRulesTests.ContinuityAndCombo broken-case score x1.5 and flags FactCheck|Combo, comment updated (spec lowers Family Tragedy to car seat + 1 other family prop).",
+      "notes": "Prototype 1 revision. Director: \"Yes, queue them\" (2026-12-13). Scope: all 9 accepted. Test-change approval: GradingRulesTests.ContinuityAndCombo broken-case score x1.5 and flags FactCheck|Combo, comment updated (spec lowers Family Tragedy to car seat + 1 other family prop). Merged 2026-12-13 once the approved ContinuityAndCombo line is applied (EditMode 23/24 before, the only failure is that approved change). Dark-victim hint also needs the player within 12 m (accepted). PlayerTuning asset bob 0.005/0.2 confirmed.",
       "files_checked": null
     },
     {
@@ -584,7 +584,7 @@
       ],
       "title": "Clip tiles, SAVED / TOO SHORT messages, slow clip letter and smooth NOW bar",
       "spec": "specs/p2-clip-hud.md",
-      "assigned": null,
+      "assigned": "Stringer · Build",
       "merged": false,
       "passes": false,
       "commit": null,
