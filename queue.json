@@ -380,15 +380,18 @@
         "staging",
         "ui",
         "shared",
-        "project"
+        "project",
+        "cops",
+        "render",
+        "debug"
       ],
       "title": "First person: camcorder to the eye, aim dot only on grabbables, calmer head bob",
       "spec": "specs/p2-first-person.md",
-      "assigned": null,
+      "assigned": "Stringer · Build",
       "merged": false,
       "passes": false,
       "commit": null,
-      "notes": "Prototype 1 revision. Director: \"Yes, queue them\" (2026-12-13).",
+      "notes": "Prototype 1 revision. Director: \"Yes, queue them\" (2026-12-13). Scope: 1-6 accepted; cops/render/debug added (OrbitCamera.Snap callers). Test-change approval: HitchReproTest OrbitCamera.Snap() -> FirstPersonCamera.Snap() (orbit camera removed by spec; same purpose).",
       "files_checked": null
     },
     {
