@@ -463,11 +463,11 @@
       "title": "The car trunk holds everything you own; drag what you want into the bag",
       "spec": "specs/p2-trunk-loadout.md",
       "assigned": "Stringer · Build",
-      "merged": false,
+      "merged": true,
       "passes": false,
       "commit": null,
-      "notes": "Prototype 1 revision. Director: \"Yes, queue them\" (2026-12-13). Scope: all 7 accepted (stack moves, new CameraLight/CamcorderTape items, owned props start hidden, trunk outline as in the picked mockup).",
-      "files_checked": "Lite mode: one builder, sequential on the same tree. p2-bag-hotbar is built and only waiting for its full-suite run; the trunk builds on top of it and merges after it."
+      "notes": "Prototype 1 revision. Director: \"Yes, queue them\" (2026-12-13). Scope: all 7 accepted (stack moves, new CameraLight/CamcorderTape items, owned props start hidden, trunk outline as in the picked mockup). Merged 2026-12-13: EditMode 21/21, PlayMode 8/8, HitchRepro 0 frames > 33.3 ms. Dropped flares light; light-stand icon fixed. Extra: car back is an open tub with lid, tail lights, lamp.",
+      "files_checked": null
     },
     {
       "id": "p2-lights",
