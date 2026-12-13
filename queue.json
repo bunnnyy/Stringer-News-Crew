@@ -172,7 +172,8 @@
       "batch": 1,
       "areas": [
         "staging",
-        "shared"
+        "shared",
+        "project"
       ],
       "title": "A ragdoll crash victim and eight props to stage the scene with",
       "spec": "specs/p1-victim-props.md",
@@ -204,7 +205,8 @@
       "areas": [
         "recording",
         "ui",
-        "shared"
+        "shared",
+        "project"
       ],
       "title": "Raise the camcorder, record, and watch a live grade meter in the viewfinder",
       "spec": "specs/p1-viewfinder.md",
@@ -222,7 +224,8 @@
         "cops",
         "rules",
         "ui",
-        "shared"
+        "shared",
+        "project"
       ],
       "title": "A cop shows up after about a minute; get seen staging and your Heat rises",
       "spec": "specs/p1-cop-heat.md",
@@ -238,7 +241,8 @@
       "batch": 1,
       "areas": [
         "debug",
-        "shared"
+        "shared",
+        "project"
       ],
       "title": "Frame-time overlay (F3), a perf log in builds, and one speed test",
       "spec": "specs/p1-perf-probe.md",
@@ -254,7 +258,8 @@
       "batch": 1,
       "areas": [
         "ui",
-        "shared"
+        "shared",
+        "project"
       ],
       "title": "One take from arrival to the grade breakdown, then restart",
       "spec": "specs/p1-take-loop.md",
