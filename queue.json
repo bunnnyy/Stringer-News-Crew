@@ -370,6 +370,138 @@
       "commit": null,
       "notes": "Director chose \"Show me pictures first\" for the look. Throwaway renders; holds world/render only after bug-p1-hitches merges.",
       "files_checked": "Writes only a new throwaway editor script (Render/Editor/LookOptionsShots.cs) and mockups/look-options/*; changes no file bug-p1-hitches touches (RenderTuning, PixelRenderController, PerfProbe, physics). Merges after bug-p1-hitches."
+    },
+    {
+      "id": "p2-first-person",
+      "batch": 2,
+      "areas": [
+        "player",
+        "recording",
+        "staging",
+        "ui",
+        "shared",
+        "project"
+      ],
+      "title": "First person: camcorder to the eye, aim dot only on grabbables, calmer head bob",
+      "spec": "specs/p2-first-person.md",
+      "assigned": null,
+      "merged": false,
+      "passes": false,
+      "commit": null,
+      "notes": "Prototype 1 revision. Director: \"Yes, queue them\" (2026-12-13).",
+      "files_checked": null
+    },
+    {
+      "id": "p2-bag-hotbar",
+      "batch": 2,
+      "areas": [
+        "staging",
+        "player",
+        "ui",
+        "shared",
+        "project"
+      ],
+      "title": "Shoulder bag hotbar: pick, place with a preview, H to drop",
+      "spec": "specs/p2-bag-hotbar.md",
+      "assigned": null,
+      "merged": false,
+      "passes": false,
+      "commit": null,
+      "notes": "Prototype 1 revision. Director: \"Yes, queue them\" (2026-12-13).",
+      "files_checked": null
+    },
+    {
+      "id": "p2-trunk-loadout",
+      "batch": 2,
+      "areas": [
+        "staging",
+        "world",
+        "ui",
+        "shared",
+        "project"
+      ],
+      "title": "The car trunk holds everything you own; drag what you want into the bag",
+      "spec": "specs/p2-trunk-loadout.md",
+      "assigned": null,
+      "merged": false,
+      "passes": false,
+      "commit": null,
+      "notes": "Prototype 1 revision. Director: \"Yes, queue them\" (2026-12-13).",
+      "files_checked": null
+    },
+    {
+      "id": "p2-lights",
+      "batch": 2,
+      "areas": [
+        "staging",
+        "world",
+        "render",
+        "recording",
+        "shared",
+        "project"
+      ],
+      "title": "Head torch, camera light and placeable light stands",
+      "spec": "specs/p2-lights.md",
+      "assigned": null,
+      "merged": false,
+      "passes": false,
+      "commit": null,
+      "notes": "Prototype 1 revision. Director: \"Yes, queue them\" (2026-12-13).",
+      "files_checked": null
+    },
+    {
+      "id": "p2-free-items",
+      "batch": 2,
+      "areas": [
+        "staging",
+        "world",
+        "rules",
+        "cops",
+        "shared",
+        "project"
+      ],
+      "title": "Pour fuel anywhere, light it, fire spreads along it",
+      "spec": "specs/p2-free-items.md",
+      "assigned": null,
+      "merged": false,
+      "passes": false,
+      "commit": null,
+      "notes": "Prototype 1 revision. Director: \"Yes, queue them\" (2026-12-13).",
+      "files_checked": null
+    },
+    {
+      "id": "p2-staging-payoffs",
+      "batch": 2,
+      "areas": [
+        "rules",
+        "recording",
+        "ui",
+        "shared"
+      ],
+      "title": "Staging pays off: pop-ups, bigger prop values, three combos, deadpan hints",
+      "spec": "specs/p2-staging-payoffs.md",
+      "assigned": null,
+      "merged": false,
+      "passes": false,
+      "commit": null,
+      "notes": "Prototype 1 revision. Director: \"Yes, queue them\" (2026-12-13).",
+      "files_checked": null
+    },
+    {
+      "id": "p2-clip-hud",
+      "batch": 2,
+      "areas": [
+        "recording",
+        "ui"
+      ],
+      "title": "Clip tiles, SAVED / TOO SHORT messages, slow clip letter and smooth NOW bar",
+      "spec": "specs/p2-clip-hud.md",
+      "assigned": null,
+      "merged": false,
+      "passes": false,
+      "commit": null,
+      "notes": "Prototype 1 revision. Director: \"Yes, queue them\" (2026-12-13).",
+      "files_checked": null
     }
   ]
 }
