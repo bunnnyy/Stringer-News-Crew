@@ -404,7 +404,7 @@
       ],
       "title": "Grab dot painted on the surface; lift from that point (replaces the outline)",
       "spec": "specs/p2-grab-dot.md",
-      "assigned": null,
+      "assigned": "Stringer · Build",
       "merged": false,
       "passes": false,
       "commit": null,
@@ -421,11 +421,11 @@
       ],
       "title": "Use the picked look: milder pixels with reduced, dithered colours",
       "spec": "specs/p2-look-b.md",
-      "assigned": null,
-      "merged": false,
+      "assigned": "Stringer · Build",
+      "merged": true,
       "passes": false,
       "commit": null,
-      "notes": "Director: \"Lets go B reduced colours for now\". Dither instead of hard steps is a Manager call (avoids road bands).",
+      "notes": "Director: \"Lets go B reduced colours for now\". Dither instead of hard steps is a Manager call (avoids road bands). Merged 2026-12-13: pixel 2, 24 levels with 4x4 Bayer dither, camcorder noise halved; pair OK.",
       "files_checked": null
     },
     {
