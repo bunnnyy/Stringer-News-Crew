@@ -124,6 +124,13 @@
         "Game/Assets/Prototype1/News/**",
         "Game/Assets/Prototype1/News.meta"
       ]
+    },
+    "loop": {
+      "desc": "The whole night loop: city grid, driving, scanner, delivery, payday, upgrades, save",
+      "paths": [
+        "Game/Assets/Loop/**",
+        "Game/Assets/Loop.meta"
+      ]
     }
   },
   "items": [
@@ -674,6 +681,34 @@
       "passes": false,
       "commit": null,
       "notes": "Director pick \"Just B (Recommended)\"; earlier \"queue it all yeah\". Scope: all 10 accepted (lie = false claims + contradicted tags + hidden true items moved >1 m and never seen; live risk follows the read-out; bottle owned in the trunk). Category display-name fix (HUMAN INTEREST) rides here. Bagged story props return next take: confirmed.",
+      "files_checked": null
+    },
+    {
+      "id": "loop-skeleton",
+      "batch": 4,
+      "areas": [
+        "loop",
+        "staging",
+        "world",
+        "player",
+        "recording",
+        "cops",
+        "news",
+        "ui",
+        "rules",
+        "shared",
+        "project",
+        "debug",
+        "render",
+        "rival"
+      ],
+      "title": "The whole game loop, rough: garage, scanner, drive, scene, deliver by 6 AM, payday, upgrades",
+      "spec": "specs/loop-skeleton.md",
+      "assigned": null,
+      "merged": false,
+      "passes": false,
+      "commit": null,
+      "notes": "Director: \"Can u super quickly just make the whole game loop. Super duper as quick as u can.\" Speed over polish; takes the next slot after p3-true-story; the rest of batch 3 waits.",
       "files_checked": null
     },
     {

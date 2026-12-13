@@ -6,7 +6,7 @@
    own for 3-5 minutes, with a cop on the way?
    Gate: the director plays 3+ takes and answers yes / no / what's missing. Findings go to
    design/concept.md "Prototype findings".
-2. **Prototype 2 - Drive, scanner, 6 AM loop** (single-player, greybox, batch 2).
+2. **Prototype 2 - Drive, scanner, 6 AM loop** (single-player, greybox; pulled forward as `loop-skeleton`, rough).
    Question: does listening, deciding and racing to scenes across one night carry a session?
    Gate: one full night (8 PM-6 AM, ~20-25 min) is played start to finish and the director wants
    another.
