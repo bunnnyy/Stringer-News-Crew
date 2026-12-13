@@ -478,15 +478,17 @@
         "render",
         "recording",
         "shared",
-        "project"
+        "project",
+        "debug",
+        "player"
       ],
       "title": "Head torch, camera light and placeable light stands",
       "spec": "specs/p2-lights.md",
-      "assigned": null,
+      "assigned": "Stringer · Build",
       "merged": false,
       "passes": false,
       "commit": null,
-      "notes": "Prototype 1 revision. Director: \"Yes, queue them\" (2026-12-13).",
+      "notes": "Prototype 1 revision. Director: \"Yes, queue them\" (2026-12-13). Scope: all 8 accepted. Test-change approval: P1CrashSceneTests light cap 4 -> 8 (method renamed AtMostEightRealLights...), per the spec decision.",
       "files_checked": null
     },
     {
