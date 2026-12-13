@@ -155,7 +155,8 @@
       "areas": [
         "staging",
         "shared",
-        "project"
+        "project",
+        "player"
       ],
       "title": "Grab and drag things (heavy things are slow), and gaffer-tape them in place",
       "spec": "specs/p1-grab-tape.md",
@@ -163,7 +164,7 @@
       "merged": false,
       "passes": false,
       "commit": null,
-      "notes": "Prototype 1. Also adds Stringer.EditorTools.BuildAll.P1 (one-call rebuild chain), hence project area.",
+      "notes": "Prototype 1. Also adds Stringer.EditorTools.BuildAll.P1 (one-call rebuild chain), hence project area. Scope: all 8 accepted; hold point from chest along camera aim; player area added (P1StagingBuilder edits the Player prefab).",
       "files_checked": null
     },
     {
