@@ -46,6 +46,19 @@
   function draw(cv) {
     const st = {}; const raw = STYLES[cv.dataset.style || 'painted'];
     for (const k in raw) st[k] = typeof raw[k] === 'string' && raw[k][0] === '#' ? hx(raw[k]) : Array.isArray(raw[k]) && typeof raw[k][0] === 'string' ? raw[k].map(hx) : raw[k];
+    // district variants: data-district = poor|mid|rich|industrial, data-dmode = upkeep|kit|light
+    const dist = cv.dataset.district || 'mid', dmode = cv.dataset.dmode || 'upkeep';
+    const D = { g: 1, trash: 6, tags: true, fe: true, lit: 0.35, wall: 'brick', planters: false, lampC: [1, 0.6, 0.24], lampI: 2.6, lampGlow: [255, 170, 70], amb: 1, flood: false, tower: true };
+    const T = { upkeep: { poor: { g: 1.7, trash: 12, lit: 0.22, lampI: 0, amb: 0.85 }, rich: { g: 0.2, trash: 0, tags: false, fe: false, lit: 0.55, planters: true, lampC: [1, 0.85, 0.6], lampGlow: [255, 226, 180], brickLight: true, awn: true },
+        industrial: { g: 1.3, trash: 3, fe: false, lit: 0.06, wall: 'metal', flood: true, tower: false } },
+      kit: { poor: { g: 1.3, trash: 9 }, mid: { wall: 'brownstone', g: 0.8, trash: 3, fe: false }, rich: { wall: 'stucco', g: 0.2, trash: 0, tags: false, fe: false, lit: 0.55, planters: true, awn: true, tower: false },
+        industrial: { wall: 'metal', g: 1.3, trash: 3, fe: false, lit: 0.06, flood: true, tower: false } },
+      light: { poor: { lampC: [0.55, 0.95, 0.75], lampI: 1.3, lampGlow: [150, 240, 190], amb: 0.7, lit: 0.18 }, rich: { lampC: [1, 0.97, 0.9], lampI: 3.4, lampGlow: [255, 250, 235], amb: 1.3, lit: 0.6, uplights: true },
+        industrial: { lampC: [1, 0.72, 0.28], lampI: 2.2, amb: 0.8, lit: 0.05, flood: true } } };
+    Object.assign(D, (T[dmode] || {})[dist] || {});
+    if (cv.dataset.district) { st.amb = st.amb.map((v) => v * D.amb);
+      if (D.brickLight) st.brick = st.brick.map((c) => mix(c, [200, 150, 120], 0.25));
+      if (D.awn) st.awn = [hx('#6a2434'), hx('#e6e0d2')]; if (dist === 'rich') st.car = hx('#2a3a5e'); }
     cv.width = W; cv.height = H;
     const col = new Float32Array(W * H * 3), dep = new Float32Array(W * H).fill(-1e9), alb = new Float32Array(W * H * 3), lamp = new Float32Array(W * H * 3), glw = new Float32Array(W * H * 3), em = new Uint8Array(W * H), fid = new Int32Array(W * H).fill(-1); let nid = 0;
     // background: night gradient
@@ -54,10 +67,12 @@
     const S = (x, y, z) => [OX + (x - z) * A, OY + (x + z) * A / 2 - y * B];
     const DZ = A / B;
     const lights = [
-      { p: [6.1, 5.9, 5.2], c: [1, 0.6, 0.24], i: 2.6, r: 8 }, { p: [15.2, 1.4, 1.9], c: [0.72, 0.98, 0.85], i: 1.5, r: 4.5 },
+      { p: [6.1, 5.9, 5.2], c: D.lampC, i: D.lampI, r: 8 }, { p: [15.2, 1.4, 1.9], c: [0.72, 0.98, 0.85], i: 1.5, r: 4.5 },
       { p: [5.4, 0.35, 11.2], c: [1, 0.22, 0.12], i: 2.2, r: 3.6 }, { p: [11, 0.7, 4.2], c: [1, 0.95, 0.8], i: 1.0, r: 2.6 },
       { p: [3.4, 4.3, 1.5], c: [1, 0.7, 0.35], i: 0.6, r: 2 }, { p: [8.6, 7.3, 1.5], c: [1, 0.7, 0.35], i: 0.6, r: 2 },
       { p: [1.6, 4.4, 11.6], c: [0.45, 0.6, 1], i: 0.5, r: 2 } ];
+    if (D.flood) lights.push({ p: [17, 7, 2.2], c: [1, 0.98, 0.92], i: 3.2, r: 10 });
+    if (D.uplights) lights.push({ p: [9, 0.6, 3.4], c: [1, 0.95, 0.85], i: 1.4, r: 4 }, { p: [3.4, 0.6, 9], c: [1, 0.95, 0.85], i: 1.4, r: 4 });
     const light = (P, n) => { let r = 0, g = 0, b = 0;
       const sh = n[1] > 0.5 ? 1 : n[0] > 0.5 ? 0.82 : 0.64;
       for (const L of lights) { const dx = L.p[0] - P[0], dy = L.p[1] - P[1], dz = L.p[2] - P[2], d = Math.hypot(dx, dy, dz);
@@ -119,9 +134,17 @@
       const cc = Math.floor((u + off) / bw), fu = u + off - cc * bw, fv = v - row * bh;
       if (fu < 0.09 || fv < 0.09) return mortar; let c = pal[Math.floor(hash(row, cc) * 4)];
       if (fv > bh - 0.1) c = mix(c, st.hl, pal === st.brick ? 0.45 : 0.25); else if (fu < 0.2) c = mul(c, 0.86);
-      if (v < 1.3) c = mix(c, st.soot, (1 - v / 1.3) * 0.55);
-      const n = noise(u * 0.7, v * 0.7); if (n > 0.7) c = mix(c, st.grime, Math.min(0.7, (n - 0.7) * 3.2));
-      if (noise(u * 1.9 + 9, v * 0.4) > 0.78) c = mix(c, st.soot, 0.45); return c; };
+      if (v < 1.3) c = mix(c, st.soot, Math.min(0.9, (1 - v / 1.3) * 0.55 * D.g));
+      const gt = 0.7 + (1 - D.g) * 0.22, n = noise(u * 0.7, v * 0.7); if (n > gt) c = mix(c, st.grime, Math.min(0.7, (n - gt) * 3.2 * D.g));
+      if (noise(u * 1.9 + 9, v * 0.4) > 0.78 + (1 - D.g) * 0.2) c = mix(c, st.soot, 0.45 * D.g); return c; };
+    const ramp = (a) => a.map(hx), BS = ramp(['#8a6250', '#966c58', '#a27862', '#ae846c']), ST = ramp(['#b8ad98', '#c4b8a2', '#ccc0aa', '#d6cab4']), MT = ramp(['#3e3a3c', '#4a4648', '#5a5658', '#6a6466']);
+    const wallA = (u, v) => { if (D.wall === 'brownstone') { const bw = 1.8, bh = 0.6, row = Math.floor(v / bh), off = row % 2 ? bw / 2 : 0, cc = Math.floor((u + off) / bw), fu = u + off - cc * bw, fv = v - row * bh;
+        if (Math.abs(v % 3 - 2.9) < 0.12) return mix(st.stone, [255, 255, 255], 0.1); if (fu < 0.06 || fv < 0.06) return mul(BS[0], 0.8);
+        let c = BS[Math.floor(hash(row, cc) * 4)]; if (fv > bh - 0.08) c = mix(c, st.hl, 0.3); if (v < 1.3) c = mix(c, st.soot, (1 - v / 1.3) * 0.4 * D.g); return c; }
+      if (D.wall === 'stucco') { let c = ST[Math.floor(noise(u * 1.5, v * 1.5) * 3.99)]; if (Math.abs(v % 3 - 2.95) < 0.08 || Math.abs(u % 4) < 0.05) c = mul(c, 0.86); if (v < 0.6) c = mix(c, st.soot, (1 - v / 0.6) * 0.3 * D.g); return c; }
+      if (D.wall === 'metal') { let c = MT[Math.floor(u * 4) % 2 ? 1 : 2]; if (Math.floor(u * 4) % 2 && (u * 4) % 1 < 0.2) c = MT[3]; const r = noise(u * 1.2, v * 1.2); if (r > 0.62) c = mix(c, st.rust, Math.min(0.8, (r - 0.62) * 3));
+        if (v < 1.3) c = mix(c, st.soot, (1 - v / 1.3) * 0.5); return c; }
+      return brick(u, v, st.brick, st.mortar); };
     const windowTex = (u, v, wu, wv, kind) => { // wu, wv = window-local metres (0..1.1, 0..1.6)
       if (wu < 0.08 || wu > 1.02 || wv < 0.08 || wv > 1.52) return st.stone;
       if (kind === 3 && wv < 0.55 && wu > 0.2 && wu < 0.9) return (Math.floor(wv * 10) % 2 ? mul(st.conc[0], 0.9) : st.conc[2]); // AC unit
@@ -139,21 +162,21 @@
       if (u > 9 && u < 10.3 && v < 2.4) return v > 1.5 && u > 9.3 && u < 10 ? [...mul(st.lit, 0.5), 1] : mul(st.wood, 0.6);
       for (const [fv, fl] of [[3.7, 0], [6.7, 1]]) { const wv = v - fv;
         for (let k = 0; k < 7; k++) { const wu = u - (0.8 + k * 2.6); if (u > 11 && fl === 0 && k > 3 && k < 7 && false) continue;
-          if (wu >= 0 && wu <= 1.1) { if (wv >= 0 && wv <= 1.6) { const r = hash(k, fl); return windowTex(u, v, wu, wv, r < 0.35 ? 0 : r < 0.45 ? 1 : r < 0.62 ? 3 : 2); }
+          if (wu >= 0 && wu <= 1.1) { if (wv >= 0 && wv <= 1.6) { const r = hash(k, fl); return windowTex(u, v, wu, wv, r < D.lit ? 0 : r < D.lit + 0.1 ? 1 : r < D.lit + 0.27 && D.wall !== 'stucco' ? 3 : 2); }
             if (wv > 1.6 && wv < 1.85) return st.stone;
             if (wv < 0 && wv > -1.3 && hash(Math.floor(wu * 9), k) > 0.55) return mix(brick(u, v, st.brick, st.mortar), st.soot, 0.55 + wv * 0.3); } } }
-      return brick(u, v, st.brick, st.mortar); };
+      return wallA(u, v); };
     const facadeB = (u, v) => { // the older painted wall on the left: ghost ad, tagged shutter, stoop door
-      if (u > 2.5 && u < 9.5 && v > 3.6 && v < 5.9) { const gu = u - 2.5, gv = v - 3.6;
+      if (D.tags && u > 2.5 && u < 9.5 && v > 3.6 && v < 5.9) { const gu = u - 2.5, gv = v - 3.6;
         if (noise(u * 2, v * 2) > 0.62) return brick(u, v, st.brickB, st.mortarB);
         const letter = gv > 0.6 && gv < 1.7 && Math.floor(gu * 2.2) % 3 !== 2 && hash(Math.floor(gu * 2.2), Math.floor(gv * 3)) > 0.3;
         return letter ? mix(st.curtain, st.ghost, 0.35) : mix(st.ghost, brick(u, v, st.brickB, st.mortarB), 0.25); }
       if (u > 5.5 && u < 10 && v > 0.2 && v < 2.8) { const su = u - 5.5, sv = v - 0.2;
-        const tag = noise(su * 1.4, sv * 3) > 0.62 && sv < 2 && sv > 0.4 ? [st.curtain, st.tv, st.line, st.awn[0]][Math.floor(noise(su * 0.8 + 3, 1) * 4)] : null;
+        const tag = D.tags && noise(su * 1.4, sv * 3) > 0.62 && sv < 2 && sv > 0.4 ? [st.curtain, st.tv, st.line, st.awn[0]][Math.floor(noise(su * 0.8 + 3, 1) * 4)] : null;
         if (tag) return tag; return Math.floor(sv * 8) % 2 ? mul(st.conc[1], 0.75) : mul(st.conc[0], 0.85); }
       if (u > 1.2 && u < 2.4 && v < 2.5) return v > 1.4 && v < 2.1 && u > 1.4 && u < 2.2 ? st.glass : mul(st.wood, 0.5);
       if (u > 10.8 && u < 11.9 && v > 3.6 && v < 5.2) return windowTex(u, v, u - 10.8, v - 3.6, 1);
-      return brick(u, v, st.brickB, st.mortarB); };
+      return D.wall !== 'brick' ? wallA(u + 7, v) : brick(u, v, st.brickB, st.mortarB); };
     const walk = (u, v, P) => { const gx = P[0] / 1.5, gz = P[2] / 1.5, fx = gx - Math.floor(gx), fz = gz - Math.floor(gz);
       const edge = (P[2] > 3.7 && P[2] < 4.01 && P[0] > 3.7) || (P[0] > 3.7 && P[0] < 4.01 && P[2] > 3.7); if (edge) return mul(st.conc[2], 1.12);
       if (fx < 0.05 || fz < 0.05) return st.joint; let c = st.conc[Math.floor(hash(Math.floor(gx), Math.floor(gz)) * 3)];
@@ -199,20 +222,22 @@
     box(-2, 1.3, 7, 7.35, -2, 14, flat(st.stone), flat(mul(st.stone, 0.9)), flat(mul(st.stone, 0.9)));
     }
     // water tower on the roof
-    if (!st.paper) for (const [lx, lz] of [[15.2, -1.6], [16.8, -1.6], [15.2, 0], [16.8, 0]]) box(lx, lx + 0.15, 10.4, 11.6, lz, lz + 0.15, metal);
-    if (!st.paper) box(15, 17.1, 11.6, 13.4, -1.8, 0.3, (u, v) => st.wood, (u, v) => (Math.floor(u * 5) % 2 ? mul(st.wood, 0.85) : st.wood), (u, v) => (Math.abs(v - 0.5) < 0.06 || Math.abs(v - 1.3) < 0.06 ? st.metal : Math.floor(u * 5) % 2 ? mul(st.wood, 0.85) : st.wood));
+    if (!st.paper && D.tower) for (const [lx, lz] of [[15.2, -1.6], [16.8, -1.6], [15.2, 0], [16.8, 0]]) box(lx, lx + 0.15, 10.4, 11.6, lz, lz + 0.15, metal);
+    if (!st.paper && D.tower) box(15, 17.1, 11.6, 13.4, -1.8, 0.3, (u, v) => st.wood, (u, v) => (Math.floor(u * 5) % 2 ? mul(st.wood, 0.85) : st.wood), (u, v) => (Math.abs(v - 0.5) < 0.06 || Math.abs(v - 1.3) < 0.06 ? st.metal : Math.floor(u * 5) % 2 ? mul(st.wood, 0.85) : st.wood));
     // fire escape on A
-    for (const y of [3.1, 6.1]) { box(2.4, 7.6, y, y + 0.08, 1, 2, metal); box(2.4, 7.6, y + 0.85, y + 0.93, 1.92, 2, metal);
+    if (D.fe) for (const y of [3.1, 6.1]) { box(2.4, 7.6, y, y + 0.08, 1, 2, metal); box(2.4, 7.6, y + 0.85, y + 0.93, 1.92, 2, metal);
       for (let x = 2.4; x <= 7.6; x += 0.9) box(x, x + 0.06, y, y + 0.9, 1.94, 2, metal); }
-    for (let k = 0; k < 10; k++) box(3.2 + k * 0.42, 3.62 + k * 0.42, 3.15 + k * 0.29, 3.21 + k * 0.29, 1.2, 1.8, metal);
+    if (D.fe) for (let k = 0; k < 10; k++) box(3.2 + k * 0.42, 3.62 + k * 0.42, 3.15 + k * 0.29, 3.21 + k * 0.29, 1.2, 1.8, metal);
     // bodega awning and the overhead lamp
     box(12.3, 18.7, 2.75, 2.95, 1, 2.3, (u, v) => (Math.floor(u * 2) % 2 ? st.awn[1] : st.awn[0]), flat(st.awn[0]), (u, v) => (Math.floor(u * 2) % 2 ? st.awn[1] : st.awn[0]));
     box(5.95, 6.15, 0.2, 6.5, 3.4, 3.6, metal); box(6, 6.2, 6.3, 6.45, 3.5, 5.2, metal);
     box(5.75, 6.45, 5.95, 6.3, 4.85, 5.55, flat(st.metal), flat([...mix(st.lit, [255, 255, 255], 0.3), 1]), flat([...mix(st.lit, [255, 255, 255], 0.3), 1]));
     // trash bags piled in the corner, a dented bin
-    for (const [bx, bz, r, gn] of [[1.7, 1.5, 0.55, 0], [2.6, 1.4, 0.5, 1], [1.6, 2.5, 0.5, 0], [2.4, 2.3, 0.45, 0], [2, 1.9, 0.42, 1], [3.3, 1.6, 0.4, 0]])
+    for (const [bx, bz, r, gn] of [[1.7, 1.5, 0.55, 0], [2.6, 1.4, 0.5, 1], [1.6, 2.5, 0.5, 0], [2.4, 2.3, 0.45, 0], [2, 1.9, 0.42, 1], [3.3, 1.6, 0.4, 0], [8.5, 1.5, 0.5, 0], [9.2, 1.6, 0.45, 1], [1.6, 6.5, 0.5, 0], [1.7, 7.4, 0.45, 0], [19, 1.6, 0.5, 0], [18.4, 1.5, 0.4, 1]].slice(0, D.trash))
       sprite(bx, 0.6, bz, r * 13, r * 10, gn ? st.grime : mul(st.metal, 1.3), true);
-    box(3.6, 4.2, 0.2, 1.1, 1.2, 1.8, (u, v) => mul(st.pipe, 0.8), (u, v) => (Math.floor(v * 6) % 2 ? mul(st.pipe, 0.75) : st.pipe));
+    if (D.planters) for (const [qx, qz] of [[8, 3.2], [19, 3.2], [3.2, 6.5], [3.2, 12.5]]) { box(qx - 0.45, qx + 0.45, 0.2, 0.75, qz - 0.4, qz + 0.4, flat(st.stone), flat(mul(st.stone, 0.85)));
+      sprite(qx, 1.3, qz, 9, 8, [62, 110, 70], true); sprite(qx + 0.2, 1.7, qz - 0.1, 6, 5, [74, 128, 80], true); }
+    if (D.trash > 0) box(3.6, 4.2, 0.2, 1.1, 1.2, 1.8, (u, v) => mul(st.pipe, 0.8), (u, v) => (Math.floor(v * 6) % 2 ? mul(st.pipe, 0.75) : st.pipe));
     // hydrant and the wreck nosed into it
     box(10.75, 11.2, 0.2, 0.95, 3.3, 3.75, flat([176, 52, 40]), flat([150, 42, 34])); sprite(10.97, 1.0, 3.52, 3, 2, [190, 60, 46], true);
     for (const [wx, wz] of [[11.98, 5.2], [11.98, 8.1]]) box(wx, wx + 0.14, 0, 0.62, wz, wz + 0.72, flat([16, 16, 18]));
@@ -261,7 +286,7 @@
     const wire = (a, b, sag) => { for (let t = 0; t <= 1; t += 0.004) { const x = a[0] + (b[0] - a[0]) * t, y = a[1] + (b[1] - a[1]) * t - Math.sin(t * Math.PI) * sag, z = a[2] + (b[2] - a[2]) * t;
       const [px, py] = S(x, y, z), k = Math.round(py) * W + Math.round(px); if (k >= 0 && k < W * H) { col[k * 3] = 14; col[k * 3 + 1] = 12; col[k * 3 + 2] = 16; alb[k * 3] = alb[k * 3 + 1] = alb[k * 3 + 2] = 14; lamp[k * 3] = lamp[k * 3 + 1] = lamp[k * 3 + 2] = 0; fid[k] = -2; dep[k] = 999; } } };
     wire([1, 6.4, 10], [9, 8.5, 1], 0.9); wire([1, 6.2, 6], [6.1, 6.4, 3.6], 0.5);
-    glow(6.1, 5.95, 5.2, 18, [255, 170, 70], 0.9); glow(5.4, 0.15, 11.05, 22, [255, 70, 40], 0.85); glow(5.4, 0.1, 11.05, 5, [255, 230, 190], 1);
+    if (D.lampI > 0) glow(6.1, 5.95, 5.2, 18, D.lampGlow, 0.9); if (D.flood) { glow(17, 7, 2.2, 22, [255, 250, 235], 0.8); box(16.6, 17.4, 6.8, 7.3, 1, 1.6, flat(st.metal), flat([255, 250, 235, 1]), flat([255, 250, 235, 1])); } glow(5.4, 0.15, 11.05, 22, [255, 70, 40], 0.85); glow(5.4, 0.1, 11.05, 5, [255, 230, 190], 1);
     glow(15, 3.1, 1.2, 26, st.shop, 0.25); glow(10.3, 0.75, 9.35, 4, [255, 60, 40], 0.7); glow(11.7, 0.75, 9.35, 4, [255, 60, 40], 0.7);
     glow(3.7, 1.66, 9.3, 2.5, [255, 40, 30], 1);
     // ---- finish: each direction composes the same buffers its own way ----

@@ -21,7 +21,7 @@ disgusting up close."
 - **Light tells the story.** Night is purple-grey; light only comes from things you can see, and the shot is where
   the light is (serves The Shot Above All).
 - **Deadpan.** Mundane, stiff, matter-of-fact; the brutality is never dramatised by the art.
-Rejected directions (do not mix in): voxels, faceted ink outlines, cardboard flats; and render-only looks (one-bit,
+Rejected directions (do not mix in): voxels, faceted ink outlines, cardboard flats, plain untextured low-poly; and render-only looks (one-bit,
 shadow play, neon, sodium noir, 2004 beige).
 
 ## 2. References and mood board
@@ -76,8 +76,17 @@ Picked 2026-12-13: "B - Grimy Detail" (mockups/approved/art-materials-2.png).
 - Watch: fine texels can shimmer far away; fog and the dither hide it (point filter, no mipmap blur).
 
 ## 7. Environments
-Open: the block kit (tenements, bodegas, stoops, fire escapes, water towers, wires, trash, steam), districts and how
-wealth shows.
+Districts picked 2026-12-13: "B - Different Kits" (mockups/approved/art-districts-2.png). Each district is built from its
+own building kit, so you know where you are (and how rich it is) from one glance at a wall.
+- **Poor block:** brick tenements, fire escapes, water towers, tagged shutters, ghost ads, trash piles, heavy grime.
+- **Middle block:** brownstone rowhouses: big stone blocks, light cornice bands, tidier, little trash.
+- **Rich block:** white stucco, planters, no fire escapes or tags, clean, many lit windows.
+- **Industrial:** corrugated metal sheds, rust, floodlights, almost no windows.
+- **One city:** every kit shares the palette, the material and light rules, and the street furniture (sodium lamps,
+  hydrants, kerbs, wires, the bodega), so districts differ in walls and props, not in style.
+- Street kit everywhere: bodegas with awnings, stoops, fire escapes (poor), water towers, sagging wires, manhole steam
+  stacks, trash bags, hydrants.
+Open: landmarks per district; how many districts the vertical slice needs (design/concept.md Scope: one district).
 
 ## 8. Characters
 Picked 2026-12-13: "Mix D and G" (mockups/approved/art-characters-8.png): PS1-painted faces on a body shape per role.
