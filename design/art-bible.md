@@ -38,14 +38,18 @@ shadow play, neon, sodium noir, 2004 beige).
 - Light colours: window warm #f6cc88, TV blue #7a9ad6, bodega fluorescent #d0ecd8, sodium #f0962f.
 - Night ambient: purple-grey (multiplier about 0.48, 0.44, 0.62).
 - Accents that ignore the night and always read: cop red/blue, flare red, REC red, tail lights, lit signs.
-- Final image: reduced levels with a fine 4x4 ordered dither, slightly desaturated (fits p2-look-b).
+- Final image: pixel scale 2, 24 levels per channel with a fine 4x4 ordered dither (the shipped look, design/concept.md
+  "Art style"). Mockup frames use fewer levels to show the steps more clearly.
 Open: the full master palette (exact count) once characters and props are drawn.
 
 ## 4. Light
 - Purple-grey night fills every shadow; pools of warm lamp, mint bodega, red flare and white headlight light.
 - Light falls off in a few visible bands (painted look), not smooth gradients.
 - Every lamp: a glow at the head, a pool on the ground, a wash on the nearest wall.
-Settled before the pick: few real lights, emissive + fake cones (Game/CLAUDE.md); sodium streetlights, red/blue cop lights
+- Budget: at most 8 real lights per scene, shadows off (specs/p2-lights.md); everything else is emissive surfaces plus
+  fake cones and glows (Game/CLAUDE.md). "Light only from visible sources" keeps every real light a visible lamp,
+  flare, torch or stand.
+Also settled: sodium streetlights, red/blue cop lights
 in fog; light only from things you can see.
 
 ## 5. Shape language
