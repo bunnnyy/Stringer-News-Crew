@@ -647,10 +647,10 @@
       "title": "The crash tells its story: phone, adult shoe, takeout, leash, hazards",
       "spec": "specs/p3-story-kit.md",
       "assigned": "Stringer · Build",
-      "merged": false,
+      "merged": true,
       "passes": false,
       "commit": null,
-      "notes": "Director: \"queue it all yeah\" (2026-12-13). Vibe pick A. Scope: all 8 accepted (scene-only story props, baggable; STORY DETAILS on 2+ in a sample; Blinker; adult work shoe 0.29 m).",
+      "notes": "Director: \"queue it all yeah\" (2026-12-13). Vibe pick A. Scope: all 8 accepted (scene-only story props, baggable; STORY DETAILS on 2+ in a sample; Blinker; adult work shoe 0.29 m). Merged 2026-12-13: STORY DETAILS rule test, pair OK; EditMode 26/26, PlayMode 11/11, HitchRepro 9.9 ms. Fix with p3-true-story: pop-up reads HUMANINTEREST (should be HUMAN INTEREST); check bagged story props return to the scene next take.",
       "files_checked": null
     },
     {
@@ -667,7 +667,7 @@
       ],
       "title": "Bend the true story: the scene has a truth, your staging builds a lie that pays and risks more",
       "spec": "specs/p3-true-story.md",
-      "assigned": null,
+      "assigned": "Stringer · Build",
       "merged": false,
       "passes": false,
       "commit": null,
