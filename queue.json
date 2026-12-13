@@ -351,7 +351,7 @@
       "merged": false,
       "passes": false,
       "commit": null,
-      "notes": "Bug from the Prototype 1 gate: \"lots of lag when i go near cop/cop car\"; \"i also lag like crazy moving a body\". Bugs are always queued. Test-change approval: PerfSpeedTest physics read replaced by PhysicsTimer.Read() (non-invasive FixedUpdate +10000 / WaitForFixedUpdate timer); the old marker read measured nothing. Script-driven physics stepping refused (no Rigidbody interpolation in Script mode).",
+      "notes": "Bug from the Prototype 1 gate: \"lots of lag when i go near cop/cop car\"; \"i also lag like crazy moving a body\". Bugs are always queued. Test-change approval: PerfSpeedTest physics read replaced by PhysicsTimer.Read() (non-invasive FixedUpdate +10000 / WaitForFixedUpdate timer); the old marker read measured nothing. Script-driven physics stepping refused (no Rigidbody interpolation in Script mode). Build report 2026-12-13: cause = first-use shader/pipeline compiles (cop car, flare light, new views) + uncapped fps; fix = RenderWarmup at load, VSync + frame cap; repro 36 ms -> 10.7 ms. NOT merged yet: still uses script-driven PhysicsStepper; waiting for the revert to the non-invasive PhysicsTimer. Build report 2026-12-13: cause = first-use shader/pipeline compiles (cop car, flare light, new views) + uncapped fps; fix = RenderWarmup at load, VSync + frame cap; repro 36 ms -> 10.7 ms. NOT merged yet: still uses script-driven PhysicsStepper; waiting for the revert to the non-invasive PhysicsTimer.",
       "files_checked": null
     },
     {
@@ -364,12 +364,12 @@
       ],
       "title": "Four pictures of the crash in different pixel looks for the director to pick from",
       "spec": "specs/look-options.md",
-      "assigned": null,
+      "assigned": "Stringer · Build",
       "merged": false,
       "passes": false,
       "commit": null,
       "notes": "Director chose \"Show me pictures first\" for the look. Throwaway renders; holds world/render only after bug-p1-hitches merges.",
-      "files_checked": null
+      "files_checked": "Writes only a new throwaway editor script (Render/Editor/LookOptionsShots.cs) and mockups/look-options/*; changes no file bug-p1-hitches touches (RenderTuning, PixelRenderController, PerfProbe, physics). Merges after bug-p1-hitches."
     }
   ]
 }
