@@ -128,8 +128,8 @@
     "loop": {
       "desc": "The whole night loop: city grid, driving, scanner, delivery, payday, upgrades, save",
       "paths": [
-        "Game/Assets/Loop/**",
-        "Game/Assets/Loop.meta"
+        "Game/Assets/Prototype1/Loop/**",
+        "Game/Assets/Prototype1/Loop.meta"
       ]
     }
   },
@@ -708,7 +708,7 @@
       "merged": false,
       "passes": false,
       "commit": null,
-      "notes": "Director: \"Can u super quickly just make the whole game loop. Super duper as quick as u can.\" Speed over polish; takes the next slot after p3-true-story; the rest of batch 3 waits.",
+      "notes": "Director: \"Can u super quickly just make the whole game loop. Super duper as quick as u can.\" Speed over polish; takes the next slot after p3-true-story; the rest of batch 3 waits. Defaults 1-10 accepted as sent (3x3 grid, one incident set moved to call sites, 12-min night, 3 calls, arcade car, drop tape at METRO 9 dock, payday via news flow, 4 upgrades, JSON save, F9 debug).",
       "files_checked": null
     },
     {
