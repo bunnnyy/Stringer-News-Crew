@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>Pixel look options</title>
+<link rel="stylesheet" href="../_kit/kit.css">
+<style>
+  body { background: #0b0d12; margin: 0; padding: 40px; width: 3840px; font-family: "Term"; color: var(--paper); }
+  h1 { font-family: "Pixel"; font-size: 36px; color: var(--sodium); margin: 0 0 10px; }
+  .intro { font-size: 34px; margin-bottom: 30px; color: var(--fog-light); }
+  .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; }
+  .opt h2 { font-family: "Pixel"; font-size: 26px; color: var(--sodium); margin: 0 0 8px; }
+  .opt p { font-size: 32px; margin: 0 0 12px; }
+  .opt img { width: 100%; border: 4px solid var(--fog); image-rendering: pixelated; }
+</style></head>
+<body>
+<h1>PIXEL LOOK - PICK ONE</h1>
+<div class="intro">Same two views each time: left, walking up to the crash; right, through the camcorder at the wreck (one flare lit).</div>
+<div class="grid">
+  <div class="opt"><h2>A - CURRENT</h2><p>Whole game at a quarter resolution (pixel size 4), reduced colours. Far things get very blocky.</p><img src="A-current.png"></div>
+  <div class="opt"><h2>B - MILDER</h2><p>Half resolution (pixel size 2), full colours. Still pixel-y, far things read better.</p><img src="B-milder.png"></div>
+  <div class="opt"><h2>C - CRISP + PIXEL TEXTURES</h2><p>Full resolution, so far things stay sharp; the pixels live on the surfaces (quick 32x32 test textures: asphalt, brick, paint, paving).</p><img src="C-crisp-pixel-textures.png"></div>
+  <div class="opt"><h2>D - PIXELS ONLY IN THE VIEWFINDER</h2><p>World as C; only the camcorder view turns low-res VHS (pixel size 4, reduced colours).</p><img src="D-viewfinder-only.png"></div>
+</div>
+</body></html>

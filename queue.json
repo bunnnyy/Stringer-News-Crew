@@ -365,10 +365,10 @@
       "title": "Four pictures of the crash in different pixel looks for the director to pick from",
       "spec": "specs/look-options.md",
       "assigned": "Stringer · Build",
-      "merged": false,
+      "merged": true,
       "passes": false,
       "commit": null,
-      "notes": "Director chose \"Show me pictures first\" for the look. Throwaway renders; holds world/render only after bug-p1-hitches merges.",
+      "notes": "Director chose \"Show me pictures first\" for the look. Throwaway renders; holds world/render only after bug-p1-hitches merges. Merged 2026-12-13: four pictures + sheet in mockups/look-options; sent to the director for a pick.",
       "files_checked": "Writes only a new throwaway editor script (Render/Editor/LookOptionsShots.cs) and mockups/look-options/*; changes no file bug-p1-hitches touches (RenderTuning, PixelRenderController, PerfProbe, physics). Merges after bug-p1-hitches."
     },
     {
