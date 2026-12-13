@@ -508,10 +508,10 @@
       "title": "Pour fuel anywhere, light it, fire spreads along it",
       "spec": "specs/p2-free-items.md",
       "assigned": "Stringer · Build",
-      "merged": false,
+      "merged": true,
       "passes": false,
       "commit": null,
-      "notes": "Prototype 1 revision. Director: \"Yes, queue them\" (2026-12-13). Scope: all 11 accepted. Includes BUG fix (severity 3, from p2-bag-hotbar): ShotSampler collected subjects once with FindObjectsInactive.Exclude, so props starting hidden in bag/trunk could be unscored all take; fix = Include + failing-first PlayMode test (place teddy, assert Tragedy subject scored). The preview build of 2026-12-13 has this bug.",
+      "notes": "Prototype 1 revision. Director: \"Yes, queue them\" (2026-12-13). Scope: all 11 accepted. Includes BUG fix (severity 3, from p2-bag-hotbar): ShotSampler collected subjects once with FindObjectsInactive.Exclude, so props starting hidden in bag/trunk could be unscored all take; fix = Include + failing-first PlayMode test (place teddy, assert Tragedy subject scored). The preview build of 2026-12-13 has this bug. Merged 2026-12-13: FireSpreadTests pass; BagPropGradedTests failing-first then passing (bug fixed); EditMode 23/23, PlayMode 10/10, HitchRepro worst 2.8 ms.",
       "files_checked": null
     },
     {
@@ -525,7 +525,7 @@
       ],
       "title": "Staging pays off: pop-ups, bigger prop values, three combos, deadpan hints",
       "spec": "specs/p2-staging-payoffs.md",
-      "assigned": null,
+      "assigned": "Stringer · Build",
       "merged": false,
       "passes": false,
       "commit": null,
