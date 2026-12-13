@@ -25,10 +25,13 @@ stalls; you end with a fleet of vans, a newsroom and a detective on your trail.
 ## Mechanics & controls
 | Verb | Input (KB/M, controller TBD) | What it does |
 |------|-------|--------------|
-| Walk / drive | WASD, E enter/exit car | Third-person on foot and in the car |
+| Walk / drive | WASD, E enter/exit car | First person on foot and in the car; co-op friends see your full body |
 | Scanner | Q / car radio | Hear calls; decode codes (by ear early, auto later) |
-| Record | Hold RMB to raise camera, LMB rec | First-person viewfinder; live grade meter |
-| Grab | F / hold | Physics grab props and ragdoll limbs (R.E.P.O.-style, weight matters) |
+| Record | Hold RMB to raise camera, LMB rec | Camcorder up to the eye: viewfinder; clip grade + live view meter |
+| Gear | 1-8 / scroll | Shoulder bag shown as a hotbar that fades when idle; select a prop and place it (ghost preview, Q/E turn) |
+| Loadout | E at your car trunk | Everything you own lives in the trunk; choose what goes in the bag (works mid-night) |
+| Light | L / from the bag | Head torch (starter, weak, on/off), on-camera light, placeable light stands |
+| Grab | F / hold | Physics grab for the victim and scene objects (R.E.P.O.-style, weight matters); the grabbable part highlights under the aim dot |
 | Gaffer tape | G on held object | Freeze a prop/limb in place (GMod-style freeze) |
 | Context action | Hold E on person/object | "Ask to cry again", "Pour lighter fluid", "Place teddy bear"... |
 
@@ -93,7 +96,7 @@ sinkhole, raccoon at city council). Weather/calendar shift the mix.
 - **Tiers change how gear plays** (Phasmophobia-style), not just stats:
   - Camera: camcorder (VHS look, noisy in dark, 20-min tapes) -> prosumer HD -> broadcast ENG -> dashcam / button cam / drone.
   - Car: rust bucket -> used sedan -> muscle car -> news van (onboard edit, uplink) -> fleet.
-  - Light: phone -> clamp LED -> roof light bar -> flares / light crew.
+  - Light: head torch (weak, short range) -> on-camera light -> placeable light stands -> roof light bar / light crew.
   - Audio: on-camera mic -> boom (2nd person) -> wireless lavs.
   - Staging kit: hands -> gaffer tape -> prop bag -> stage blood -> fog machine -> production tools.
   - Studio: kitchen laptop -> garage edit bay (grade preview) -> multicam -> newsroom.
@@ -116,7 +119,7 @@ sinkhole, raccoon at city council). Weather/calendar shift the mix.
   floating "+$" popups. Night city: sodium-orange streetlights, red/blue cop lights in fog, wet roads.
 - **Viewfinder = filter:** REC dot, timecode, battery; image quality matches camera tier. Layout "side rails":
   shot grade bar on the right, Heat bar on the left (Heat also shows in third person); mockups/approved/p1-viewfinder-2.png.
-- **Camera:** third-person walking/driving, first-person viewfinder when filming.
+- **Camera:** first person always (on foot, filming, driving). Gentle head bob with an on/off setting.
 - **Narration:** protagonist's deadpan self-help one-liners (text vs voice TBD).
 - **References:** Nightcrawler (premise/tone), Dead Rising photo mode, Content Warning,
   R.E.P.O., Lethal Company, Hitman, Viscera Cleanup Detail, Schedule I, the two attached art refs.
