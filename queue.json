@@ -534,7 +534,7 @@
         "project",
         "debug"
       ],
-      "title": "Hold Q/E to turn, light stands preview their light, trunk hint and access, trunk lit",
+      "title": "Hold Q/E to turn, light preview, trunk hint/access/light, crouch + jump, calmer head bob",
       "spec": "specs/p2-preview-fixes.md",
       "assigned": null,
       "merged": false,

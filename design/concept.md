@@ -213,6 +213,7 @@ being judged together before any building:
 - "theres no hint to press e to open inveotry and the boot blockls it anyways And its dark."
 - "it feels super basic and boring right now. Like its not rlly what i imagined, theres no vibe and enviroment or
   storytelling or anything. But i know its a prottype. Can we mockup some ideas on that."
+- "we should be able to crouch and jump and also view bob is way too strong still"
 
 ## Changelog
 - 2026-12-13 - Created from brainstorm.
