@@ -264,11 +264,11 @@
       ],
       "title": "A cop shows up after about a minute; get seen staging and your Heat rises",
       "spec": "specs/p1-cop-heat.md",
-      "assigned": null,
+      "assigned": "Stringer · Build",
       "merged": false,
       "passes": false,
       "commit": null,
-      "notes": "Prototype 1. Heat rail from the picked side-rails mockup; shows in third person too.",
+      "notes": "Prototype 1. Heat rail from the picked side-rails mockup; shows in third person too. Scope: all 8 accepted (arrival = car parks; thresholds re-fire; ring appears at once; TakeSignals.TapeConfiscated in Shared).",
       "files_checked": null
     },
     {
