@@ -282,11 +282,11 @@
       ],
       "title": "Kicked off by the cop: you drop what you hold and lower the camcorder",
       "spec": "specs/p1-kickoff-release.md",
-      "assigned": null,
-      "merged": false,
+      "assigned": "Stringer · Build",
+      "merged": true,
       "passes": false,
       "commit": null,
-      "notes": "Gap from p1-cop-heat merge (default changed to avoid cross-area refs).",
+      "notes": "Gap from p1-cop-heat merge (default changed to avoid cross-area refs). Merged 2026-12-13: PlayMode 2/2 (crate within 0.5 m horizontally). Camcorder stays down until right mouse is released.",
       "files_checked": null
     },
     {
@@ -299,7 +299,7 @@
       ],
       "title": "Frame-time overlay (F3), a perf log in builds, and one speed test",
       "spec": "specs/p1-perf-probe.md",
-      "assigned": null,
+      "assigned": "Stringer · Build",
       "merged": false,
       "passes": false,
       "commit": null,
