@@ -120,7 +120,8 @@
       "batch": 1,
       "areas": [
         "world",
-        "shared"
+        "shared",
+        "project"
       ],
       "title": "One street block at night with a fresh car crash in it",
       "spec": "specs/p1-street-block.md",
@@ -128,7 +129,7 @@
       "merged": false,
       "passes": false,
       "commit": null,
-      "notes": "Prototype 1.",
+      "notes": "Prototype 1. Scope: all 8 defaults accepted (project area added for TagManager/EditorBuildSettings; 2 real spots, no moonlight; SampleScene deleted).",
       "files_checked": null
     },
     {

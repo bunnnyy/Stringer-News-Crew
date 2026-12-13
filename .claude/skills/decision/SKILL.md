@@ -44,3 +44,4 @@ Writes: CLAUDE.md, PRODUCTION.md, Game/CLAUDE.md, queue.json, specs/, design/con
 - Before cancelling an item Build queued, ask where it came from (it may be a bug its tests found).
 - Give an item every area it touches, including the rules area for rule tests and `shared` for input/scenes.
 - The guard blocks shell commands that merely contain words like `--no-verify`; test it from a script file.
+- A false block by the guard means fix the guard (it checks each git command on its own), never work around it.
