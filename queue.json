@@ -126,10 +126,10 @@
       "title": "One street block at night with a fresh car crash in it",
       "spec": "specs/p1-street-block.md",
       "assigned": "Stringer · Build",
-      "merged": false,
+      "merged": true,
       "passes": false,
       "commit": null,
-      "notes": "Prototype 1. Scope: all 8 defaults accepted (project area added for TagManager/EditorBuildSettings; 2 real spots, no moonlight; SampleScene deleted).",
+      "notes": "Prototype 1. Scope: all 8 defaults accepted (project area added for TagManager/EditorBuildSettings; 2 real spots, no moonlight; SampleScene deleted). Merged 2026-12-13: EditMode 7/7; 2 real lights. Look note for the gate: fog 0.035 hides the dark crash corner from the spawn (fog is tuning).",
       "files_checked": null
     },
     {
@@ -141,7 +141,7 @@
       ],
       "title": "Walk and run around in third person",
       "spec": "specs/p1-walk.md",
-      "assigned": null,
+      "assigned": "Stringer · Build",
       "merged": false,
       "passes": false,
       "commit": null,

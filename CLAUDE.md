@@ -66,7 +66,8 @@ even when it quotes the user.
 - Every item lists its areas. Rule tests add the area holding the code they test; changed input
   bindings, shared UI styles or text tables add `shared`.
 - An item holds its areas from assignment until merged. Lite mode: Build works one item at a time,
-  so holds only matter once parallel headless work starts.
+  so holds only matter once parallel headless work starts. Build takes the next unmerged batch item in
+  queue order without waiting to be assigned; the Manager records `assigned` and `merged` from its reports.
 - Run `node .claude/hooks/guard.mjs queue` after every queue change. It must print "fine".
 
 ## Unity reality
