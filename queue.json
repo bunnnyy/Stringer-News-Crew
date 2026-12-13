@@ -719,15 +719,19 @@
         "ui",
         "world",
         "project",
-        "debug"
+        "debug",
+        "loop",
+        "shared",
+        "player",
+        "staging"
       ],
       "title": "The morning-news payoff in a small garage edit bay (monitor, CRT, printer)",
       "spec": "specs/p3-news-garage.md",
-      "assigned": null,
+      "assigned": "Stringer · Build",
       "merged": false,
       "passes": false,
       "commit": null,
-      "notes": "Director pick for the broadcast (edit bay, repainted). Follow-up to the queued p3-morning-news; fixes to listed items are queued.",
+      "notes": "Director pick for the broadcast (edit bay, repainted). Follow-up to the queued p3-morning-news; fixes to listed items are queued. Defaults 1-7 accepted (the loop garage is the edit bay; world-space screens; keys 1/2 + Enter; phone rings at 60 % of airing; no real light).",
       "files_checked": null
     },
     {
