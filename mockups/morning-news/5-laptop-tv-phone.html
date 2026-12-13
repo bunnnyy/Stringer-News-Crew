@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Morning news - laptop editor, TV and the call</title>
+<link rel="stylesheet" href="../_kit/kit.css">
+<link rel="stylesheet" href="news.css">
+<style>
+  canvas.bay { position: absolute; inset: 0; width: 1920px; height: 1080px; image-rendering: pixelated; }
+  .flat { position: absolute; overflow: hidden; } .flat::after { content: ""; position: absolute; inset: 0; background: linear-gradient(120deg, rgba(255,255,255,.07) 0 30%, transparent 30% 100%), repeating-linear-gradient(180deg, rgba(0,0,0,.08) 0 1px, transparent 1px 4px); pointer-events: none; }
+  .crtscr { position: absolute; overflow: hidden; border-radius: 20px / 24px; box-shadow: inset 0 0 50px rgba(0,0,0,.85); }
+  .crtscr::after { content: ""; position: absolute; inset: 0; border-radius: inherit; background: repeating-linear-gradient(180deg, rgba(0,0,0,.22) 0 2px, transparent 2px 5px), radial-gradient(ellipse at 50% 40%, rgba(255,255,255,.06), rgba(0,0,0,.35) 90%); pointer-events: none; }
+  /* the laptop's timeline editor (game UI), drawn at the laptop screen size */
+  .lap { position: absolute; left: 252px; top: 522px; width: 576px; height: 366px; background: #14161c; font-family: "Pixel"; color: #e6e0d2; overflow: hidden; }
+  .lap .tb { height: 22px; background: #2e3a52; font-size: 9px; padding: 6px 10px; display: flex; justify-content: space-between; }
+  .lap .pv { position: absolute; left: 10px; top: 30px; width: 240px; height: 135px; overflow: hidden; border: 2px solid #4f5663; }
+  .lap .pv canvas.fpv { position: absolute; left: 0; top: 0; width: 240px !important; height: 135px !important; image-rendering: pixelated; }
+  .lap .pv .rc { position: absolute; left: 5px; top: 5px; font-size: 7px; color: #fff; text-shadow: 1px 1px 0 #000; }
+  .lap .pv .ch { position: absolute; left: 0; right: 0; bottom: 0; background: #c8383a; font-size: 7px; padding: 4px 5px; color: #fff; }
+  .lap .ask { position: absolute; left: 262px; top: 32px; width: 304px; font-size: 9px; color: #8a909b; }
+  .lap .bt { position: absolute; left: 262px; width: 304px; padding: 7px 8px; font-size: 8px; line-height: 1.5; border: 3px solid #4f5663; }
+  .lap .bt b { display: block; font-weight: normal; font-size: 7px; color: #8a909b; margin-bottom: 3px; } .lap .bt.sel { border-color: #f0962f; }
+  .lap .tl { position: absolute; left: 10px; right: 10px; bottom: 10px; height: 172px; background: #0c0d12; border: 2px solid #2e3a52; }
+  .lap .ruler { height: 14px; border-bottom: 1px solid #2e3a52; background: repeating-linear-gradient(90deg, #4f5663 0 1px, transparent 1px 22px); font-size: 6px; color: #8a909b; padding: 3px 4px; }
+  .lap .trk { position: relative; height: 34px; margin: 6px 0 0 34px; } .lap .trk::before { position: absolute; left: -30px; top: 11px; font-size: 7px; color: #8a909b; }
+  .lap .v1::before { content: "V1"; } .lap .a1::before { content: "A1"; } .lap .t1::before { content: "TXT"; }
+  .lap .clip { position: absolute; top: 0; bottom: 0; background: #3e5058; border: 2px solid #56707a; font-size: 6px; padding: 3px; overflow: hidden; }
+  .lap .clip.best { background: #9c5a1c; border-color: #f0962f; } .lap .clip.cut { background: repeating-linear-gradient(45deg, #2a2e36 0 4px, #1c1e24 4px 8px); border-color: #3a3e48; color: #6a6e78; }
+  .lap .wave { position: absolute; top: 4px; bottom: 4px; background: repeating-linear-gradient(90deg, #5a8a5a 0 2px, transparent 2px 4px); clip-path: polygon(0 40%, 8% 10%, 16% 60%, 24% 25%, 32% 70%, 40% 20%, 48% 55%, 56% 15%, 64% 65%, 72% 30%, 80% 70%, 88% 35%, 100% 50%, 100% 100%, 0 100%); opacity: .9; }
+  .lap .txt { position: absolute; top: 6px; bottom: 6px; background: #c8383a; font-size: 6px; color: #fff; padding: 4px; }
+  .lap .head { position: absolute; top: 14px; bottom: 0; width: 2px; background: #e0312b; } .lap .head::before { content: ""; position: absolute; left: -4px; top: -4px; border: 5px solid transparent; border-top-color: #e0312b; }
+  .lap .io { position: absolute; top: 14px; bottom: 0; width: 1px; background: #8fbf5a; }
+  .lcd { position: absolute; left: 1440px; top: 708px; width: 150px; height: 138px; background: #9ab088; font-family: "Term"; font-size: 17px; color: #1a2214; line-height: 1.02; padding: 6px 8px; }
+  .lcd b { font-weight: normal; background: #1a2214; color: #9ab088; padding: 0 2px; }
+</style>
+</head>
+<body>
+<div class="sheet">
+<div class="page">
+  <canvas class="bay" data-variant="laptop"></canvas>
+  <div class="crtscr" style="left:666px; top:210px; width:660px; height:495px; background:#000"><div class="screen" style="top:62px; transform:scale(0.515625)">
+    <canvas class="fpv" data-vibe="aired"></canvas><div class="scan"></div><div class="bug">METRO 9 MORNING<small>EYEWITNESS</small></div><div class="live"><i></i>LIVE 6:04</div>
+    <div class="anchor">"Good morning. Tragedy struck early on 4th Street."</div><div class="lower"><div class="ch">FAMILY TRAGEDY ON 4TH: WHO'S NEXT?</div><div class="sub">4TH AND GARNET &middot; EXCLUSIVE FOOTAGE</div></div><div class="wipe" style="top:300px"></div></div></div>
+  <div class="lap"><div class="tb"><span>TAPE 1 - TIMELINE</span><span>CUT &middot; TRIM &middot; SEND</span></div>
+    <div class="pv"><canvas class="fpv" data-vibe="aired"></canvas><div class="rc">00:00:41:08</div><div class="ch">FAMILY TRAGEDY ON 4TH</div></div>
+    <div class="ask">WHICH STORY RUNS?</div>
+    <div class="bt" style="top:50px"><b>WHAT REALLY HAPPENED x1.0</b>CAR HITS POLE ON 4TH</div>
+    <div class="bt sel" style="top:104px"><b>YOUR STORY x1.4</b>FAMILY TRAGEDY ON 4TH: WHO'S NEXT?</div>
+    <div class="tl"><div class="ruler">0:00 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 0:10 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 0:20 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 0:30</div>
+      <div class="trk v1"><div class="clip cut" style="left:0; width:60px">1 C</div><div class="clip" style="left:62px; width:96px">2 B wide</div><div class="clip best" style="left:160px; width:150px">3 A close</div><div class="clip" style="left:312px; width:60px">4 C</div><div class="clip cut" style="left:374px; width:120px">5 D</div></div>
+      <div class="trk a1"><div class="wave" style="left:62px; width:310px"></div></div>
+      <div class="trk t1"><div class="txt" style="left:160px; width:212px">FAMILY TRAGEDY ON 4TH</div></div>
+      <div class="io" style="left:96px"></div><div class="io" style="left:406px"></div><div class="head" style="left:250px"></div></div></div>
+  <div class="lcd">METRO 9 DESK<br>"We'll take it.<br>$1,310."<br><b>1 TAKE</b> <b>2 PUSH</b></div>
+  <div style="position:absolute; left:1473px; top:456px; width:222px; text-align:center; font-family:Pixel; font-size:24px; color:#fff; text-shadow:0 0 12px #ff6050, 2px 2px 0 #5a1010">ON AIR</div>
+  <div class="callout" style="left:252px; top:470px">1 cut it on the laptop timeline, pick the story</div>
+  <div class="callout" style="left:1000px; top:110px">2 it airs on the TV</div>
+  <div class="callout" style="left:1380px; top:650px">3 the desk calls with an offer</div>
+  <div class="option suggested">Edit bay, film-style: laptop, TV, the call</div>
+</div>
+<div class="notes"><h2>LAPTOP, TV AND THE CALL (annotation)</h2>
+  <p><b>Laptop timeline.</b> A cheap editor on the laptop in front of you: your tape's clips on a video track (letter on each), cut the bad ones (striped), trim in and out, the chosen chyron sits on a text track above the best clip; the preview shows the frame under the playhead. Then pick which story runs and SEND.</p>
+  <p><b>TV.</b> A cheap early-2000s box TV (black and silver plastic, flat glass, the broadcast letterboxed on 4:3) on a media console across the desk: you watch your story air at 6 AM, alone, the scanner still on above it.</p>
+  <p><b>The call.</b> No printer: the station desk calls with an offer on your flip phone. TAKE it, or PUSH for more (bigger exclusives and harder pushes pay more but sour the relationship). The item can start with TAKE only.</p></div>
+</div>
+<script src="../art-characters/chars2.js"></script>
+<script src="../vibe/fpv.js"></script>
+<script src="editbay.js"></script>
+</body>
+</html>

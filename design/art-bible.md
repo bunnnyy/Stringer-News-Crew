@@ -106,9 +106,10 @@ own building kit, so you know where you are (and how rich it is) from one glance
 - **A living block** (vibe pick B, mockups/approved/vibe-2-alive.png): a 24-hour laundromat, TVs flickering in windows,
   steam stacks, laundry lines across the street, a late bus, the bodega clerk in the doorway, light rain on a wet street
   that mirrors every lamp. Glow is emissive; real lights stay within the budget (section 4).
-- **Your garage edit bay** (morning-news pick, mockups/approved/morning-news-4.png): old brick, a bare bulb, a corkboard of
-  clippings with red string, a tool pegboard, the scanner on a shelf, an ON AIR sign, old CRTs (computer and TV), a
-  dot-matrix printer for the pay slip, tapes and cold coffee. In the final game it is a walkable 3D garage in the world.
+- **Your garage edit bay** (morning-news pick, mockups/approved/morning-news-5.png): old brick, a bare bulb, a corkboard of
+  clippings with red string, a tool pegboard, the scanner on a shelf, an ON AIR sign, a decent laptop with a cheap timeline
+  editor, an early-2000s box TV (black and silver plastic, flat glass, 4:3) on a media console, a flip phone, tapes and cold
+  coffee. In the final game it is a walkable 3D garage in the world.
 - **Arrival framing** (vibe pick C, mockups/approved/vibe-3-arrival.png): letterbox bars, the scanner line in green
   monospace, one deadpan voice-over line in the pixel font.
 Open: landmarks per district; how many districts the vertical slice needs (design/concept.md Scope: one district).
