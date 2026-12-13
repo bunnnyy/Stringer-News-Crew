@@ -585,10 +585,10 @@
       "title": "Clip tiles, SAVED / TOO SHORT messages, slow clip letter and smooth NOW bar",
       "spec": "specs/p2-clip-hud.md",
       "assigned": "Stringer · Build",
-      "merged": false,
+      "merged": true,
       "passes": false,
       "commit": null,
-      "notes": "Prototype 1 revision. Director: \"Yes, queue them\" (2026-12-13). Scope: all 9 accepted. The row covers the whole take until spare tapes can be swapped in (no swap mechanic yet).",
+      "notes": "Prototype 1 revision. Director: \"Yes, queue them\" (2026-12-13). Scope: all 9 accepted. The row covers the whole take until spare tapes can be swapped in (no swap mechanic yet). Merged 2026-12-13: EditMode 24/24, PlayMode 11/11, HitchRepro 8.0 ms; no test edited (PreviewForShot hook now gives 2 s of samples).",
       "files_checked": null
     },
     {
@@ -603,7 +603,7 @@
       ],
       "title": "Resize the street and player to the art bible's game scale",
       "spec": "specs/p2-game-scale.md",
-      "assigned": null,
+      "assigned": "Stringer · Build",
       "merged": false,
       "passes": false,
       "commit": null,
