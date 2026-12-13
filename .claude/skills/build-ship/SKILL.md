@@ -44,3 +44,5 @@ Writes: Game/, tools/, docs/PROGRESS.md. Never queue.json or specs.
 - Never run two Unity processes on the project at once.
 - First ship: ship.mjs crashed after the commit (git() with stdio inherit returns null); fixed in tools/lib.mjs.
   If a ship stops midway, check `git log origin/main` before redoing any step; never commit twice.
+- New fields on a tuning ScriptableObject don't reach an existing asset until it is re-saved; builders re-save
+  their tuning assets each build, and the director's Inspector must show the new numbers.
