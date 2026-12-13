@@ -500,7 +500,10 @@
         "rules",
         "cops",
         "shared",
-        "project"
+        "project",
+        "recording",
+        "ui",
+        "debug"
       ],
       "title": "Pour fuel anywhere, light it, fire spreads along it",
       "spec": "specs/p2-free-items.md",
@@ -508,7 +511,7 @@
       "merged": false,
       "passes": false,
       "commit": null,
-      "notes": "Prototype 1 revision. Director: \"Yes, queue them\" (2026-12-13).",
+      "notes": "Prototype 1 revision. Director: \"Yes, queue them\" (2026-12-13). Scope: all 11 accepted. Includes BUG fix (severity 3, from p2-bag-hotbar): ShotSampler collected subjects once with FindObjectsInactive.Exclude, so props starting hidden in bag/trunk could be unscored all take; fix = Include + failing-first PlayMode test (place teddy, assert Tragedy subject scored). The preview build of 2026-12-13 has this bug.",
       "files_checked": null
     },
     {
