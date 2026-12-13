@@ -145,7 +145,7 @@ sinkhole, raccoon at city council). Weather/calendar shift the mix.
 ## Scope
 - **Must:** third-person walk + drive, scanner calls, one district, incident lifecycle
   (golden minutes -> cops -> cleanup), recording + grading, physics staging + tape +
-  context actions, cops & Heat, one station + 6 AM delivery, money + basic upgrades,
+  free item use (pour, light, place), cops & Heat, one station + 6 AM delivery, money + basic upgrades,
   co-op 1-4 with solo support, pixel render pipeline.
 - **Should:** editing/chyron, 3-5 stations + requests, staff hires, rivals, combos/continuity,
   more districts, equipment tier ladders, disguises.
