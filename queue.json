@@ -313,7 +313,10 @@
       "areas": [
         "ui",
         "shared",
-        "project"
+        "project",
+        "recording",
+        "cops",
+        "rules"
       ],
       "title": "One take from arrival to the grade breakdown, then restart",
       "spec": "specs/p1-take-loop.md",
@@ -321,7 +324,7 @@
       "merged": false,
       "passes": false,
       "commit": null,
-      "notes": "Prototype 1. Mockup picked: \"B - Freeze frame (Recommended)\" (mockups/approved/p1-results-2.png). Ends batch 1: first playable ship.",
+      "notes": "Prototype 1. Mockup picked: \"B - Freeze frame (Recommended)\" (mockups/approved/p1-results-2.png). Ends batch 1: first playable ship. Scope: all 5 accepted; take clock + cop timer from scene load (Golden-on-first-move only gates the intro line); recording area added (PreviewForShot adds its clip).",
       "files_checked": null
     }
   ]

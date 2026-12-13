@@ -20,7 +20,8 @@ Size: small. Ends batch 1: after it, Prototype 1 is playable and ships.
 - R restarts a fresh take. Esc pauses: Resume, Restart, Pixel scale, Quit.
 
 ## Rules
-- States: Arrival -> Golden -> CopsOnScene -> Results. Golden starts when the player first moves.
+- States: Arrival -> Golden -> CopsOnScene -> Results. The take clock and cop timer run from scene load; the
+  intro line stays until the player first moves.
 - Restart reloads the scene (acceptable in the prototype; it is not steady-state play).
 - Deadpan lines (original; one shown, picked by letter):
   - S: "That's not a crash. That's a content pillar."
