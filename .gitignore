@@ -1,0 +1,63 @@
+# ---- Unity project lives in Game/ ----
+/Game/[Ll]ibrary/
+/Game/[Tt]emp/
+/Game/[Oo]bj/
+/Game/[Bb]uild/
+/Game/[Bb]uilds/
+/Game/[Ll]ogs/
+/Game/[Uu]ser[Ss]ettings/
+/Game/[Mm]emoryCaptures/
+/Game/[Rr]ecordings/
+/Game/Assets/Plugins/Editor/JetBrains*
+/Game/Assets/AssetStoreTools*
+/Game/Assets/StreamingAssets/aa.meta
+/Game/Assets/StreamingAssets/aa/*
+/Game/ExportedObj/
+/Game/.consulo/
+/Game/TestResults*.xml
+
+# Generated IDE/project files (Unity rebuilds them)
+*.csproj
+*.unityproj
+*.sln
+*.slnx
+*.suo
+*.tmp
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+*.pidb.meta
+*.pdb.meta
+*.mdb.meta
+.vs/
+.vscode/
+.idea/
+.gradle/
+
+# Crash reports and build leftovers
+sysinfo.txt
+crashlytics-build.properties
+*.apk
+*.aab
+*.unitypackage.tmp
+
+# ---- Desktop builds (kept outside git, last three on disk) ----
+/Builds/
+
+# ---- Tools ----
+node_modules/
+tools/.state/
+
+# ---- Claude: personal settings stay local ----
+.claude/settings.local.json
+
+# ---- OS ----
+.DS_Store
+Thumbs.db
+desktop.ini
