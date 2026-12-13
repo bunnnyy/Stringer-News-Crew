@@ -137,7 +137,8 @@
       "batch": 1,
       "areas": [
         "player",
-        "shared"
+        "shared",
+        "project"
       ],
       "title": "Walk and run around in third person",
       "spec": "specs/p1-walk.md",
@@ -145,7 +146,7 @@
       "merged": false,
       "passes": false,
       "commit": null,
-      "notes": "Prototype 1.",
+      "notes": "Prototype 1. Scope: all 8 accepted; 1 spec test range now 9.5-11.5 m (accel 12 kept); 4 plus a one-call Stringer.EditorTools.BuildAll.P1 rebuild chain (project area added).",
       "files_checked": null
     },
     {

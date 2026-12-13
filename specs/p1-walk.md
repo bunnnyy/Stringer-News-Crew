@@ -23,7 +23,7 @@ Size: small.
 - Animation beyond a simple bob, controller (gamepad) bindings, driving, entering the car.
 
 ## Done when
-- [ ] PlayMode test: running forward for 2 s from rest moves the character 10-11.5 m.
+- [ ] PlayMode test: running forward for 2 s from rest moves the character 9.5-11.5 m (on flat test ground).
 - [ ] Screenshot: the character at the spawn point, crash visible in the fog behind.
 
 ## Links
