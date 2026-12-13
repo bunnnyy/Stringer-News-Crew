@@ -441,10 +441,10 @@
       "title": "Shoulder bag hotbar: pick, place with a preview, H to drop",
       "spec": "specs/p2-bag-hotbar.md",
       "assigned": "Stringer · Build",
-      "merged": false,
+      "merged": true,
       "passes": false,
       "commit": null,
-      "notes": "Prototype 1 revision. Director: \"Yes, queue them\" (2026-12-13). Scope: 1-5,7 accepted; 6 change: flares light whenever they leave the bag (placed or dropped). Ghosts/hand models/icons go in RenderWarmup.",
+      "notes": "Prototype 1 revision. Director: \"Yes, queue them\" (2026-12-13). Scope: 1-5,7 accepted; 6 change: flares light whenever they leave the bag (placed or dropped). Ghosts/hand models/icons go in RenderWarmup. Merged 2026-12-13: EditMode 21/21, PlayMode 7/7; pair differences listed (tape x0 in editor shot, darker scene, dark light-stand icon). Check at the ship: dropped flares (H) light too (answer 6).",
       "files_checked": null
     },
     {
