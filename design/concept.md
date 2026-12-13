@@ -170,7 +170,26 @@ flags any spec that mentions the keyword outside its Not in scope list).
 - (none yet)
 
 ## Prototype findings
-- (none yet)
+**Prototype 1 gate (2026-12-13, build 0a59e9a).** Director: "The general concept is very good." Changes asked,
+being judged together before any building:
+- Camera: "I think we should do first person, 3rd doesnt seem to feel good."
+- Props: "Grabbing props also feels weird, i think an inventory or a inventory wheel/prop wheel works best."
+  "I dont want it like phasmophobia where u can only pickup certain items, id rather we just have all the stuff
+  we bought on us, and we can select. Maybe hotbar, or selection wheel. And selecting whats in those hotbar/wheels
+  determines whats in them, thru a loadout selector or smth. Would be nice if its grounded and not too immersion breaking."
+- Light: "holding a flashlight is awkward while trying to film, what else can we do with this."
+- Clips: "showing what clip ur currently recording would be cool too ... it isnt super clear if what u recorded just
+  got saved"; "not super clear how many clips ive recorded".
+- Grade: "The judging feels weird ... goes up and down lots"; "the top big letter saying our overral rating and the
+  bar showing our current view rating."
+- Look: "I dont lvoe the pixelated so much ... things far away are wayy to pixelated compare to stuff near us ...
+  provide other options though."
+- Aim: "when ur cursor is over something u can drag, u have the center dot, or its overlayed over the part u can
+  move around, otherwise u dont."
+- Head bob (viewfinder): "cool ... can get sickening. Chill it out a bit."
+- Performance bugs: "lots of lag when i go near cop/cop car"; "i also lag like crazy moving a body". Evidence:
+  bugs/2026-12-13-playtest1-*. Frames run uncapped (~1-2 ms), with 57 of 366 seconds holding a hitch over 30 ms;
+  dragging a body averages 21 ms frames with 160-400 ms spikes. The perf log's physics column reads 0 (broken probe).
 
 ## Changelog
 - 2026-12-13 - Created from brainstorm.
