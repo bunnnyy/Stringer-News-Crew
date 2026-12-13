@@ -1,0 +1,14 @@
+/* Prop sheet. Annotation styling only; the props are the painted look. */
+.sheet { width: 1920px; background: #000; }
+.page { position: relative; width: 1920px; height: 1080px; background: #16131c; padding: 24px 40px; color: #fff; font-family: "Term"; }
+.page h1 { font-family: "Pixel"; font-size: 22px; color: #e6e0d2; margin: 0 0 6px 680px; font-weight: normal; }
+.page .sub { font-size: 24px; color: #8a909b; margin: 0 0 18px 680px; }
+.grid { display: grid; grid-template-columns: repeat(6, 256px); gap: 8px 50px; }
+.tile canvas.prop { width: 256px; height: 256px; image-rendering: pixelated; display: block; background: #1c1824; }
+.tile b { display: block; font-family: "Pixel"; font-size: 13px; color: #ffd08a; font-weight: normal; margin: 6px 0 2px; }
+.tile p { font-size: 20px; line-height: 1; color: #d8d2c4; }
+.line { position: absolute; left: 40px; top: 812px; } .line canvas.lineup { width: 1440px; height: 216px; image-rendering: pixelated; display: block; }
+.line b { font-family: "Pixel"; font-size: 13px; color: #ffd08a; font-weight: normal; }
+.notes { padding: 24px 40px; background: #0d1a33; color: #fff; font-family: "Term"; font-size: 27px; line-height: 1.12; border-top: 6px solid #2c6fff; }
+.notes h2 { font-family: "Pixel"; font-size: 18px; color: #8fb6ff; margin: 0 0 12px; }
+.notes b { color: #ffd08a; font-weight: normal; } .notes p { margin-bottom: 8px; }

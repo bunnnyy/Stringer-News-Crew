@@ -97,8 +97,18 @@ Picked 2026-12-13: "Mix D and G" (mockups/approved/art-characters-8.png): PS1-pa
 Open: co-op player variants, paramedics and detectives, animation feel.
 
 ## 9. Props
-Open: staging props (teddy, small shoe, car seat, juice box, flares, gas can, lighter, handbag), readability at a
-distance, ghost preview look.
+Picked 2026-12-13: "C - Story-Worn" (mockups/approved/art-props-3.png).
+- **Real size.** No oversizing; a juice box is tiny on the asphalt. Smooth low-poly shapes, detail painted.
+- **Heavy wear with a little history** on every prop, painted to the material rules: grime blotches, scuffs, stains,
+  and one small story detail each (a price sticker and a missing eye on the teddy, a crushed corner on the juice box,
+  tape on the light stand, a worn label on the gas can). Every prop looks like it already had a bad night.
+- **Props only imply a story**, never show a child (hard limit).
+- **Readability** comes from light and the grab dot (section 11), not outlines: key colours stay strong (red flare,
+  red gas can, warm camera and stand lights) and lit props pop.
+- Emissive props (lit flare, camera light, light stand) carry their own glow.
+- Owned set (Prototype 2): teddy, small shoe, car seat, juice box, road flare, gas can, lighter, spilled handbag,
+  camera light, light stand, gaffer tape, spare tape.
+Open: ghost-preview look while placing (mockups/approved/p2-hotbar-1.png shows a pale see-through copy).
 
 ## 10. VFX
 Open: fire, smoke, steam, flare, fuel trail, glass, VHS camera image.
