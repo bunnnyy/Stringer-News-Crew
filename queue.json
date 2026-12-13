@@ -677,10 +677,10 @@
       "title": "Bend the true story: the scene has a truth, your staging builds a lie that pays and risks more",
       "spec": "specs/p3-true-story.md",
       "assigned": "Stringer · Build",
-      "merged": false,
+      "merged": true,
       "passes": false,
       "commit": null,
-      "notes": "Director pick \"Just B (Recommended)\"; earlier \"queue it all yeah\". Scope: all 10 accepted (lie = false claims + contradicted tags + hidden true items moved >1 m and never seen; live risk follows the read-out; bottle owned in the trunk). Category display-name fix (HUMAN INTEREST) rides here. Bagged story props return next take: confirmed.",
+      "notes": "Director pick \"Just B (Recommended)\"; earlier \"queue it all yeah\". Scope: all 10 accepted (lie = false claims + contradicted tags + hidden true items moved >1 m and never seen; live risk follows the read-out; bottle owned in the trunk). Category display-name fix (HUMAN INTEREST) rides here. Bagged story props return next take: confirmed. Merged 2026-12-13: 5 rule tests; pair BIG lie x1.8 / x2.0; HUMAN INTEREST label fixed; steam-seen bug fixed; EditMode 31/31, PlayMode 11/11, HitchRepro 5.8 ms.",
       "files_checked": null
     },
     {
@@ -704,7 +704,7 @@
       ],
       "title": "The whole game loop, rough: garage, scanner, drive, scene, deliver by 6 AM, payday, upgrades",
       "spec": "specs/loop-skeleton.md",
-      "assigned": null,
+      "assigned": "Stringer · Build",
       "merged": false,
       "passes": false,
       "commit": null,
