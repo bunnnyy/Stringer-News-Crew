@@ -1,0 +1,39 @@
+/* Morning-news flow. Game UI unless marked annotation. Screens are designed at 1280x720 and scaled into panels. */
+.sheet { width: 1920px; background: #000; }
+.page { position: relative; width: 1920px; height: 1080px; overflow: hidden; font-family: "Term"; color: #e6e0d2; }
+.wrap { position: absolute; overflow: hidden; }
+.screen { position: absolute; left: 0; top: 0; width: 1280px; height: 720px; transform-origin: 0 0; overflow: hidden; background: #0b0d12; }
+.screen canvas.fpv { position: absolute; left: 0; top: 0; width: 1280px !important; height: 720px !important; image-rendering: pixelated; }
+.step { position: absolute; font-family: "Pixel"; font-size: 14px; color: #8fb6ff; }
+/* step 1: chyron choice */
+.dim { position: absolute; inset: 0; background: rgba(6,6,10,.62); }
+.ask { position: absolute; left: 0; right: 0; top: 70px; text-align: center; font-family: "Pixel"; font-size: 30px; color: #e6e0d2; text-shadow: 4px 4px 0 #000; }
+.opt { position: absolute; top: 210px; width: 540px; height: 330px; padding: 24px; background: rgba(11,13,18,.9); border: 6px solid #4f5663; }
+.opt h4 { font-family: "Pixel"; font-size: 16px; color: #8a909b; font-weight: normal; margin-bottom: 18px; }
+.opt .ch { padding: 16px 18px; font-family: "Pixel"; font-size: 19px; line-height: 1.5; }
+.opt .ch.honest { background: #2a2e36; color: #e6e0d2; } .opt .ch.sens { background: #c8383a; color: #fff; }
+.opt .mult { margin-top: 22px; font-family: "Pixel"; font-size: 26px; } .opt .why { margin-top: 12px; font-size: 26px; color: #b8b2a4; }
+.opt .key { position: absolute; right: 18px; bottom: 16px; font-family: "Pixel"; font-size: 16px; border: 4px solid #e6e0d2; padding: 6px 10px; }
+.opt.sel { border-color: #f0962f; box-shadow: 0 0 0 4px #000, 0 0 40px rgba(240,150,47,.35); }
+/* step 2: broadcast */
+.bug { position: absolute; left: 40px; top: 34px; font-family: "Pixel"; font-size: 20px; color: #fff; background: #1d3a8a; padding: 10px 14px; border-left: 10px solid #c8383a; }
+.bug small { display: block; font-size: 11px; color: #cfd8f4; margin-top: 6px; }
+.live { position: absolute; right: 40px; top: 40px; font-family: "Pixel"; font-size: 18px; color: #fff; text-shadow: 3px 3px 0 #000; }
+.live i { display: inline-block; width: 14px; height: 14px; background: #e0312b; border-radius: 50%; margin-right: 10px; }
+.lower { position: absolute; left: 0; right: 0; bottom: 64px; }
+.lower .ch { background: #c8383a; color: #fff; font-family: "Pixel"; font-size: 26px; padding: 16px 40px; }
+.lower .sub { background: #0b0d12; color: #e6e0d2; font-family: "Pixel"; font-size: 14px; padding: 10px 40px; }
+.anchor { position: absolute; left: 0; right: 0; bottom: 190px; text-align: center; font-family: "Term"; font-size: 34px; color: #fff; text-shadow: 3px 3px 0 #000; }
+.wipe { position: absolute; left: 0; right: 0; height: 90px; background: repeating-linear-gradient(180deg, rgba(230,224,210,.35) 0 3px, rgba(0,0,0,.4) 3px 7px); mix-blend-mode: screen; }
+.wipe::after { content: ""; position: absolute; left: 0; right: 0; top: 30px; height: 30px; background: linear-gradient(90deg, rgba(200,56,58,.5), rgba(63,114,201,.5)); filter: blur(1px); }
+.scan { position: absolute; inset: 0; background: repeating-linear-gradient(180deg, rgba(0,0,0,.18) 0 2px, transparent 2px 5px); }
+/* step 3: paid */
+.paid { position: absolute; inset: 0; background: #0e0d12; padding: 50px 70px; }
+.paid .big { font-family: "Pixel"; font-size: 64px; color: #8fbf5a; text-shadow: 6px 6px 0 #000; }
+.paid table { margin-top: 30px; width: 100%; border-collapse: collapse; font-family: "Term"; font-size: 34px; }
+.paid td { padding: 4px 0; border-bottom: 2px dashed #2e2a34; } .paid td:last-child { text-align: right; color: #f0962f; }
+.paid .line { margin-top: 26px; font-family: "Pixel"; font-size: 18px; color: #b8b2a4; }
+.paid .again { position: absolute; right: 70px; bottom: 44px; font-family: "Pixel"; font-size: 22px; color: #e6e0d2; }
+.paid .again b { border: 4px solid #e6e0d2; padding: 6px 12px; margin-right: 10px; font-weight: normal; }
+.notes { padding: 26px 40px; background: #0d1a33; color: #fff; font-family: "Term"; font-size: 27px; line-height: 1.12; border-top: 6px solid #2c6fff; }
+.notes h2 { font-family: "Pixel"; font-size: 18px; color: #8fb6ff; margin: 0 0 12px; } .notes b { color: #ffd08a; font-weight: normal; } .notes p { margin-bottom: 8px; }

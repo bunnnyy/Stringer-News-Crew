@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Morning news A - Edit Bay</title>
+<link rel="stylesheet" href="../_kit/kit.css">
+<link rel="stylesheet" href="news.css">
+<style>
+  .page { background: radial-gradient(ellipse at 40% 40%, #2a2230 0%, #120f16 60%, #08070a 100%); }
+  .crt { position: absolute; background: #1e1c20; border-radius: 34px; box-shadow: inset 0 0 0 6px #2e2a30, 0 10px 0 #050406; }
+  .crt .wrap { border-radius: 22px; box-shadow: inset 0 0 60px rgba(0,0,0,.8); }
+  .desk { position: absolute; left: 0; right: 0; top: 900px; bottom: 0; background: linear-gradient(#4a3220, #2e2016); }
+  .deck { position: absolute; top: 925px; height: 60px; background: #111014; border: 4px solid #2e2a30; }
+  .deck i { position: absolute; top: 18px; width: 70px; height: 20px; background: #050406; border: 3px solid #3e3a44; }
+  .onair { position: absolute; left: 1290px; top: 820px; font-family: "Pixel"; font-size: 22px; color: #fff; background: #c8383a; padding: 10px 16px; box-shadow: 0 0 40px rgba(220,60,50,.8); }
+  .mug { position: absolute; left: 1700px; top: 880px; width: 70px; height: 80px; background: #c9bf94; border-radius: 0 0 12px 12px; }</style>
+</head>
+<body>
+<div class="sheet">
+<div class="page">
+  <div class="crt" style="left:28px; top:70px; width:1210px; height:700px"></div>
+  <div class="step" style="left:640px; top:68px">2 THE BROADCAST</div><div class="wrap " style="left:52px; top:94px; width:1162px; height:652px"><div class="screen" style="transform:scale(0.9078)"><canvas class="fpv" data-vibe="aired"></canvas><div class="scan"></div>
+  <div class="bug">METRO 9 MORNING<small>EYEWITNESS</small></div><div class="live"><i></i>LIVE 6:04</div>
+  <div class="anchor">"Good morning. Tragedy struck early on 4th Street."</div>
+  <div class="lower"><div class="ch">FAMILY TRAGEDY ON 4TH: WHO'S NEXT?</div><div class="sub">4TH AND GARNET &middot; EXCLUSIVE FOOTAGE</div></div>
+  <div class="wipe" style="top:300px"></div></div></div>
+  <div class="crt" style="left:1262px; top:70px; width:630px; height:370px"></div>
+  <div class="step" style="left:1280px; top:62px">1 CHOOSE THE STORY</div><div class="wrap " style="left:1280px; top:88px; width:594px; height:334px"><div class="screen" style="transform:scale(0.4641)"><canvas class="fpv" data-vibe="aired"></canvas><div class="dim"></div><div class="ask">WHICH STORY RUNS AT SIX?</div>
+  <div class="opt" style="left:80px"><h4>WHAT REALLY HAPPENED</h4><div class="ch honest">CAR HITS POLE ON 4TH</div><div class="mult">x1.0</div><div class="why">True. Nobody will remember it.</div><b class="key">1</b></div>
+  <div class="opt sel" style="left:660px"><h4>YOUR STORY</h4><div class="ch sens">FAMILY TRAGEDY ON 4TH: WHO'S NEXT?</div><div class="mult" style="color:#f0962f">x1.4</div><div class="why">Not true. Everyone will remember it.</div><b class="key">2</b></div></div></div>
+  <div class="crt" style="left:1262px; top:470px; width:630px; height:370px" ></div>
+  <div class="step" style="left:1280px; top:462px">3 PAID</div><div class="wrap " style="left:1280px; top:488px; width:594px; height:334px"><div class="screen" style="transform:scale(0.4641)"><div class="paid"><div class="big">PAID $1,310</div>
+  <table><tr><td>Grade A, clip 3</td><td>$300</td></tr><tr><td>Tags: tragedy, spectacle</td><td>+$120</td></tr><tr><td>Exclusive: no rivals on scene</td><td>+$100</td></tr>
+  <tr><td>The lie: big</td><td>x1.8</td></tr><tr><td>Chyron: your story</td><td>x1.4</td></tr></table>
+  <div class="line">"Rent: covered. Conscience: pending."</div><div class="again"><b>R</b>GO AGAIN</div></div></div></div>
+  <div class="desk"></div><div class="deck" style="left:200px; width:520px"><i style="left:40px"></i><i style="left:150px"></i><i style="left:260px"></i></div>
+  <div class="onair" style="top:860px">ON AIR</div><div class="mug"></div>
+  <div class="option suggested">A - Edit Bay</div></div>
+<div class="notes"><h2>A - EDIT BAY (annotation)</h2><p><b>Where.</b> Back in your garage edit bay at dawn: three old monitors, a tape deck, an ON AIR lamp. You pick which story to send, watch it go out on the big monitor, and the pay comes up on the third.</p><p><b>Flow.</b> 1 choose the story (true x1.0 or yours x1.4, keys 1/2) &gt; 2 the broadcast: your best clip as stills in a METRO 9 MORNING frame, anchor line, lower-third chyron, VHS wipes between stills &gt; 3 PAID with the breakdown and [R] GO AGAIN.</p><p><b>Why.</b> The payoff happens in a place you own; the edit bay can grow later (editing, tiers). Grim and deadpan: you watch your lie air, alone, with cold coffee.</p></div>
+</div>
+<script src="../art-characters/chars2.js"></script>
+<script src="../vibe/fpv.js"></script>
+</body>
+</html>

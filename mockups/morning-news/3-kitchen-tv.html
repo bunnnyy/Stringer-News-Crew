@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Morning news C - Kitchen TV</title>
+<link rel="stylesheet" href="../_kit/kit.css">
+<link rel="stylesheet" href="news.css">
+<style>
+  .page { background: linear-gradient(#2a2a36 0%, #3a3a46 60%, #4a3a2a 60%, #3a2c20 100%); }
+  .tiles { position: absolute; left: 0; right: 0; top: 0; height: 650px; background: repeating-linear-gradient(90deg, rgba(0,0,0,.18) 0 3px, transparent 3px 90px), repeating-linear-gradient(180deg, rgba(0,0,0,.18) 0 3px, transparent 3px 90px); }
+  .win { position: absolute; left: 1380px; top: 60px; width: 420px; height: 300px; background: linear-gradient(#3f5a9a, #c8889a 70%, #f0b070); border: 14px solid #1e1c20; }
+  .win::after { content: ""; position: absolute; left: 0; right: 0; top: 140px; height: 10px; background: #1e1c20; }
+  .tv { position: absolute; left: 140px; top: 120px; width: 1000px; height: 640px; background: #5a3a22; border-radius: 30px; box-shadow: 0 14px 0 #2a1a10; }
+  .tv::after { content: ""; position: absolute; right: 36px; top: 120px; width: 40px; height: 40px; border-radius: 50%; background: #2a1a10; box-shadow: 0 70px 0 #2a1a10; }
+  .phone { position: absolute; left: 1290px; top: 380px; width: 600px; height: 300px; background: #c9bf94; border-radius: 26px; padding: 26px; }
+  .stub { position: absolute; left: 1230px; top: 712px; width: 640px; height: 360px; transform: rotate(-3deg); box-shadow: 8px 8px 0 rgba(0,0,0,.5); }
+  .mug { position: absolute; left: 1120px; top: 760px; width: 90px; height: 100px; background: #e6e0d2; border-radius: 0 0 14px 14px; }</style>
+</head>
+<body>
+<div class="sheet">
+<div class="page"><div class="tiles"></div><div class="win"></div>
+  <div class="tv"></div>
+  <div class="step" style="left:180px; top:134px">2 THE BROADCAST, ON THE KITCHEN TV</div><div class="wrap " style="left:180px; top:160px; width:800px; height:450px"><div class="screen" style="transform:scale(0.6250)"><canvas class="fpv" data-vibe="aired"></canvas><div class="scan"></div>
+  <div class="bug">METRO 9 MORNING<small>EYEWITNESS</small></div><div class="live"><i></i>LIVE 6:04</div>
+  <div class="anchor">"Good morning. Tragedy struck early on 4th Street."</div>
+  <div class="lower"><div class="ch">FAMILY TRAGEDY ON 4TH: WHO'S NEXT?</div><div class="sub">4TH AND GARNET &middot; EXCLUSIVE FOOTAGE</div></div>
+  <div class="wipe" style="top:300px"></div></div></div>
+  <div class="phone"><div style="font-family:Pixel; font-size:13px; color:#3a3520; margin-bottom:10px">1 TEXT THE STATION</div>
+    <div style="background:#9ab088; height:220px; padding:14px; font-family:Term; font-size:26px; color:#1a2214; line-height:1.15">METRO 9 DESK:<br>which line runs?<br><br>[1] CAR HITS POLE ON 4TH<br><span style="background:#1a2214; color:#9ab088">[2] FAMILY TRAGEDY ON 4TH: WHO'S NEXT?</span></div></div>
+  <div class="stub"><div class="screen" style="transform:scale(0.5000)"><div class="paid" style="background:#ddd6c4; color:#23262d"><div class="big" style="color:#3e6e30; text-shadow:none">PAID $1,310</div>
+  <table style="color:#23262d"><tr><td>Grade A, clip 3</td><td>$300</td></tr><tr><td>Tags: tragedy, spectacle</td><td>+$120</td></tr><tr><td>Exclusive: no rivals on scene</td><td>+$100</td></tr>
+  <tr><td>The lie: big</td><td>x1.8</td></tr><tr><td>Chyron: your story</td><td>x1.4</td></tr></table>
+  <div class="line" style="color:#5a5d66">"Rent: covered. Conscience: pending."</div><div class="again" style="color:#23262d"><b style="border-color:#23262d">R</b>GO AGAIN</div></div></div></div><div class="mug"></div>
+  <div class="step" style="left:1234px; top:688px">3 THE PAY STUB</div>
+  <div class="option">C - Kitchen TV at 6 AM</div></div>
+<div class="notes"><h2>C - KITCHEN TV AT 6 AM (annotation)</h2><p><b>Where.</b> Home at dawn: you text the station which line to run, then watch it on the small kitchen TV with a coffee; the pay stub lies on the counter.</p><p><b>Flow.</b> Same three steps, all as things in the room (phone, TV, paper).</p><p><b>Why.</b> Most grounded and the most grim: your night ends alone in a kitchen watching your lie. Costs a kitchen scene; the TV is small on screen.</p></div>
+</div>
+<script src="../art-characters/chars2.js"></script>
+<script src="../vibe/fpv.js"></script>
+</body>
+</html>

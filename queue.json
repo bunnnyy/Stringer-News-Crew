@@ -672,6 +672,25 @@
       "files_checked": null
     },
     {
+      "id": "p3-news-garage",
+      "batch": 3,
+      "areas": [
+        "news",
+        "ui",
+        "world",
+        "project",
+        "debug"
+      ],
+      "title": "The morning-news payoff in a small garage edit bay (monitor, CRT, printer)",
+      "spec": "specs/p3-news-garage.md",
+      "assigned": null,
+      "merged": false,
+      "passes": false,
+      "commit": null,
+      "notes": "Director pick for the broadcast (edit bay, repainted). Follow-up to the queued p3-morning-news; fixes to listed items are queued.",
+      "files_checked": null
+    },
+    {
       "id": "p3-rival-crew",
       "batch": 3,
       "areas": [

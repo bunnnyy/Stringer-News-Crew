@@ -77,6 +77,10 @@ allowed but "Obstructed" (~-40%, partly offset by "Police Activity" tag). Cops h
 cones (Hitman-style). Heat: warning -> kicked off scene -> **tape confiscated** -> arrested
 (night over). Donuts and a friendly detective reduce it. Muscle car is recognisable = more heat.
 
+**Garage (home base)** - an open-world, walkable 3D garage: your computer for editing, a TV that airs your
+footage, printer, corkboard, upgrades. The director: "my idea is like the open world 3d garage with ur computer for
+editing and a tv and al lthat stuff". Prototype stand-in: a seated garage edit bay (specs/p3-news-garage.md).
+
 **Editing (garage/studio)** - footage = timeline with a "value strip". Drag best 3-5
 segments into slots; order bonus (wide -> close -> reaction). Pick a chyron: honest
 ("Minor fender-bender") vs sensational ("TERROR CREEPS INTO QUIET SUBURB") = more pay.
