@@ -537,10 +537,10 @@
       "title": "Hold Q/E to turn, light preview, trunk hint/access/light, crouch + jump, calmer head bob",
       "spec": "specs/p2-preview-fixes.md",
       "assigned": "Stringer · Build",
-      "merged": false,
+      "merged": true,
       "passes": false,
       "commit": null,
-      "notes": "From the director's preview play. Bugs/fixes to listed items are always queued. Scope: all 10 accepted (hold 120 deg/s, stand lends its light to the preview, screen-rect picking in the trunk, crouch hold Ctrl 1.0 m eye, jump 0.9 m, bob 0.005/0.2).",
+      "notes": "From the director's preview play. Bugs/fixes to listed items are always queued. Scope: all 10 accepted (hold 120 deg/s, stand lends its light to the preview, screen-rect picking in the trunk, crouch hold Ctrl 1.0 m eye, jump 0.9 m, bob 0.005/0.2). Merged 2026-12-13: trunk dark cause = fake cone near-camera fade (own trunk cone material); EditMode 23/23, PlayMode 11/11, HitchRepro 5.8 ms. Follow-up decided by Manager: E by context (item in hand = turn; empty hands = trunk/pick up), done before payoffs.",
       "files_checked": null
     },
     {
@@ -554,7 +554,7 @@
       ],
       "title": "Staging pays off: pop-ups, bigger prop values, three combos, deadpan hints",
       "spec": "specs/p2-staging-payoffs.md",
-      "assigned": null,
+      "assigned": "Stringer · Build",
       "merged": false,
       "passes": false,
       "commit": null,

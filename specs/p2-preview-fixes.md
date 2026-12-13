@@ -23,6 +23,8 @@ Size: small. Severity: wrong / looks wrong (PRODUCTION.md).
 ## Rules
 - Turn speed while holding Q/E: 120 deg/s (InventoryTuning); a tap under 0.15 s turns one step as today.
 - The light preview uses the stand's own light (it is one of the 8 budgeted lights, only on while previewing or placed).
+- E by context: with a placeable item in hand, E only turns the copy (with Q). With empty hands, E opens the trunk
+  at the car or picks up a placed prop; the "[E] OPEN TRUNK" hint shows only with empty hands.
 - Crouch/jump numbers and head bob strength in PlayerTuning. New bindings (Crouch, Jump) in the shared input actions.
 - Trunk reach: E works within 1.8 m of the trunk's open edge, from behind or the sides; the aim ray ignores the car's
   own colliders while the trunk is open.
