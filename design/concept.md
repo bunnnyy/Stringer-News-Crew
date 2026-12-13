@@ -190,6 +190,9 @@ being judged together before any building:
 - Aim: "when ur cursor is over something u can drag, u have the center dot, or its overlayed over the part u can
   move around, otherwise u dont."
 - Head bob (viewfinder): "cool ... can get sickening. Chill it out a bit."
+- Staging impact: "what unethical things could I have done in that playtest? It seemed like nothing I did made a
+  big difference." Pillar 1 (ethics as a cost) is not felt yet: props are worth 1-4 next to the victim's 10, the
+  only combo needs four things in one frame, staging gives no feedback, and there are no context actions.
 - Performance bugs: "lots of lag when i go near cop/cop car"; "i also lag like crazy moving a body". Evidence:
   bugs/2026-12-13-playtest1-*. Frames run uncapped (~1-2 ms), with 57 of 366 seconds holding a hitch over 30 ms;
   dragging a body averages 21 ms frames with 160-400 ms spikes. The perf log's physics column reads 0 (broken probe).
