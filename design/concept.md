@@ -55,6 +55,8 @@ Tiers: handheld (static, cheat sheet on dash, rough area) -> in-car decoder -> m
   etc. U can set it all up urself. No auto stuff." Items are tools with physical results (fuel puddles and trails,
   fire that spreads along them); the grade recognises the result (e.g. fire near the wreck = "Burning Wreck").
   Using an item takes real time and is a big Heat jump if seen.
+- **Bend the true story:** each scene has a true story; staging (adding, swapping, hiding real belongings) builds
+  "your story". The lie size scales pay and Heat risk; the morning news airs your story or the truth (specs/p3-true-story.md).
 - **Deadpan hints:** near an opportunity the protagonist mutters a one-liner (text), e.g. "Fire photographs well."
   A hint only; the player still does the action.
 - Categories: body work (pose, drag into light, **relocate body to rich suburb**), scene

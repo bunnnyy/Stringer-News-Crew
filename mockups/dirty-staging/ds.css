@@ -1,0 +1,23 @@
+/* Dirty staging mockups. Game UI unless marked annotation. */
+.eye { position: absolute; left: 50%; top: 40px; transform: translateX(-50%); font-family: "Pixel"; font-size: 18px; color: #e6e0d2; text-shadow: 3px 3px 0 #000; text-align: center; }
+.eye b { display: block; width: 64px; height: 30px; margin: 0 auto 10px; border-radius: 50%; border: 4px solid #e0312b; position: relative; background: rgba(11,13,18,.7); }
+.eye b::after { content: ""; position: absolute; left: 22px; top: 7px; width: 12px; height: 12px; border-radius: 50%; background: #e0312b; }
+.eye i { display: inline-block; width: 26px; height: 10px; margin: 8px 3px 0; background: #e0312b; } .eye i.off { background: rgba(230,224,210,.25); }
+.chev { position: absolute; font-family: "Pixel"; font-size: 30px; color: #e0312b; text-shadow: 3px 3px 0 #000; }
+.story { position: absolute; right: 60px; top: 110px; width: 560px; background: rgba(11,13,18,.86); border: 4px solid #4f5663; padding: 20px 24px; font-family: "Term"; font-size: 26px; color: #e6e0d2; line-height: 1.1; box-shadow: 4px 4px 0 #000; }
+.story h3 { font-family: "Pixel"; font-size: 14px; font-weight: normal; color: #8a909b; margin: 10px 0 6px; } .story h3:first-child { margin-top: 0; }
+.story .lie { margin-top: 14px; font-family: "Pixel"; font-size: 14px; color: #f0962f; }
+.story .bar { height: 18px; background: #000; border: 3px solid #8a909b; margin-top: 8px; position: relative; } .story .bar i { position: absolute; left: 0; top: 0; bottom: 0; width: 72%; background: linear-gradient(90deg, #f0962f, #e0312b); }
+.story .pay { margin-top: 10px; font-size: 24px; color: #8fbf5a; } .story .risk { color: #e0312b; }
+.mirror { position: absolute; inset: 0; background: #0b0d12; }
+.mirror .half { position: absolute; top: 150px; width: 900px; height: 506px; overflow: hidden; border: 4px solid #4f5663; }
+.mirror .half canvas.fpv { position: absolute; left: 0; top: 0; width: 900px !important; height: 506px !important; }
+.mirror .lab { position: absolute; top: 100px; font-family: "Pixel"; font-size: 20px; color: #e6e0d2; }
+.mirror .cap { position: absolute; top: 676px; width: 900px; font-family: "Term"; font-size: 28px; color: #d8d2c4; line-height: 1.1; }
+.chyr { position: absolute; left: 0; right: 0; bottom: 0; background: #c8383a; color: #fff; font-family: "Pixel"; font-size: 17px; padding: 12px 16px; }
+.chyr small { display: block; font-size: 12px; color: #ffd8d0; margin-top: 4px; }
+.mirror h1 { position: absolute; left: 0; right: 0; top: 30px; text-align: center; font-family: "Pixel"; font-size: 26px; color: #f0962f; font-weight: normal; }
+.mirror .line { position: absolute; left: 0; right: 0; top: 860px; text-align: center; font-family: "Pixel"; font-size: 20px; color: #e6e0d2; }
+.mirror .grade { position: absolute; top: 790px; font-family: "Pixel"; font-size: 18px; }
+.callout.r { transform: translateX(-100%) translateX(-40px); }
+.callout { white-space: nowrap; }

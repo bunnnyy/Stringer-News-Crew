@@ -650,6 +650,27 @@
       "files_checked": null
     },
     {
+      "id": "p3-true-story",
+      "batch": 3,
+      "areas": [
+        "staging",
+        "rules",
+        "recording",
+        "ui",
+        "cops",
+        "shared",
+        "project"
+      ],
+      "title": "Bend the true story: the scene has a truth, your staging builds a lie that pays and risks more",
+      "spec": "specs/p3-true-story.md",
+      "assigned": null,
+      "merged": false,
+      "passes": false,
+      "commit": null,
+      "notes": "Director pick \"Just B (Recommended)\"; earlier \"queue it all yeah\".",
+      "files_checked": null
+    },
+    {
       "id": "p3-rival-crew",
       "batch": 3,
       "areas": [

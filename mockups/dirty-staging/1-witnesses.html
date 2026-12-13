@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Dirty staging A</title>
+<link rel="stylesheet" href="../_kit/kit.css">
+<link rel="stylesheet" href="../vibe/vibe.css">
+<link rel="stylesheet" href="ds.css">
+</head>
+<body>
+<div class="sheet">
+<div class="frame">
+  <canvas class="fpv" data-vibe="witness" data-callouts='[[8,5.2,28.5,"someone at the window"],[8,6.4,32.5,"a curtain twitches"],[6.2,2.4,17,"neighbour on the stoop, phone out","callout r"],[1.4,0.05,10.8,"your head torch gives you away"]]'></canvas>
+  <div class="eye"><b></b>2 WATCHING<br><i></i><i></i><i class="off"></i></div>
+  <div class="chev" style="right:40px; top:380px">&gt;&gt;</div><div class="chev" style="left:40px; top:300px">&lt;</div>
+  <div class="option">A - Witnesses and Stealth</div>
+</div>
+<div class="strip">
+  <div class="notes"><h2>A - WITNESSES AND STEALTH (annotation)</h2><p><b>What.</b> Staging is a crime, so it has an audience: lit windows with people in them, a curtain that twitches, a neighbour on the stoop with a phone. While you stage, an eye at the top shows how many can see you, and arrows point at them. Shadows hide you; your head torch gives you away (switch it off).</p><p><b>Feel.</b> Every teddy you place, you glance up at the windows first. Sneaky, guilty, fast.</p></div>
+  <div class="notes cost"><h2>COST AND CORE LOOP (annotation)</h2><p><b>Art:</b> low-medium. Window silhouettes, a stoop neighbour, a curtain.</p><p><b>Code:</b> medium. Line-of-sight checks from a few watcher points, a light check at your position, the eye UI; seen staging feeds Heat.</p><p><b>Performance:</b> low. A handful of raycasts a few times a second.</p><p><b>Core loop:</b> high. Turns staging into a risk you manage: where, when, lit or dark.</p></div>
+</div>
+</div>
+<script src="../art-characters/chars2.js"></script>
+<script src="../vibe/fpv.js"></script>
+</body>
+</html>
