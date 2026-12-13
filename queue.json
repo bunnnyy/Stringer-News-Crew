@@ -444,7 +444,7 @@
       "merged": false,
       "passes": false,
       "commit": null,
-      "notes": "Prototype 1 revision. Director: \"Yes, queue them\" (2026-12-13).",
+      "notes": "Prototype 1 revision. Director: \"Yes, queue them\" (2026-12-13). Scope: 1-5,7 accepted; 6 change: flares light whenever they leave the bag (placed or dropped). Ghosts/hand models/icons go in RenderWarmup.",
       "files_checked": null
     },
     {
