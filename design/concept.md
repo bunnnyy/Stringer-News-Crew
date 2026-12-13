@@ -48,6 +48,12 @@ Tiers: handheld (static, cheat sheet on dash, rough area) -> in-car decoder -> m
 - Result: letter grade per clip + category tags. Stations pay for the tags they want.
 
 **Staging** - three layers: physics grab, gaffer tape freeze, context actions.
+- **Feedback:** a small pop-up when a staged element counts ("+TEDDY · FAMILY"), and a staging line on the results.
+- **Payoffs:** props matter clearly next to the victim; 2-3 easy, discoverable combos per scene (e.g. "Burning Wreck").
+- **Context actions:** done by the player, never automatic: aim at the right thing with the right item and
+  "Hold E · <action>" appears; ~3 s, no filming meanwhile, a big Heat jump if seen. Discovered by trying.
+- **Deadpan hints:** near an opportunity the protagonist mutters a one-liner (text), e.g. "Fire photographs well."
+  A hint only; the player still does the action.
 - Categories: body work (pose, drag into light, **relocate body to rich suburb**), scene
   dressing (teddy, child's shoe, "Just Married" cans, skid marks, flipping the wreck),
   fire & atmosphere (accelerant, burning tire, shoot out streetlight, fog, car alarms),
@@ -120,7 +126,7 @@ sinkhole, raccoon at city council). Weather/calendar shift the mix.
 - **Viewfinder = filter:** REC dot, timecode, battery; image quality matches camera tier. Layout "side rails":
   shot grade bar on the right, Heat bar on the left (Heat also shows in third person); mockups/approved/p1-viewfinder-2.png.
 - **Camera:** first person always (on foot, filming, driving). Gentle head bob with an on/off setting.
-- **Narration:** protagonist's deadpan self-help one-liners (text vs voice TBD).
+- **Narration:** protagonist's deadpan self-help one-liners as text barks (staging hints, results lines); voice TBD.
 - **References:** Nightcrawler (premise/tone), Dead Rising photo mode, Content Warning,
   R.E.P.O., Lethal Company, Hitman, Viscera Cleanup Detail, Schedule I, the two attached art refs.
 
@@ -160,7 +166,7 @@ sinkhole, raccoon at city council). Weather/calendar shift the mix.
 ## Open questions
 - Gore ceiling: blood yes - dismemberment?
 - Fictional city: name, LA-like or something else?
-- Narration: text barks, voiced lines, or both?
+- Narration: add voiced lines later, or text only?
 - Player characters: one fixed protagonist + crew, or custom co-op avatars?
 - Art sourcing: which asset packs; how pixel textures get made.
 - Which Unity MCP bridge; Unity version.
