@@ -55,7 +55,21 @@ in fog; light only from things you can see.
 ## 5. Shape language
 - Chunky boxes, thick walls, a little larger than life; big readable silhouettes (fire escapes, water towers, wires).
 - Few polygons: detail is never modelled (no modelled bricks, bolts, window frames beyond a simple box).
-Open: proportions sheet (how chunky, how big props are against people).
+- **Proportions** (picked 2026-12-13, "B - Game Scale", mockups/approved/art-scale-2.png): spaces about 1.2x real,
+  people and props real size, so first person has room to move, drag bodies and play co-op.
+
+  | Measure | Size |
+  | --- | --- |
+  | Storey | 3.6 m |
+  | Door | 1.3 x 2.6 m |
+  | Window | 1.3 x 1.8 m, sill 1.0 m |
+  | Sidewalk | 4 m, kerb 0.2 m |
+  | Two-lane road | 8 m (4 m lanes) |
+  | Car (w x h) | 2.0 x 1.55 m |
+  | Streetlamp | 7.5 m |
+  | Adult / eye height | 1.8 m / 1.7 m |
+  | Props | Real size (section 9) |
+- Every building kit (section 7) is built to these numbers.
 
 ## 6. Materials and textures
 Picked 2026-12-13: "B - Grimy Detail" (mockups/approved/art-materials-2.png).

@@ -1,0 +1,13 @@
+/* Proportions sheet. Annotation styling only. */
+.sheet { width: 1920px; background: #000; }
+.page { position: relative; width: 1920px; height: 1080px; background: #16131c; color: #fff; font-family: "Term"; }
+.page h1 { position: absolute; left: 700px; top: 26px; font-family: "Pixel"; font-size: 22px; color: #e6e0d2; font-weight: normal; }
+.page .sub { position: absolute; left: 700px; top: 60px; width: 1180px; font-size: 24px; color: #8a909b; }
+.secbox { position: absolute; left: 40px; top: 150px; width: 1200px; height: 900px; }
+.secbox canvas.sec { width: 1200px; height: 900px; image-rendering: pixelated; display: block; }
+.lab { position: absolute; font-family: "Term"; font-size: 24px; color: #ffd08a; text-shadow: 2px 2px 0 #000; white-space: nowrap; }
+.lab.c { transform: translateX(-50%); } .lab.r { transform: translateX(-100%); } .lab.eye { color: #8fb6ff; }
+.side { position: absolute; left: 1280px; top: 160px; width: 600px; font-size: 26px; line-height: 1.15; }
+.side h2 { font-family: "Pixel"; font-size: 16px; color: #8fb6ff; margin: 0 0 14px; font-weight: normal; }
+.side b { color: #ffd08a; font-weight: normal; } .side p { margin-bottom: 12px; }
+.side table { border-collapse: collapse; margin-bottom: 18px; font-size: 24px; } .side td { padding: 2px 16px 2px 0; border-bottom: 1px dashed #3e3848; }
