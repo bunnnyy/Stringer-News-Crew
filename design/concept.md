@@ -208,6 +208,11 @@ being judged together before any building:
 - Performance bugs: "lots of lag when i go near cop/cop car"; "i also lag like crazy moving a body". Evidence:
   bugs/2026-12-13-playtest1-*. Frames run uncapped (~1-2 ms), with 57 of 366 seconds holding a hitch over 30 ms;
   dragging a body averages 21 ms frames with 160-400 ms spikes. The perf log's physics column reads 0 (broken probe).
+**Revision preview (2026-12-13, first person + bag + trunk + lights).** Director:
+- "Q and E should be hold to rotate, lights should ghost what the light would would actually look like too."
+- "theres no hint to press e to open inveotry and the boot blockls it anyways And its dark."
+- "it feels super basic and boring right now. Like its not rlly what i imagined, theres no vibe and enviroment or
+  storytelling or anything. But i know its a prottype. Can we mockup some ideas on that."
 
 ## Changelog
 - 2026-12-13 - Created from brainstorm.

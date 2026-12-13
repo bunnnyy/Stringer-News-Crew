@@ -102,6 +102,14 @@
       "paths": [
         "mockups/look-options/**"
       ]
+    },
+    "arttest": {
+      "desc": "Throwaway art look-test scene and textures",
+      "paths": [
+        "Game/Assets/ArtTest/**",
+        "Game/Assets/ArtTest.meta",
+        "mockups/art-look-test/**"
+      ]
     }
   },
   "items": [
@@ -515,6 +523,27 @@
       "files_checked": null
     },
     {
+      "id": "p2-preview-fixes",
+      "batch": 2,
+      "areas": [
+        "staging",
+        "ui",
+        "world",
+        "player",
+        "shared",
+        "project",
+        "debug"
+      ],
+      "title": "Hold Q/E to turn, light stands preview their light, trunk hint and access, trunk lit",
+      "spec": "specs/p2-preview-fixes.md",
+      "assigned": null,
+      "merged": false,
+      "passes": false,
+      "commit": null,
+      "notes": "From the director's preview play. Bugs/fixes to listed items are always queued.",
+      "files_checked": null
+    },
+    {
       "id": "p2-staging-payoffs",
       "batch": 2,
       "areas": [
@@ -546,6 +575,41 @@
       "passes": false,
       "commit": null,
       "notes": "Prototype 1 revision. Director: \"Yes, queue them\" (2026-12-13).",
+      "files_checked": null
+    },
+    {
+      "id": "p2-game-scale",
+      "batch": 2,
+      "areas": [
+        "world",
+        "player",
+        "cops",
+        "shared",
+        "project"
+      ],
+      "title": "Resize the street and player to the art bible's game scale",
+      "spec": "specs/p2-game-scale.md",
+      "assigned": null,
+      "merged": false,
+      "passes": false,
+      "commit": null,
+      "notes": "Director: \"yes queue both\".",
+      "files_checked": null
+    },
+    {
+      "id": "art-look-test",
+      "batch": 2,
+      "areas": [
+        "arttest",
+        "project"
+      ],
+      "title": "Paint one street corner to the art bible and check it in the real game look",
+      "spec": "specs/art-look-test.md",
+      "assigned": null,
+      "merged": false,
+      "passes": false,
+      "commit": null,
+      "notes": "Director: \"yes queue both\".",
       "files_checked": null
     }
   ]
