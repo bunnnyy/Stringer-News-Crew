@@ -1,0 +1,28 @@
+{
+    "name": "Stringer.Prototype1.Debug.Tests",
+    "rootNamespace": "Stringer.Debugging.Tests",
+    "references": [
+        "Stringer.Prototype1.Debug",
+        "Stringer.Prototype1.Staging",
+        "Stringer.Prototype1.Recording",
+        "Stringer.Prototype1.Shared",
+        "Stringer.Prototype1.Player",
+        "Stringer.Rules",
+        "Unity.PerformanceTesting",
+        "UnityEngine.TestRunner",
+        "UnityEditor.TestRunner"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": true,
+    "precompiledReferences": [
+        "nunit.framework.dll"
+    ],
+    "autoReferenced": false,
+    "defineConstraints": [
+        "UNITY_INCLUDE_TESTS"
+    ],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

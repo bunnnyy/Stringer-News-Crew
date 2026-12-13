@@ -1,5 +1,6 @@
 // Desktop build (headless): Builds/StringerNewsCrew-<date>[-preview]/ + WHAT-CHANGED.md + desktop shortcut.
-//   node tools/build.mjs --what-changed <file.md> [--preview]
+//   node tools/build.mjs --what-changed <file.md> [--preview] [--no-shortcut]
+// --no-shortcut: a check-only build; the desktop "latest" shortcut keeps pointing at the director's build.
 // Builds the scenes enabled in Build Settings. Keeps the last three builds.
 import { spawnSync } from 'node:child_process';
 import { copyFileSync, existsSync, mkdirSync, readdirSync, rmSync, statSync } from 'node:fs';
@@ -10,6 +11,7 @@ const args = process.argv.slice(2);
 const opt = n => { const i = args.indexOf(n); return i >= 0 ? args[i + 1] : null; };
 const notes = opt('--what-changed');
 const preview = args.includes('--preview');
+const shortcut = !args.includes('--no-shortcut');
 if (!notes || !existsSync(notes)) die('Give --what-changed <file.md>: what changed and what to try, in plain words.');
 
 const buildsDir = join(ROOT, 'Builds');
@@ -24,11 +26,11 @@ const code = unityBatch(['-quit', '-buildTarget', 'Win64', '-buildWindows64Playe
 if (code !== 0 || !existsSync(exe)) die(`Build failed (exit ${code}). See tools/_state/build.log`);
 copyFileSync(notes, join(out, 'WHAT-CHANGED.md'));
 
-// Desktop shortcut to the newest build.
+// Desktop shortcut to the newest build meant for the director.
 const ps = `$d=[Environment]::GetFolderPath('Desktop');` +
   `$s=(New-Object -ComObject WScript.Shell).CreateShortcut((Join-Path $d 'Stringer News Crew (latest).lnk'));` +
   `$s.TargetPath='${exe.replace(/'/g, "''")}';$s.WorkingDirectory='${out.replace(/'/g, "''")}';$s.Save()`;
-spawnSync('powershell', ['-NoProfile', '-Command', ps], { stdio: 'inherit' });
+if (shortcut) spawnSync('powershell', ['-NoProfile', '-Command', ps], { stdio: 'inherit' });
 
 // Keep the last three builds.
 const old = readdirSync(buildsDir).filter(d => d.startsWith('StringerNewsCrew-'))

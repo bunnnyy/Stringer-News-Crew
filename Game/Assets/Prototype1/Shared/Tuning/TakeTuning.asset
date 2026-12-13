@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5569f26d2e842184482f27e92e6ceb9b, type: 3}
+  m_Name: TakeTuning
+  m_EditorClassIdentifier: Stringer.Prototype1.TakeLoop::Stringer.TakeLoop.TakeTuning
+  takeSeconds: 300
+  wrapHoldSeconds: 1
+  introSeconds: 4
+  introLine: Golden minutes. Find the angle.
+  lineS: That's not a crash. That's a content pillar.
+  lineA: Strong deliverable. Let's circle back to the bleeding.
+  lineB: Solid. Mediocrity is a choice, and today you chose it partially.
+  lineC: We learn more from our failures. Unfortunately, so do the police.
+  lineD: Every no brings you closer to a yes. This was a no.
+  lineF: Setbacks are just setups. Also, they kept the tape.
+  lineNoFootage: No footage. No story.

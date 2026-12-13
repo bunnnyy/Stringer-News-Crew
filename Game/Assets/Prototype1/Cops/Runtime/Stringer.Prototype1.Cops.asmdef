@@ -1,0 +1,19 @@
+{
+    "name": "Stringer.Prototype1.Cops",
+    "rootNamespace": "Stringer.Cops",
+    "references": [
+        "Stringer.Prototype1.Shared",
+        "Stringer.Prototype1.Player",
+        "Stringer.Rules",
+        "Stringer.Rules.Tuning"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

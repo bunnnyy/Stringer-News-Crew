@@ -1,0 +1,22 @@
+{
+    "name": "Stringer.Prototype1.Player.Editor",
+    "rootNamespace": "Stringer.EditorTools",
+    "references": [
+        "Stringer.Prototype1.Player",
+        "Stringer.Prototype1.Shared",
+        "Stringer.Prototype1.Render",
+        "Stringer.EditorTools",
+        "UnityEngine.UI"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": false,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

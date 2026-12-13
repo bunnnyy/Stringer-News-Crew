@@ -1,0 +1,31 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6f8d23e55edff5b47af56010d8507093, type: 3}
+  m_Name: CamcorderTuning
+  m_EditorClassIdentifier: Stringer.Prototype1.Recording::Stringer.Recording.CamcorderTuning
+  eyeHeight: 1.6
+  fieldOfView: 50
+  zoomMin: 30
+  zoomMax: 60
+  zoomStep: 5
+  raisedSpeedFactor: 0.5
+  swayHeight: 0.02
+  swayAngle: 0.8
+  swaysPerMetre: 1.2
+  tapeSeconds: 180
+  sampleInterval: 0.2
+  maxSubjectDistance: 40
+  cameraQuality: 0.8
+  railTopScore: 30
+  noiseMin: 0.04
+  noiseMax: 0.175
+  comboPopupSeconds: 1.6

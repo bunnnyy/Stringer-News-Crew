@@ -1,0 +1,29 @@
+{
+    "name": "Stringer.Prototype1.Recording.Editor",
+    "rootNamespace": "Stringer.EditorTools",
+    "references": [
+        "Stringer.Prototype1.Recording",
+        "Stringer.Prototype1.UI",
+        "Stringer.Prototype1.Shared",
+        "Stringer.Prototype1.Player",
+        "Stringer.Prototype1.Player.Editor",
+        "Stringer.Prototype1.Render",
+        "Stringer.Rules",
+        "Stringer.Rules.Tuning",
+        "Stringer.EditorTools",
+        "Unity.RenderPipelines.Core.Runtime",
+        "Unity.RenderPipelines.Universal.Runtime",
+        "UnityEngine.UI"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": false,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

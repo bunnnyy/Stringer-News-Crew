@@ -1,0 +1,22 @@
+{
+    "name": "Stringer.Prototype1.UI",
+    "rootNamespace": "Stringer.UI",
+    "references": [
+        "Stringer.Prototype1.Recording",
+        "Stringer.Prototype1.Cops",
+        "Stringer.Prototype1.TakeLoop",
+        "Stringer.Prototype1.Shared",
+        "Stringer.Rules",
+        "Stringer.Rules.Tuning",
+        "UnityEngine.UI"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

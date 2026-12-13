@@ -1,0 +1,26 @@
+{
+    "name": "Stringer.Prototype1.TakeLoop.Tests",
+    "rootNamespace": "Stringer.TakeLoop.Tests",
+    "references": [
+        "Stringer.Prototype1.TakeLoop",
+        "Stringer.Prototype1.UI",
+        "Stringer.Prototype1.Recording",
+        "Stringer.Rules",
+        "UnityEngine.UI",
+        "UnityEngine.TestRunner",
+        "UnityEditor.TestRunner"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": true,
+    "precompiledReferences": [
+        "nunit.framework.dll"
+    ],
+    "autoReferenced": false,
+    "defineConstraints": [
+        "UNITY_INCLUDE_TESTS"
+    ],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

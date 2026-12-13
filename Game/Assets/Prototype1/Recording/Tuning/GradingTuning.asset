@@ -1,0 +1,46 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d46a305363877474f99ce0bb2c94b93d, type: 3}
+  m_Name: GradingTuning
+  m_EditorClassIdentifier: Stringer.Rules.Tuning::Stringer.Rules.GradingTuning
+  sizeMin: 0.005
+  sizeFull: 0.15
+  sizeBig: 0.45
+  sizeHuge: 0.8
+  sizeHugeValue: 0.6
+  centreFree: 0.35
+  centreEdgeValue: 0.4
+  blockedValue: 0.25
+  steadyFree: 15
+  steadyWorst: 120
+  steadyWorstValue: 0.3
+  shakyOver: 60
+  lightBase: 0.25
+  lightSpan: 0.75
+  darkUnder: 0.2
+  freshGolden: 1
+  freshCopsOnScene: 0.75
+  camcorderQuality: 0.8
+  anchorReach: 6
+  anchorToWreckMax: 8
+  factCheckMultiplier: 0.85
+  comboOtherFamilyProps: 2
+  comboMultiplier: 1.5
+  bestWindowSeconds: 10
+  letterS: 24
+  letterA: 17
+  letterB: 11
+  letterC: 6
+  letterD: 3
+  categoryTagShare: 0.2
+  penaltyTagShare: 0.25
+  liveSeconds: 2

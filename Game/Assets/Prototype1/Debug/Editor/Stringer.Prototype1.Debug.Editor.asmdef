@@ -1,0 +1,19 @@
+{
+    "name": "Stringer.Prototype1.Debug.Editor",
+    "rootNamespace": "Stringer.EditorTools",
+    "references": [
+        "Stringer.Prototype1.Debug",
+        "UnityEngine.UI"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": false,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

@@ -1,0 +1,16 @@
+{
+    "name": "Stringer.Rules.Tuning",
+    "rootNamespace": "Stringer.Rules",
+    "references": [
+        "Stringer.Rules"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

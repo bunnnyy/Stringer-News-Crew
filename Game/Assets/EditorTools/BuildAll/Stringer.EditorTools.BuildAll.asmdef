@@ -1,0 +1,25 @@
+{
+    "name": "Stringer.EditorTools.BuildAll",
+    "rootNamespace": "Stringer.EditorTools",
+    "references": [
+        "Stringer.Prototype1.Render.Editor",
+        "Stringer.Prototype1.World.Editor",
+        "Stringer.Prototype1.Player.Editor",
+        "Stringer.Prototype1.Staging.Editor",
+        "Stringer.Prototype1.Recording.Editor",
+        "Stringer.Prototype1.Cops.Editor",
+        "Stringer.Prototype1.Debug.Editor",
+        "Stringer.Prototype1.TakeLoop.Editor"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": false,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

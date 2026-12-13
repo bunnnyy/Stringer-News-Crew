@@ -1,0 +1,23 @@
+{
+    "name": "Stringer.Prototype1.TakeLoop",
+    "rootNamespace": "Stringer.TakeLoop",
+    "references": [
+        "Stringer.Prototype1.Shared",
+        "Stringer.Prototype1.Recording",
+        "Stringer.Prototype1.Cops",
+        "Stringer.Prototype1.Player",
+        "Stringer.Prototype1.Render",
+        "Stringer.Rules",
+        "Stringer.Rules.Tuning",
+        "Unity.InputSystem"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

@@ -1,0 +1,28 @@
+{
+    "name": "Stringer.Prototype1.TakeLoop.Editor",
+    "rootNamespace": "Stringer.EditorTools",
+    "references": [
+        "Stringer.Prototype1.TakeLoop",
+        "Stringer.Prototype1.UI",
+        "Stringer.Prototype1.Recording",
+        "Stringer.Prototype1.Cops",
+        "Stringer.Prototype1.Render",
+        "Stringer.Rules",
+        "Stringer.EditorTools",
+        "Unity.InputSystem",
+        "UnityEngine.UI",
+        "Unity.RenderPipelines.Core.Runtime",
+        "Unity.RenderPipelines.Universal.Runtime"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": false,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

@@ -1,0 +1,38 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a85916737b1a38e4a9f8009e0c5a5499, type: 3}
+  m_Name: HeatTuning
+  m_EditorClassIdentifier: Stringer.Rules.Tuning::Stringer.Rules.HeatTuning
+  handlingBody: 30
+  handlingProp: 12
+  tapeSeen: 15
+  insidePerimeter: 8
+  reenterAfterKick: 20
+  decayPerSecond: 4
+  decayDelay: 3
+  warning: 25
+  kickedOff: 50
+  confiscated: 80
+  arriveMin: 50
+  arriveMax: 70
+  etaWarning: 15
+  carSpeed: 12
+  flashHz: 2
+  perimeterDelay: 10
+  perimeterRadius: 8
+  walkSpeed: 1.4
+  patrolPause: 3
+  visionAngle: 100
+  visionRange: 18
+  visionChecksPerSecond: 5
+  barkSeconds: 3
+  kickFadeSeconds: 0.4

@@ -1,0 +1,19 @@
+{
+    "name": "Stringer.Prototype1.Staging",
+    "rootNamespace": "Stringer.Staging",
+    "references": [
+        "Stringer.Prototype1.Shared",
+        "Stringer.Prototype1.Player",
+        "Unity.InputSystem",
+        "UnityEngine.UI"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

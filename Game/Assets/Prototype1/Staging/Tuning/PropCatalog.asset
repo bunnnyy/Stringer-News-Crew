@@ -1,0 +1,89 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f704dfbbaeaf9d748bdb1ad209c2e803, type: 3}
+  m_Name: PropCatalog
+  m_EditorClassIdentifier: Stringer.Prototype1.Staging::Stringer.Staging.PropCatalog
+  props:
+  - id: 0
+    displayName: Teddy Bear
+    isSubject: 1
+    category: 0
+    baseValue: 3
+    massKg: 0.4
+    flags: 1
+    count: 1
+  - id: 1
+    displayName: Small Shoe
+    isSubject: 1
+    category: 0
+    baseValue: 3
+    massKg: 0.3
+    flags: 1
+    count: 1
+  - id: 2
+    displayName: Juice Box
+    isSubject: 1
+    category: 0
+    baseValue: 1
+    massKg: 0.2
+    flags: 1
+    count: 1
+  - id: 3
+    displayName: Car Seat
+    isSubject: 1
+    category: 0
+    baseValue: 4
+    massKg: 6
+    flags: 2
+    count: 1
+  - id: 4
+    displayName: Road Flare
+    isSubject: 1
+    category: 1
+    baseValue: 3
+    massKg: 1
+    flags: 0
+    count: 3
+  - id: 5
+    displayName: Clamp Light
+    isSubject: 0
+    category: 1
+    baseValue: 0
+    massKg: 2
+    flags: 0
+    count: 1
+  - id: 6
+    displayName: Gas Can
+    isSubject: 1
+    category: 1
+    baseValue: 2
+    massKg: 5
+    flags: 0
+    count: 1
+  - id: 7
+    displayName: Spilled Handbag
+    isSubject: 1
+    category: 2
+    baseValue: 2
+    massKg: 1.5
+    flags: 0
+    count: 1
+  victimMassKg: 75
+  victimValue: 10
+  wreckValue: 6
+  smokeValue: 2
+  flareBurnSeconds: 120
+  flareZoneRadius: 6
+  flareZoneIntensity: 0.8
+  clampRange: 10
+  clampZoneIntensity: 1
+  clampSpotIntensity: 12
