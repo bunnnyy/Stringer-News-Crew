@@ -181,7 +181,7 @@
       "merged": false,
       "passes": false,
       "commit": null,
-      "notes": "Prototype 1.",
+      "notes": "Prototype 1. Scope: all 8 accepted (code-built ragdoll, flares no real light, clamp light = 3rd real light, props laid out in scene with ResetToBag).",
       "files_checked": null
     },
     {
