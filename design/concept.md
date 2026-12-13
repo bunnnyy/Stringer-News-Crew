@@ -33,7 +33,7 @@ stalls; you end with a fleet of vans, a newsroom and a detective on your trail.
 | Light | L / from the bag | Head torch (starter, weak, on/off), on-camera light, placeable light stands |
 | Grab | F / hold | Physics grab for the victim and scene objects (R.E.P.O.-style, weight matters); the grabbable part highlights under the aim dot |
 | Gaffer tape | G on held object | Freeze a prop/limb in place (GMod-style freeze) |
-| Context action | Hold E on person/object | "Ask to cry again", "Pour lighter fluid", "Place teddy bear"... |
+| Use item | Left mouse with an item in hand | Each item does its own thing anywhere: gas can pours where you aim, lighter lights it, prop places. No prompts |
 
 **Police scanner** - calls = code (what) + district (wealth multiplier) + urgency.
 Tiers: handheld (static, cheat sheet on dash, rough area) -> in-car decoder -> multi-band
@@ -47,11 +47,13 @@ Tiers: handheld (static, cheat sheet on dash, rough area) -> in-car decoder -> m
 - *Staging bonuses* and *combos* (see below). Penalties: shaky, dark, obstructed by cops.
 - Result: letter grade per clip + category tags. Stations pay for the tags they want.
 
-**Staging** - three layers: physics grab, gaffer tape freeze, context actions.
+**Staging** - three layers: physics grab, gaffer tape freeze, using items freely.
 - **Feedback:** a small pop-up when a staged element counts ("+TEDDY · FAMILY"), and a staging line on the results.
 - **Payoffs:** props matter clearly next to the victim; 2-3 easy, discoverable combos per scene (e.g. "Burning Wreck").
-- **Context actions:** done by the player, never automatic: aim at the right thing with the right item and
-  "Hold E · <action>" appears; ~3 s, no filming meanwhile, a big Heat jump if seen. Discovered by trying.
+- **Free item use, no prompts:** the director: "No hold E stuff. Just like, u can pour gas anwyehre holding a gas can,
+  etc. U can set it all up urself. No auto stuff." Items are tools with physical results (fuel puddles and trails,
+  fire that spreads along them); the grade recognises the result (e.g. fire near the wreck = "Burning Wreck").
+  Using an item takes real time and is a big Heat jump if seen.
 - **Deadpan hints:** near an opportunity the protagonist mutters a one-liner (text), e.g. "Fire photographs well."
   A hint only; the player still does the action.
 - Categories: body work (pose, drag into light, **relocate body to rich suburb**), scene
