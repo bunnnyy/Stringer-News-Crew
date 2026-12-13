@@ -388,10 +388,27 @@
       "title": "First person: camcorder to the eye, aim dot only on grabbables, calmer head bob",
       "spec": "specs/p2-first-person.md",
       "assigned": "Stringer · Build",
+      "merged": true,
+      "passes": false,
+      "commit": null,
+      "notes": "Prototype 1 revision. Director: \"Yes, queue them\" (2026-12-13). Scope: 1-6 accepted; cops/render/debug added (OrbitCamera.Snap callers). Test-change approval: HitchReproTest OrbitCamera.Snap() -> FirstPersonCamera.Snap() (orbit camera removed by spec; same purpose). Grab dot changed to the director pick \"A - Dot on the surface\" (mockups/approved/p2-grab-dot-1.png); lift from that point; dot on placed props too; fix GRAB_ARM underscore. Merged 2026-12-13 with the outline (grab-dot change arrived late) -> p2-grab-dot. Test-change 2 (HitchRepro worst frame) REFUSED as \"<=1% slow frames\" (the pre-fix run, 19/2400 = 0.8%, would pass); APPROVED instead: zero frames over 33.3 ms after 1 s warm-up; count over 16.6 ms is logged, not asserted.",
+      "files_checked": null
+    },
+    {
+      "id": "p2-grab-dot",
+      "batch": 2,
+      "areas": [
+        "staging",
+        "ui",
+        "player"
+      ],
+      "title": "Grab dot painted on the surface; lift from that point (replaces the outline)",
+      "spec": "specs/p2-grab-dot.md",
+      "assigned": null,
       "merged": false,
       "passes": false,
       "commit": null,
-      "notes": "Prototype 1 revision. Director: \"Yes, queue them\" (2026-12-13). Scope: 1-6 accepted; cops/render/debug added (OrbitCamera.Snap callers). Test-change approval: HitchReproTest OrbitCamera.Snap() -> FirstPersonCamera.Snap() (orbit camera removed by spec; same purpose). Grab dot changed to the director pick \"A - Dot on the surface\" (mockups/approved/p2-grab-dot-1.png); lift from that point; dot on placed props too; fix GRAB_ARM underscore.",
+      "notes": "Director pick \"A - Dot on the surface\"; follow-up from p2-first-person.",
       "files_checked": null
     },
     {
