@@ -96,6 +96,12 @@
         "tools/**",
         "docs/PROGRESS.md"
       ]
+    },
+    "mockups": {
+      "desc": "Throwaway comparison renders for the director (Build writes mockups/look-options only)",
+      "paths": [
+        "mockups/look-options/**"
+      ]
     }
   },
   "items": [
@@ -325,6 +331,44 @@
       "passes": true,
       "commit": "0a59e9a",
       "notes": "Prototype 1. Mockup picked: \"B - Freeze frame (Recommended)\" (mockups/approved/p1-results-2.png). Ends batch 1: first playable ship. Scope: all 5 accepted; take clock + cop timer from scene load (Golden-on-first-move only gates the intro line); recording area added (PreviewForShot adds its clip). Merged 2026-12-13: PlayMode take-loop test passes; pair layout matches; fixed Peak Heat threshold fallback. First ship running.",
+      "files_checked": null
+    },
+    {
+      "id": "bug-p1-hitches",
+      "batch": 2,
+      "areas": [
+        "staging",
+        "cops",
+        "debug",
+        "render",
+        "project",
+        "shared",
+        "player"
+      ],
+      "title": "Fix the stutter when dragging a body or near the cop car; cap the frame rate",
+      "spec": "specs/bug-p1-hitches.md",
+      "assigned": "Stringer · Build",
+      "merged": false,
+      "passes": false,
+      "commit": null,
+      "notes": "Bug from the Prototype 1 gate: \"lots of lag when i go near cop/cop car\"; \"i also lag like crazy moving a body\". Bugs are always queued.",
+      "files_checked": null
+    },
+    {
+      "id": "look-options",
+      "batch": 2,
+      "areas": [
+        "world",
+        "render",
+        "mockups"
+      ],
+      "title": "Four pictures of the crash in different pixel looks for the director to pick from",
+      "spec": "specs/look-options.md",
+      "assigned": null,
+      "merged": false,
+      "passes": false,
+      "commit": null,
+      "notes": "Director chose \"Show me pictures first\" for the look. Throwaway renders; holds world/render only after bug-p1-hitches merges.",
       "files_checked": null
     }
   ]
