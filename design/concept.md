@@ -125,7 +125,7 @@ sinkhole, raccoon at city council). Weather/calendar shift the mix.
   teddy, small shoe) may hint at an off-screen story for staging combos.
 - **Art style:** low-poly 3D with hand-painted pixel textures, rendered at a reduced internal
   Current pick (Prototype 1 gate): pixel scale 2 with a reduced, dithered palette (look B); all values are tuning.
-  Art direction: "Painted Blocks" (gritty NYC/Boston: chunky low-poly, hand-painted pixel textures ~10 texels/m,
+  Art direction: "Painted Blocks" (gritty NYC/Boston: chunky low-poly, hand-painted pixel textures,
   muted dirty colours, purple-grey night, light only from visible sources). Full rules: design/art-bible.md.
   resolution (pixel scale is a setting), point-filtered. Heavy fog, muted palette, pixel font UI,
   floating "+$" popups. Night city: sodium-orange streetlights, red/blue cop lights in fog, wet roads.

@@ -1,0 +1,13 @@
+/* Material sheet for the picked art direction. Annotation styling only; the cubes are the painted look. */
+.sheet { width: 1920px; background: #000; }
+.page { position: relative; width: 1920px; height: 1080px; background: #16131c; padding: 26px 30px; color: #fff; font-family: "Term"; }
+.page h1 { font-family: "Pixel"; font-size: 22px; color: #e6e0d2; margin: 0 0 6px 700px; font-weight: normal; }
+.page .sub { font-size: 24px; color: #8a909b; margin: 0 0 14px 700px; }
+.grid { display: grid; grid-template-columns: repeat(6, 300px); gap: 10px 12px; }
+.tile canvas.mat { width: 300px; height: 300px; image-rendering: pixelated; display: block; }
+.tile b { display: block; font-family: "Pixel"; font-size: 13px; color: #ffd08a; font-weight: normal; margin: 2px 0 4px; }
+.tile .ramp { display: flex; gap: 3px; margin-bottom: 4px; } .tile .ramp i { width: 28px; height: 12px; border: 2px solid #000; }
+.tile p { font-size: 19px; line-height: 1; color: #d8d2c4; height: 38px; overflow: hidden; }
+.notes { padding: 24px 40px; background: #0d1a33; color: #fff; font-family: "Term"; font-size: 27px; line-height: 1.12; border-top: 6px solid #2c6fff; }
+.notes h2 { font-family: "Pixel"; font-size: 18px; color: #8fb6ff; margin: 0 0 12px; }
+.notes b { color: #ffd08a; font-weight: normal; } .notes p { margin-bottom: 8px; }

@@ -7,7 +7,7 @@ game is all placeholder."; refs: a hand-painted pixel-texture low-poly diorama r
 satirical shooter mall ("like these 2 kinda"); "Im asking for more than just apellete changes, i want complete different
 art directions. But the general vibe Of C is cool. But yeah give me more drastic variety please"; "Not just drawing
 styles, but way of doing the 3d models, everything". Research: "Research how other games make their art direction
-sheets/documents ... we will continously flesh out the document till we have everything" -> ART-BIBLE.md.
+sheets/documents ... we will continously flesh out the document till we have everything" -> design/art-bible.md.
 
 Every picture: the same rough block with the crash, as a small isometric diorama (a style frame, not a game view),
 drawn by diorama.js: one scene, four ways of building and drawing it. Adults only; no real names or brands.

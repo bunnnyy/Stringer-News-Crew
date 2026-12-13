@@ -1,7 +1,7 @@
 # Stringer: News Crew - art bible (living draft)
 
 Draft by Stringer · Mockups. Each section fills in as the director picks mockups; open sections say what decides them.
-The Manager decides where the finished bible lives (design/concept.md "Look & feel" points to it).
+This is the one home for art rules (design/concept.md "Look & feel" points here); kept by Stringer · Mockups.
 
 How other teams do it (research, 2026-12-13): an art bible is written after the design doc and before art production,
 and is the one reference every asset is checked against. Common sections: art style and pillars, references and
@@ -54,12 +54,22 @@ in fog; light only from things you can see.
 Open: proportions sheet (how chunky, how big props are against people).
 
 ## 6. Materials and textures
-- Hand-painted pixel textures, about 10 texels per metre, point-filtered, picked from the palette.
-- Painting rules: every brick has a lit top edge and a darker left edge; odd bricks off-colour; soot rises from the
-  ground about 1.3 m; rust and dirt drip under windows and sills; grime collects in corners; asphalt is patched,
-  cracked, stained; sidewalks have slab joints, cracks and gum.
-Open: a material sheet (brick, concrete, asphalt, car paint, metal, glass, cloth, skin, cardboard, wood) with one
-swatch each.
+Picked 2026-12-13: "B - Grimy Detail" (mockups/approved/art-materials-2.png).
+- Hand-painted pixel textures, **12 texels per metre** on every asset (a 2 m wall is a 24 x 24 texture), point-filtered.
+- **5 shades per material ramp**, hard steps between shades (no blended gradients inside a texture).
+- **Heavy grime**: soot rising about 1.3 m from the ground, stains, drips under sills, rust blooms, odd dirty bricks,
+  grime collecting in corners. Nothing is ever clean.
+- Painting rules: bricks have a lit top edge and a darker left edge; sidewalks are 1.5 m slabs with joints, cracks and
+  gum; asphalt is patched and cracked with faded line paint; car paint has one clearcoat streak, dents and rust at the
+  sills; metal is black iron with rust; glass is dark with one streak, lit panes glow; cloth is a fine dull weave;
+  skin is smooth with few shades; trash bags have folds and one hard shine; cardboard has ribs, tape and printed marks.
+- Ramps (dark to light): brick #5e3224 #743f30 #844a36 #925440 #b87a58; painted brick #6a635a #787066 #857c70 #90877a
+  (peel #d2c4a0); sidewalk #6e685c #7a7466 #857c70 #8e8676 #a49c8c; asphalt #1e1d21 #242327 #2a292d #302f33 (line
+  #c8ac54); car paint #34444c #3e5058 #4a5e68 #56707a #86a2ac; metal #121014 #18161a #211e20 #2e2a2c (rust #5a3220
+  #74422a #8e5634); glass #0e141a #1a2228 #26323a #4e6670 (lit #f6cc88); wood #3e2a1a #4a3220 #5e4028 #7a5a3a #9a7a52;
+  cloth #1e1a18 #24201c #2e2a26 #38322c #4e463e; skin #6a4e3a #7a5c46 #8a6a52 #a07c60 #b89474; trash bag #0c0c0e
+  #141416 #1c1c20 #2a2a30 #5a5a66; cardboard #6a4c2e #7a5a36 #8e6a42 #a07a4a #c0a06c.
+- Watch: fine texels can shimmer far away; fog and the dither hide it (point filter, no mipmap blur).
 
 ## 7. Environments
 Open: the block kit (tenements, bodegas, stoops, fire escapes, water towers, wires, trash, steam), districts and how
