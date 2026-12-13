@@ -554,7 +554,7 @@
       "merged": true,
       "passes": false,
       "commit": null,
-      "notes": "From the director's preview play. Bugs/fixes to listed items are always queued. Scope: all 10 accepted (hold 120 deg/s, stand lends its light to the preview, screen-rect picking in the trunk, crouch hold Ctrl 1.0 m eye, jump 0.9 m, bob 0.005/0.2). Merged 2026-12-13: trunk dark cause = fake cone near-camera fade (own trunk cone material); EditMode 23/23, PlayMode 11/11, HitchRepro 5.8 ms. Follow-up decided by Manager: E by context (item in hand = turn; empty hands = trunk/pick up), done before payoffs.",
+      "notes": "From the director's preview play. Bugs/fixes to listed items are always queued. Scope: all 10 accepted (hold 120 deg/s, stand lends its light to the preview, screen-rect picking in the trunk, crouch hold Ctrl 1.0 m eye, jump 0.9 m, bob 0.005/0.2). Merged 2026-12-13: trunk dark cause = fake cone near-camera fade (own trunk cone material); EditMode 23/23, PlayMode 11/11, HitchRepro 5.8 ms. Follow-up decided by Manager: E by context (item in hand = turn; empty hands = trunk/pick up), done before payoffs. E-by-context follow-up done; bag and trunk PlayMode tests pass.",
       "files_checked": null
     },
     {
@@ -572,7 +572,7 @@
       "merged": false,
       "passes": false,
       "commit": null,
-      "notes": "Prototype 1 revision. Director: \"Yes, queue them\" (2026-12-13).",
+      "notes": "Prototype 1 revision. Director: \"Yes, queue them\" (2026-12-13). Scope: all 9 accepted. Test-change approval: GradingRulesTests.ContinuityAndCombo broken-case score x1.5 and flags FactCheck|Combo, comment updated (spec lowers Family Tragedy to car seat + 1 other family prop).",
       "files_checked": null
     },
     {
