@@ -1,0 +1,13 @@
+/* Effects sheet. Annotation styling only. */
+.sheet { width: 1920px; background: #000; }
+.page { position: relative; width: 1920px; height: 1000px; background: #16131c; padding: 24px 40px; color: #fff; font-family: "Term"; }
+.page h1 { font-family: "Pixel"; font-size: 22px; color: #e6e0d2; margin: 0 0 6px 680px; font-weight: normal; }
+.page .sub { font-size: 24px; color: #8a909b; margin: 0 0 22px 680px; }
+.row { display: flex; gap: 48px; } .row canvas.fx { width: 256px; height: 256px; image-rendering: pixelated; display: block; }
+.row b, .strip-h { display: block; font-family: "Pixel"; font-size: 13px; color: #ffd08a; font-weight: normal; margin: 8px 0 2px; }
+.row p { font-size: 20px; line-height: 1; color: #d8d2c4; width: 256px; }
+.strip-h { margin-top: 40px; margin-bottom: 10px; }
+.flip { display: flex; gap: 12px; } .flip canvas.fx { width: 256px; height: 256px; image-rendering: pixelated; }
+.notes { padding: 24px 40px; background: #0d1a33; color: #fff; font-family: "Term"; font-size: 27px; line-height: 1.12; border-top: 6px solid #2c6fff; }
+.notes h2 { font-family: "Pixel"; font-size: 18px; color: #8fb6ff; margin: 0 0 12px; }
+.notes b { color: #ffd08a; font-weight: normal; } .notes p { margin-bottom: 8px; }

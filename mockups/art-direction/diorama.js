@@ -41,6 +41,7 @@
   STYLES.shadow = Object.assign({}, STYLES.mix, { mode: 'shadow', bg: ['#0a0b14', '#1c1630'], amb: [0.3, 0.3, 0.4], grain: 0, levels: 0, desat: 0, li: 1.25 });
   STYLES.voxel = Object.assign({}, STYLES.mix, { voxel: 0.4, levels: 0, dither: false, desat: 0.05, grain: 0, bg: ['#16131c', '#16131c'], amb: [0.5, 0.46, 0.64] });
   STYLES.facet = Object.assign({}, STYLES.ink, { facet: true });
+  STYLES.lowpoly = Object.assign({}, STYLES.mix, { flatpoly: true, facet: true, levels: 0, dither: false, desat: 0.05, grain: 0, bg: ['#1c1820', '#1c1820'], amb: [0.5, 0.46, 0.64] });
   STYLES.paper = Object.assign({}, STYLES.mix, { paper: true, levels: 0, dither: false, desat: 0, grain: 0.07, bg: ['#120f16', '#120f16'], amb: [0.36, 0.32, 0.44], li: 1.4 });
   function draw(cv) {
     const st = {}; const raw = STYLES[cv.dataset.style || 'painted'];
@@ -72,6 +73,9 @@
       if (Math.abs(det) < 1e-6) return;
       const xs = [p0[0], pu[0], pv[0], pu[0] + sv[0]], ys = [p0[1], pu[1], pv[1], pu[1] + sv[1]];
       const lu = Math.hypot(...U), lv = Math.hypot(...V);
+      let flatC = null; if (st.flatpoly) { let a = [0, 0, 0], n0 = 0; for (let i = 0; i < 5; i++) for (let j = 0; j < 5; j++) { const uu = (i + 0.5) / 5, vv = (j + 0.5) / 5;
+        const t = tex(uu * lu, vv * lv, [O[0] + U[0] * uu + V[0] * vv, O[1] + U[1] * uu + V[1] * vv, O[2] + U[2] * uu + V[2] * vv]); if (t && !t[3]) { a[0] += t[0]; a[1] += t[1]; a[2] += t[2]; n0++; } }
+        if (n0) flatC = a.map((v) => v / n0); }
       for (let y = Math.max(0, Math.floor(Math.min(...ys))); y <= Math.min(H - 1, Math.ceil(Math.max(...ys))); y++)
         for (let x = Math.max(0, Math.floor(Math.min(...xs))); x <= Math.min(W - 1, Math.ceil(Math.max(...xs))); x++) {
           const qx = x + 0.5 - p0[0], qy = y + 0.5 - p0[1], u = (qx * sv[1] - qy * sv[0]) / det, v = (su[0] * qy - su[1] * qx) / det;
@@ -86,6 +90,7 @@
             tint = 0.86 + 0.28 * hash(iu * 2 + tr + nid * 5, iv); }
           const Pq = (st.voxel) ? [O[0] + U[0] * uu + V[0] * vv, O[1] + U[1] * uu + V[1] * vv, O[2] + U[2] * uu + V[2] * vv] : P;
           let t = tex(uu * lu, vv * lv, Pq); if (!t) continue;
+          if (flatC && !t[3]) t = flatC.slice();
           if (st.paper && !t[3] && (u * lu < 0.06 || (1 - u) * lu < 0.06 || v * lv < 0.06 || (1 - v) * lv < 0.06)) t = [236, 230, 214];
           dep[k] = d;
           let c; if (t[3]) { c = t; put(k, t, null, 1); } else { const L = light(st.facet ? P : Pq, n); let g2 = mul(st.voxel ? t : grainy(t, u * lu + P[0] * 0.37, v * lv + P[2] * 0.41), tint * (edgeC ? 0.78 : 1));

@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Effects sheet A - Pixel Sprites</title>
+<link rel="stylesheet" href="../_kit/kit.css">
+<link rel="stylesheet" href="vfx.css">
+</head>
+<body>
+<div class="sheet">
+<div class="page">
+  <h1>EFFECTS (annotation)</h1>
+  <div class="sub">Hand-drawn flipbook sprites: hard-edged shapes in 3-5 colours, stepped glows, single-pixel sparks.</div>
+  <div class="row">
+    <div><canvas class="fx" data-fx="fire" data-style="sprite"></canvas><b>FIRE</b><p>Burning fuel and a tyre, with smoke.</p></div>
+    <div><canvas class="fx" data-fx="smoke" data-style="sprite"></canvas><b>SMOKE</b><p>A column off the wreck.</p></div>
+    <div><canvas class="fx" data-fx="steam" data-style="sprite"></canvas><b>STEAM</b><p>From the manhole stack.</p></div>
+    <div><canvas class="fx" data-fx="flare" data-style="sprite"></canvas><b>FLARE</b><p>Red glow and sparks.</p></div>
+    <div><canvas class="fx" data-fx="glass" data-style="sprite"></canvas><b>GLASS</b><p>A window breaking.</p></div>
+    <div><canvas class="fx" data-fx="coplights" data-style="sprite"></canvas><b>COP LIGHTS</b><p>Red and blue in the fog.</p></div>
+  </div>
+  <b class="strip-h">FIRE, 4 FRAMES (FLIPBOOK)</b>
+  <div class="flip"><canvas class="fx" data-fx="fire" data-style="sprite" data-frame="0"></canvas><canvas class="fx" data-fx="fire" data-style="sprite" data-frame="1"></canvas><canvas class="fx" data-fx="fire" data-style="sprite" data-frame="2"></canvas><canvas class="fx" data-fx="fire" data-style="sprite" data-frame="3"></canvas></div>
+  <div class="option">A - Pixel Sprites</div>
+</div>
+<div class="notes">
+  <h2>A - PIXEL SPRITES (annotation)</h2>
+  <p><b>Built as.</b> Hand-drawn pixel flipbooks (about 6-8 frames), camera-facing, palette-locked.</p>
+  <p><b>Look.</b> Crisp and graphic, glows in hard rings, sparks as single pixels. Classic pixel-art games.</p>
+  <p><b>Fit / risk.</b> Matches the pixel UI; a bit flat next to the 3D world, every effect is hand-animated.</p>
+</div>
+</div>
+<script src="vfx.js"></script>
+</body>
+</html>

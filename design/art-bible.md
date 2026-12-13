@@ -111,7 +111,15 @@ Picked 2026-12-13: "C - Story-Worn" (mockups/approved/art-props-3.png).
 Open: ghost-preview look while placing (mockups/approved/p2-hotbar-1.png shows a pale see-through copy).
 
 ## 10. VFX
-Open: fire, smoke, steam, flare, fuel trail, glass, VHS camera image.
+Picked 2026-12-13: "C - Painted Glow" (mockups/approved/art-vfx-3.png).
+- **Built as** camera-facing billboards with painted, scrolling noise textures (12 texels per metre) plus soft additive
+  glows; the game's 24-level dither turns the softness into pixels. Few hand-animated frames: the noise scrolls.
+- **Fire:** hot white-yellow core, orange body, dark red edges, a warm glow that bleeds into the fog; smoke rises off it.
+- **Smoke and steam:** airy, soft-edged columns (smoke dark grey, steam pale) that drift and widen as they rise.
+- **Flare:** a strong red glow with short spark streaks; **glass:** bright glints and streaks flying out.
+- **Cop lights:** red and blue glows washing through the fog, alternating.
+- **Light budget:** glows are fake (emissive + additive), never extra real lights; at most 8 real lights per scene
+  (section 4). Particles are pooled (Game/CLAUDE.md).
 
 ## 11. UI
 Settled: pixel font, paper white and sodium orange, hard black shadow, side-rails viewfinder, tape tiles, bottom

@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Effects sheet C - Painted Glow</title>
+<link rel="stylesheet" href="../_kit/kit.css">
+<link rel="stylesheet" href="../art-vfx/vfx.css">
+</head>
+<body>
+<div class="sheet">
+<div class="page">
+  <h1>EFFECTS (annotation)</h1>
+  <div class="sub">Soft painted billboards with noise, additive glows, broken up by the game dither.</div>
+  <div class="row">
+    <div><canvas class="fx" data-fx="fire" data-style="painted"></canvas><b>FIRE</b><p>Burning fuel and a tyre, with smoke.</p></div>
+    <div><canvas class="fx" data-fx="smoke" data-style="painted"></canvas><b>SMOKE</b><p>A column off the wreck.</p></div>
+    <div><canvas class="fx" data-fx="steam" data-style="painted"></canvas><b>STEAM</b><p>From the manhole stack.</p></div>
+    <div><canvas class="fx" data-fx="flare" data-style="painted"></canvas><b>FLARE</b><p>Red glow and sparks.</p></div>
+    <div><canvas class="fx" data-fx="glass" data-style="painted"></canvas><b>GLASS</b><p>A window breaking.</p></div>
+    <div><canvas class="fx" data-fx="coplights" data-style="painted"></canvas><b>COP LIGHTS</b><p>Red and blue in the fog.</p></div>
+  </div>
+  <b class="strip-h">FIRE, 4 FRAMES (FLIPBOOK)</b>
+  <div class="flip"><canvas class="fx" data-fx="fire" data-style="painted" data-frame="0"></canvas><canvas class="fx" data-fx="fire" data-style="painted" data-frame="1"></canvas><canvas class="fx" data-fx="fire" data-style="painted" data-frame="2"></canvas><canvas class="fx" data-fx="fire" data-style="painted" data-frame="3"></canvas></div>
+  <div class="option suggested">C - Painted Glow</div>
+</div>
+<div class="notes">
+  <h2>C - PAINTED GLOW (annotation)</h2>
+  <p><b>Built as.</b> Camera-facing billboards with painted, scrolling noise textures (12 texels/m) plus soft additive glows; the 24-level dither turns the softness into pixels.</p>
+  <p><b>Look.</b> Airy smoke and steam, hot cores, light that bleeds into the fog; closest to the painted world and the light rules.</p>
+  <p><b>Fit / risk.</b> Fewest hand-animated frames (noise scrolls); glows must respect the light budget (fake glows, few real lights).</p>
+</div>
+</div>
+<script src="../art-vfx/vfx.js"></script>
+</body>
+</html>

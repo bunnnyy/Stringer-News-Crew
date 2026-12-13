@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Effects sheet B - Low-Poly Particles</title>
+<link rel="stylesheet" href="../_kit/kit.css">
+<link rel="stylesheet" href="vfx.css">
+</head>
+<body>
+<div class="sheet">
+<div class="page">
+  <h1>EFFECTS (annotation)</h1>
+  <div class="sub">Effects made of real little shapes: tumbling triangles for fire and sparks, faceted blobs for smoke.</div>
+  <div class="row">
+    <div><canvas class="fx" data-fx="fire" data-style="poly"></canvas><b>FIRE</b><p>Burning fuel and a tyre, with smoke.</p></div>
+    <div><canvas class="fx" data-fx="smoke" data-style="poly"></canvas><b>SMOKE</b><p>A column off the wreck.</p></div>
+    <div><canvas class="fx" data-fx="steam" data-style="poly"></canvas><b>STEAM</b><p>From the manhole stack.</p></div>
+    <div><canvas class="fx" data-fx="flare" data-style="poly"></canvas><b>FLARE</b><p>Red glow and sparks.</p></div>
+    <div><canvas class="fx" data-fx="glass" data-style="poly"></canvas><b>GLASS</b><p>A window breaking.</p></div>
+    <div><canvas class="fx" data-fx="coplights" data-style="poly"></canvas><b>COP LIGHTS</b><p>Red and blue in the fog.</p></div>
+  </div>
+  <b class="strip-h">FIRE, 4 FRAMES (FLIPBOOK)</b>
+  <div class="flip"><canvas class="fx" data-fx="fire" data-style="poly" data-frame="0"></canvas><canvas class="fx" data-fx="fire" data-style="poly" data-frame="1"></canvas><canvas class="fx" data-fx="fire" data-style="poly" data-frame="2"></canvas><canvas class="fx" data-fx="fire" data-style="poly" data-frame="3"></canvas></div>
+  <div class="option">B - Low-Poly Particles</div>
+</div>
+<div class="notes">
+  <h2>B - LOW-POLY PARTICLES (annotation)</h2>
+  <p><b>Built as.</b> Particles that are tiny flat-shaded meshes (triangles, hexagon blobs), lit like the world.</p>
+  <p><b>Look.</b> Chunky and solid, like low-poly games; reads clearly at pixel scale 2.</p>
+  <p><b>Fit / risk.</b> Sits in the 3D world well; smoke and steam look solid rather than airy; many particles cost performance (pool them).</p>
+</div>
+</div>
+<script src="vfx.js"></script>
+</body>
+</html>
