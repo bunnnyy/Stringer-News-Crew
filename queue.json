@@ -608,7 +608,7 @@
       "merged": true,
       "passes": false,
       "commit": null,
-      "notes": "Director: \"yes queue both\". Scope: all 6 accepted (sidewalk 4 m + 0.2 kerb, buildings 2-4 storeys of 3.6 m, lamps 7.5 m with spot 18 -> 34, cars 2.0 x 1.55, eye 1.7). staging area added (props origin, trunk opening). Merged 2026-12-13: EditMode 24/24, PlayMode 11/11, HitchRepro 4.9 ms; pair before/after from the spawn.",
+      "notes": "Director: \"yes queue both\". Scope: all 6 accepted (sidewalk 4 m + 0.2 kerb, buildings 2-4 storeys of 3.6 m, lamps 7.5 m with spot 18 -> 34, cars 2.0 x 1.55, eye 1.7). staging area added (props origin, trunk opening). Merged 2026-12-13: EditMode 24/24, PlayMode 11/11, HitchRepro 4.9 ms; pair before/after from the spawn. Checks after merge: cop path on road; HitchRepro passes after resize.",
       "files_checked": null
     },
     {
@@ -628,7 +628,7 @@
       "merged": false,
       "passes": false,
       "commit": null,
-      "notes": "Director: \"queue it all yeah\" (2026-12-13).",
+      "notes": "Director: \"queue it all yeah\" (2026-12-13). Scope: all 8 accepted (Enter to sell, chyron pick 1/2, 8 s slideshow, end card; inputs for story/rival/lie default neutral; text table METRO 9 MORNING). Look: kit default now; Mockups drawing broadcast options, pick may become a small follow-up.",
       "files_checked": null
     },
     {
