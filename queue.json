@@ -455,15 +455,18 @@
         "world",
         "ui",
         "shared",
-        "project"
+        "project",
+        "player",
+        "render",
+        "debug"
       ],
       "title": "The car trunk holds everything you own; drag what you want into the bag",
       "spec": "specs/p2-trunk-loadout.md",
-      "assigned": null,
+      "assigned": "Stringer · Build",
       "merged": false,
       "passes": false,
       "commit": null,
-      "notes": "Prototype 1 revision. Director: \"Yes, queue them\" (2026-12-13).",
+      "notes": "Prototype 1 revision. Director: \"Yes, queue them\" (2026-12-13). Scope: all 7 accepted (stack moves, new CameraLight/CamcorderTape items, owned props start hidden, trunk outline as in the picked mockup).",
       "files_checked": null
     },
     {
