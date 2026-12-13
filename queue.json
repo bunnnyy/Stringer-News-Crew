@@ -196,7 +196,7 @@
       "merged": false,
       "passes": false,
       "commit": null,
-      "notes": "Prototype 1. Pure C#, EditMode tests; can be built any time.",
+      "notes": "Prototype 1. Pure C#, EditMode tests; can be built any time. Scope: all 8 accepted (tuning SO in own asmdef; Victim role mapped by viewfinder; tags whole clip, breakdown best window).",
       "files_checked": null
     },
     {
