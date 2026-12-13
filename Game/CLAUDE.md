@@ -16,6 +16,8 @@ Unity 6.3 LTS (6000.3.28f1), URP 17.3, Input System, Unity Test Framework. Windo
   - Incidents simulate only near players; far ones are data only.
   - Pixel render: low internal resolution, point-filtered upscale. The pixel scale is a player setting.
   - No per-frame allocations in Update paths (no LINQ, no string building, no boxing).
+  - Anything first shown mid-play (hidden objects, new materials, lights, decals) is added to RenderWarmup,
+    or its first appearance stalls on a shader compile.
 - **Tuning numbers in ScriptableObjects** (Game/Assets/Tuning/ or a prototype's Tuning/ folder), with
   [Tooltip] in plain words and [Range] where sensible, so the director can change them in the Inspector.
   No gameplay magic numbers in code.
