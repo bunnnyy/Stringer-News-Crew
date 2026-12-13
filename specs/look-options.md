@@ -28,3 +28,10 @@ Size: small. Throwaway comparison; nothing here changes the shipped look until t
 
 ## Open questions
 - None.
+
+## Option E (added)
+- The director: "Render option E". E = B's world (pixel scale 2, about 540 px high) with ordered dithering instead
+  of hard colour steps, fog tuned so distance is swallowed rather than pixelated; inside the camcorder viewfinder
+  D's chunky VHS look (pixel scale 4) with the grain at about half of today's.
+- Output: mockups/look-options/E-milder-dither-vhs-camera.png (same two views) and the sheet updated to five.
+- [ ] E picture exists; Stringer · Manager sends it with A-D.
