@@ -639,7 +639,10 @@
         "world",
         "rules",
         "project",
-        "debug"
+        "debug",
+        "shared",
+        "ui",
+        "news"
       ],
       "title": "The crash tells its story: phone, adult shoe, takeout, leash, hazards",
       "spec": "specs/p3-story-kit.md",
@@ -647,7 +650,7 @@
       "merged": false,
       "passes": false,
       "commit": null,
-      "notes": "Director: \"queue it all yeah\" (2026-12-13). Vibe pick A.",
+      "notes": "Director: \"queue it all yeah\" (2026-12-13). Vibe pick A. Scope: all 8 accepted (scene-only story props, baggable; STORY DETAILS on 2+ in a sample; Blinker; adult work shoe 0.29 m).",
       "files_checked": null
     },
     {
