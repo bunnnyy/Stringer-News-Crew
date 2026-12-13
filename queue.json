@@ -301,10 +301,10 @@
       "title": "Frame-time overlay (F3), a perf log in builds, and one speed test",
       "spec": "specs/p1-perf-probe.md",
       "assigned": "Stringer · Build",
-      "merged": false,
+      "merged": true,
       "passes": false,
       "commit": null,
-      "notes": "User: 'Yes please' to adding speed tests and a frame-time log; 'dont overtest/overcheck stuff please, Goal is to get the game going'. One speed test only, full suite only. Scope: 1-5 accepted; 6 change: rename company Stringer / product Stringer News Crew; headless preview build must not repoint the desktop shortcut.",
+      "notes": "User: 'Yes please' to adding speed tests and a frame-time log; 'dont overtest/overcheck stuff please, Goal is to get the game going'. One speed test only, full suite only. Scope: 1-5 accepted; 6 change: rename company Stringer / product Stringer News Crew; headless preview build must not repoint the desktop shortcut. Merged 2026-12-13: speed test median main 0.34 ms, physics 0.31 ms (3 dragged ragdolls, headless); preview build wrote a perf CSV, no exceptions. Rename + --no-shortcut not done (messages crossed) -> moved into p1-take-loop.",
       "files_checked": null
     },
     {
@@ -313,15 +313,16 @@
       "areas": [
         "ui",
         "shared",
-        "project"
+        "project",
+        "tools"
       ],
       "title": "One take from arrival to the grade breakdown, then restart",
       "spec": "specs/p1-take-loop.md",
-      "assigned": null,
+      "assigned": "Stringer · Build",
       "merged": false,
       "passes": false,
       "commit": null,
-      "notes": "Prototype 1. Mockup picked: \"B - Freeze frame (Recommended)\" (mockups/approved/p1-results-2.png). Ends batch 1: first playable ship.",
+      "notes": "Prototype 1. Mockup picked: \"B - Freeze frame (Recommended)\" (mockups/approved/p1-results-2.png). Ends batch 1: first playable ship. Also: rename company Stringer / product Stringer News Crew; tools/build.mjs --no-shortcut for headless-only builds.",
       "files_checked": null
     }
   ]
