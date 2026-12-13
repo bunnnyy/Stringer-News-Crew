@@ -178,10 +178,10 @@
       "title": "A ragdoll crash victim and eight props to stage the scene with",
       "spec": "specs/p1-victim-props.md",
       "assigned": "Stringer · Build",
-      "merged": false,
+      "merged": true,
       "passes": false,
       "commit": null,
-      "notes": "Prototype 1. Scope: all 8 accepted (code-built ragdoll, flares no real light, clamp light = 3rd real light, props laid out in scene with ResetToBag).",
+      "notes": "Prototype 1. Scope: all 8 accepted (code-built ragdoll, flares no real light, clamp light = 3rd real light, props laid out in scene with ResetToBag). Merged 2026-12-13: EditMode 9/9, PlayMode 1/1; real lights 3. Gap: flares do not light the victim -> p1-flare-light.",
       "files_checked": null
     },
     {
@@ -192,11 +192,27 @@
       ],
       "title": "The grading rules: how every fifth of a second of footage is scored",
       "spec": "specs/p1-grading-rules.md",
-      "assigned": null,
+      "assigned": "Stringer · Build",
       "merged": false,
       "passes": false,
       "commit": null,
       "notes": "Prototype 1. Pure C#, EditMode tests; can be built any time.",
+      "files_checked": null
+    },
+    {
+      "id": "p1-flare-light",
+      "batch": 1,
+      "areas": [
+        "staging",
+        "project"
+      ],
+      "title": "Lit flares really light the victim and props near them",
+      "spec": "specs/p1-flare-light.md",
+      "assigned": null,
+      "merged": false,
+      "passes": false,
+      "commit": null,
+      "notes": "Gap from p1-victim-props merge: the dead-light corner stays black with flares lit. Uses the spare 4th real light (cop car has none).",
       "files_checked": null
     },
     {
