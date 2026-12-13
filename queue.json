@@ -1,83 +1,265 @@
 {
   "how": "The work order, top to bottom. Owner: Stringer · Manager (the only writer). Stringer · Build works items one at a time in this order, inside each item's areas, and reports merges to the Manager. An item holds its areas from assignment until merged. Run `node .claude/hooks/guard.mjs queue` after every change; it must print fine. Fields: id, batch, areas, title, spec, assigned, merged, passes, commit, notes, files_checked.",
   "areas": {
-    "rules":     { "desc": "Pure C# rules (grading, Heat) and their EditMode tests", "paths": ["Game/Assets/Prototype1/Rules/**", "Game/Assets/Prototype1/Rules.meta"] },
-    "player":    { "desc": "Third-person character, movement, follow camera", "paths": ["Game/Assets/Prototype1/Player/**", "Game/Assets/Prototype1/Player.meta"] },
-    "staging":   { "desc": "Grab, gaffer tape, props, ragdoll victim", "paths": ["Game/Assets/Prototype1/Staging/**", "Game/Assets/Prototype1/Staging.meta"] },
-    "recording": { "desc": "Camcorder, viewfinder, sampling the shot", "paths": ["Game/Assets/Prototype1/Recording/**", "Game/Assets/Prototype1/Recording.meta"] },
-    "cops":      { "desc": "The cop, vision cone, perimeter, Heat behaviour", "paths": ["Game/Assets/Prototype1/Cops/**", "Game/Assets/Prototype1/Cops.meta"] },
-    "world":     { "desc": "Street block greybox, crash set, fake lights, fog", "paths": ["Game/Assets/Prototype1/World/**", "Game/Assets/Prototype1/World.meta"] },
-    "ui":        { "desc": "HUD pieces, results screen, UI styles", "paths": ["Game/Assets/Prototype1/UI/**", "Game/Assets/Prototype1/UI.meta"] },
-    "render":    { "desc": "Pixel render feature, shaders, URP assets", "paths": ["Game/Assets/Prototype1/Render/**", "Game/Assets/Prototype1/Render.meta", "Game/Assets/Settings/**", "Game/Assets/Settings.meta"] },
-    "debug":     { "desc": "Frame-time overlay, perf log, speed tests", "paths": ["Game/Assets/Prototype1/Debug/**", "Game/Assets/Prototype1/Debug.meta"] },
-    "shared":    { "desc": "Files most features touch: input actions, scenes, take flow, shared tuning", "paths": ["Game/Assets/InputSystem_Actions.inputactions", "Game/Assets/InputSystem_Actions.inputactions.meta", "Game/Assets/Scenes/**", "Game/Assets/Scenes.meta", "Game/Assets/Prototype1/Shared/**", "Game/Assets/Prototype1/Shared.meta"] },
-    "project":   { "desc": "Packages, project settings, project-wide hard-limit tests, editor tools", "paths": ["Game/Packages/**", "Game/ProjectSettings/**", "Game/Assets/Prototype1.meta", "Game/Assets/Tests/**", "Game/Assets/Tests.meta", "Game/Assets/EditorTools/**", "Game/Assets/EditorTools.meta", "Game/.vsconfig"] },
-    "tools":     { "desc": "Test runner, ship and build scripts, git hooks", "paths": ["tools/**", "docs/PROGRESS.md"] }
+    "rules": {
+      "desc": "Pure C# rules (grading, Heat) and their EditMode tests",
+      "paths": [
+        "Game/Assets/Prototype1/Rules/**",
+        "Game/Assets/Prototype1/Rules.meta"
+      ]
+    },
+    "player": {
+      "desc": "Third-person character, movement, follow camera",
+      "paths": [
+        "Game/Assets/Prototype1/Player/**",
+        "Game/Assets/Prototype1/Player.meta"
+      ]
+    },
+    "staging": {
+      "desc": "Grab, gaffer tape, props, ragdoll victim",
+      "paths": [
+        "Game/Assets/Prototype1/Staging/**",
+        "Game/Assets/Prototype1/Staging.meta"
+      ]
+    },
+    "recording": {
+      "desc": "Camcorder, viewfinder, sampling the shot",
+      "paths": [
+        "Game/Assets/Prototype1/Recording/**",
+        "Game/Assets/Prototype1/Recording.meta"
+      ]
+    },
+    "cops": {
+      "desc": "The cop, vision cone, perimeter, Heat behaviour",
+      "paths": [
+        "Game/Assets/Prototype1/Cops/**",
+        "Game/Assets/Prototype1/Cops.meta"
+      ]
+    },
+    "world": {
+      "desc": "Street block greybox, crash set, fake lights, fog",
+      "paths": [
+        "Game/Assets/Prototype1/World/**",
+        "Game/Assets/Prototype1/World.meta"
+      ]
+    },
+    "ui": {
+      "desc": "HUD pieces, results screen, UI styles",
+      "paths": [
+        "Game/Assets/Prototype1/UI/**",
+        "Game/Assets/Prototype1/UI.meta"
+      ]
+    },
+    "render": {
+      "desc": "Pixel render feature, shaders, URP assets",
+      "paths": [
+        "Game/Assets/Prototype1/Render/**",
+        "Game/Assets/Prototype1/Render.meta",
+        "Game/Assets/Settings/**",
+        "Game/Assets/Settings.meta"
+      ]
+    },
+    "debug": {
+      "desc": "Frame-time overlay, perf log, speed tests",
+      "paths": [
+        "Game/Assets/Prototype1/Debug/**",
+        "Game/Assets/Prototype1/Debug.meta"
+      ]
+    },
+    "shared": {
+      "desc": "Files most features touch: input actions, scenes, take flow, shared tuning",
+      "paths": [
+        "Game/Assets/InputSystem_Actions.inputactions",
+        "Game/Assets/InputSystem_Actions.inputactions.meta",
+        "Game/Assets/Scenes/**",
+        "Game/Assets/Scenes.meta",
+        "Game/Assets/Prototype1/Shared/**",
+        "Game/Assets/Prototype1/Shared.meta"
+      ]
+    },
+    "project": {
+      "desc": "Packages, project settings, project-wide hard-limit tests, editor tools",
+      "paths": [
+        "Game/Packages/**",
+        "Game/ProjectSettings/**",
+        "Game/Assets/Prototype1.meta",
+        "Game/Assets/Tests/**",
+        "Game/Assets/Tests.meta",
+        "Game/Assets/EditorTools/**",
+        "Game/Assets/EditorTools.meta",
+        "Game/.vsconfig"
+      ]
+    },
+    "tools": {
+      "desc": "Test runner, ship and build scripts, git hooks",
+      "paths": [
+        "tools/**",
+        "docs/PROGRESS.md"
+      ]
+    }
   },
   "items": [
     {
-      "id": "p1-pixel-render", "batch": 1, "areas": ["render", "project"],
+      "id": "p1-pixel-render",
+      "batch": 1,
+      "areas": [
+        "render",
+        "project"
+      ],
       "title": "The pixel look: low-res image, chunky pixels, heavy fog, pixel size as a setting",
-      "spec": "specs/p1-pixel-render.md", "assigned": "Stringer · Build",
-      "merged": false, "passes": false, "commit": null,
-      "notes": "Prototype 1 from design/concept.md 'MVP / prototype goal'. User: 'First batch = Prototype 1 from concept.md'.",
+      "spec": "specs/p1-pixel-render.md",
+      "assigned": "Stringer · Build",
+      "merged": true,
+      "passes": false,
+      "commit": null,
+      "notes": "Prototype 1 from design/concept.md 'MVP / prototype goal'. User: 'First batch = Prototype 1 from concept.md'. Merged 2026-12-13: all 8 scope defaults accepted; vignette/bloom off and SSAO inactive (Build call, accepted). EditMode 6/6.",
       "files_checked": null
     },
     {
-      "id": "p1-street-block", "batch": 1, "areas": ["world", "shared"],
+      "id": "p1-street-block",
+      "batch": 1,
+      "areas": [
+        "world",
+        "shared"
+      ],
       "title": "One street block at night with a fresh car crash in it",
-      "spec": "specs/p1-street-block.md", "assigned": null,
-      "merged": false, "passes": false, "commit": null, "notes": "Prototype 1.", "files_checked": null
+      "spec": "specs/p1-street-block.md",
+      "assigned": "Stringer · Build",
+      "merged": false,
+      "passes": false,
+      "commit": null,
+      "notes": "Prototype 1.",
+      "files_checked": null
     },
     {
-      "id": "p1-walk", "batch": 1, "areas": ["player", "shared"],
+      "id": "p1-walk",
+      "batch": 1,
+      "areas": [
+        "player",
+        "shared"
+      ],
       "title": "Walk and run around in third person",
-      "spec": "specs/p1-walk.md", "assigned": null,
-      "merged": false, "passes": false, "commit": null, "notes": "Prototype 1.", "files_checked": null
+      "spec": "specs/p1-walk.md",
+      "assigned": null,
+      "merged": false,
+      "passes": false,
+      "commit": null,
+      "notes": "Prototype 1.",
+      "files_checked": null
     },
     {
-      "id": "p1-grab-tape", "batch": 1, "areas": ["staging", "shared"],
+      "id": "p1-grab-tape",
+      "batch": 1,
+      "areas": [
+        "staging",
+        "shared"
+      ],
       "title": "Grab and drag things (heavy things are slow), and gaffer-tape them in place",
-      "spec": "specs/p1-grab-tape.md", "assigned": null,
-      "merged": false, "passes": false, "commit": null, "notes": "Prototype 1.", "files_checked": null
+      "spec": "specs/p1-grab-tape.md",
+      "assigned": null,
+      "merged": false,
+      "passes": false,
+      "commit": null,
+      "notes": "Prototype 1.",
+      "files_checked": null
     },
     {
-      "id": "p1-victim-props", "batch": 1, "areas": ["staging", "shared"],
+      "id": "p1-victim-props",
+      "batch": 1,
+      "areas": [
+        "staging",
+        "shared"
+      ],
       "title": "A ragdoll crash victim and eight props to stage the scene with",
-      "spec": "specs/p1-victim-props.md", "assigned": null,
-      "merged": false, "passes": false, "commit": null, "notes": "Prototype 1.", "files_checked": null
+      "spec": "specs/p1-victim-props.md",
+      "assigned": null,
+      "merged": false,
+      "passes": false,
+      "commit": null,
+      "notes": "Prototype 1.",
+      "files_checked": null
     },
     {
-      "id": "p1-grading-rules", "batch": 1, "areas": ["rules"],
+      "id": "p1-grading-rules",
+      "batch": 1,
+      "areas": [
+        "rules"
+      ],
       "title": "The grading rules: how every fifth of a second of footage is scored",
-      "spec": "specs/p1-grading-rules.md", "assigned": null,
-      "merged": false, "passes": false, "commit": null, "notes": "Prototype 1. Pure C#, EditMode tests; can be built any time.", "files_checked": null
+      "spec": "specs/p1-grading-rules.md",
+      "assigned": null,
+      "merged": false,
+      "passes": false,
+      "commit": null,
+      "notes": "Prototype 1. Pure C#, EditMode tests; can be built any time.",
+      "files_checked": null
     },
     {
-      "id": "p1-viewfinder", "batch": 1, "areas": ["recording", "ui", "shared"],
+      "id": "p1-viewfinder",
+      "batch": 1,
+      "areas": [
+        "recording",
+        "ui",
+        "shared"
+      ],
       "title": "Raise the camcorder, record, and watch a live grade meter in the viewfinder",
-      "spec": "specs/p1-viewfinder.md", "assigned": null,
-      "merged": false, "passes": false, "commit": null, "notes": "Prototype 1. Mockup picked: \"B - Side rails (Recommended)\" (mockups/approved/p1-viewfinder-2.png).", "files_checked": null
+      "spec": "specs/p1-viewfinder.md",
+      "assigned": null,
+      "merged": false,
+      "passes": false,
+      "commit": null,
+      "notes": "Prototype 1. Mockup picked: \"B - Side rails (Recommended)\" (mockups/approved/p1-viewfinder-2.png).",
+      "files_checked": null
     },
     {
-      "id": "p1-cop-heat", "batch": 1, "areas": ["cops", "rules", "ui", "shared"],
+      "id": "p1-cop-heat",
+      "batch": 1,
+      "areas": [
+        "cops",
+        "rules",
+        "ui",
+        "shared"
+      ],
       "title": "A cop shows up after about a minute; get seen staging and your Heat rises",
-      "spec": "specs/p1-cop-heat.md", "assigned": null,
-      "merged": false, "passes": false, "commit": null, "notes": "Prototype 1. Heat rail from the picked side-rails mockup; shows in third person too.", "files_checked": null
+      "spec": "specs/p1-cop-heat.md",
+      "assigned": null,
+      "merged": false,
+      "passes": false,
+      "commit": null,
+      "notes": "Prototype 1. Heat rail from the picked side-rails mockup; shows in third person too.",
+      "files_checked": null
     },
     {
-      "id": "p1-perf-probe", "batch": 1, "areas": ["debug", "shared"],
+      "id": "p1-perf-probe",
+      "batch": 1,
+      "areas": [
+        "debug",
+        "shared"
+      ],
       "title": "Frame-time overlay (F3), a perf log in builds, and one speed test",
-      "spec": "specs/p1-perf-probe.md", "assigned": null,
-      "merged": false, "passes": false, "commit": null,
+      "spec": "specs/p1-perf-probe.md",
+      "assigned": null,
+      "merged": false,
+      "passes": false,
+      "commit": null,
       "notes": "User: 'Yes please' to adding speed tests and a frame-time log; 'dont overtest/overcheck stuff please, Goal is to get the game going'. One speed test only, full suite only.",
       "files_checked": null
     },
     {
-      "id": "p1-take-loop", "batch": 1, "areas": ["ui", "shared"],
+      "id": "p1-take-loop",
+      "batch": 1,
+      "areas": [
+        "ui",
+        "shared"
+      ],
       "title": "One take from arrival to the grade breakdown, then restart",
-      "spec": "specs/p1-take-loop.md", "assigned": null,
-      "merged": false, "passes": false, "commit": null, "notes": "Prototype 1. Mockup picked: \"B - Freeze frame (Recommended)\" (mockups/approved/p1-results-2.png). Ends batch 1: first playable ship.", "files_checked": null
+      "spec": "specs/p1-take-loop.md",
+      "assigned": null,
+      "merged": false,
+      "passes": false,
+      "commit": null,
+      "notes": "Prototype 1. Mockup picked: \"B - Freeze frame (Recommended)\" (mockups/approved/p1-results-2.png). Ends batch 1: first playable ship.",
+      "files_checked": null
     }
   ]
 }

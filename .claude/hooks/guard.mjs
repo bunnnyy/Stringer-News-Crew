@@ -93,19 +93,24 @@ function checkSizes() {
 }
 
 function blockedGit(cmd) {
-  const c = ` ${cmd.replace(/\s+/g, ' ')} `;
-  if (!/\bgit\b/.test(c)) return null;
-  if (/--no-verify\b/.test(c) || /\bcommit\b[^;&|]*\s-n\b/.test(c)) return 'Never skip hooks (--no-verify).';
-  if (/\bpush\b/.test(c) && /(\s--force\b|\s-f\b|--force-with-lease|\s\+\w)/.test(c)) return 'Never force-push. Fetch and rebase instead.';
-  if (/\bpush\b.*(\s--delete\b|\s-d\s|\s:\w)/.test(c)) return 'Never delete remote branches.';
-  if (/\bbranch\b.*\s-(d|D)\b/.test(c)) return 'Never delete branches (one branch: main).';
-  const push = c.match(/\bgit (?:-C \S+ )?push((?: [^;&|]*)?)/);
-  if (push) {
-    const parts = push[1].trim().split(' ').filter(p => p && !p.startsWith('-'));
-    if (parts.length >= 2 && !/^(main|HEAD:main|main:main|refs\/heads\/main)$/.test(parts[1])) return `Pushes go to main only (got "${parts[1]}").`;
+  // Check each git command on its own, so flags of other commands (rm -f, branch names in text) don't count.
+  for (const seg of cmd.split(/;|&&|\|\||\||\n/)) {
+    const c = ` ${seg.replace(/\s+/g, ' ')} `;
+    const git = c.match(/\bgit((?: -[cC] \S+)*) (\S+)(.*)$/);
+    if (!git) continue;
+    const [, pre, sub, rest] = git;
+    if (/--no-verify\b/.test(c)) return 'Never skip hooks (--no-verify).';
+    if (/core\.hooksPath/.test(pre)) return 'Never override hooks on the command line.';
+    if (sub === 'commit' && /\s-n\b/.test(rest)) return 'Never skip hooks (--no-verify).';
+    if (sub === 'push') {
+      if (/(\s--force\b|\s-f\b|--force-with-lease|\s\+\S)/.test(rest)) return 'Never force-push. Fetch and rebase instead.';
+      if (/(\s--delete\b|\s-d\b|\s:\S)/.test(rest)) return 'Never delete remote branches.';
+      const parts = rest.trim().split(' ').filter(p => p && !p.startsWith('-'));
+      if (parts.length >= 2 && !/^(main|HEAD:main|main:main|refs\/heads\/main)$/.test(parts[1])) return `Pushes go to main only (got "${parts[1]}").`;
+    }
+    if (sub === 'branch' && /\s-(d|D)\b|--delete\b/.test(rest)) return 'Never delete branches (one branch: main).';
+    if (sub === 'config' && /core\.hooksPath/.test(rest) && !/core\.hooksPath tools\/githooks/.test(rest) && !/--get/.test(rest)) return 'core.hooksPath must stay tools/githooks.';
   }
-  if (/core\.hooksPath/.test(c) && !/core\.hooksPath tools\/githooks/.test(c) && !/--get/.test(c)) return 'core.hooksPath must stay tools/githooks.';
-  if (/-c core\.hooksPath/.test(c)) return 'Never override hooks on the command line.';
   return null;
 }
 
