@@ -213,10 +213,10 @@
       "title": "Raise the camcorder, record, and watch a live grade meter in the viewfinder",
       "spec": "specs/p1-viewfinder.md",
       "assigned": "Stringer · Build",
-      "merged": false,
+      "merged": true,
       "passes": false,
       "commit": null,
-      "notes": "Prototype 1. Mockup picked: \"B - Side rails (Recommended)\" (mockups/approved/p1-viewfinder-2.png). Scope: all 10 accepted; render + player areas added (still-copy pass on PC_Renderer, OrbitCamera hand-over hooks).",
+      "notes": "Prototype 1. Mockup picked: \"B - Side rails (Recommended)\" (mockups/approved/p1-viewfinder-2.png). Scope: all 10 accepted; render + player areas added (still-copy pass on PC_Renderer, OrbitCamera hand-over hooks). Merged 2026-12-13: EditMode 8/8; picture pair, 5 differences listed (Heat side is cop-heat). Best still compiled, not seen. Gap: view too dark/noisy -> readability pass in p1-flare-light.",
       "files_checked": null
     },
     {
@@ -224,11 +224,14 @@
       "batch": 1,
       "areas": [
         "staging",
-        "project"
+        "project",
+        "world",
+        "render",
+        "recording"
       ],
-      "title": "Lit flares really light the victim and props near them",
+      "title": "Lit flares light the victim and props; scene made readable (lighter fog, more ambient, less grain)",
       "spec": "specs/p1-flare-light.md",
-      "assigned": null,
+      "assigned": "Stringer · Build",
       "merged": false,
       "passes": false,
       "commit": null,
