@@ -193,10 +193,28 @@
       "title": "The grading rules: how every fifth of a second of footage is scored",
       "spec": "specs/p1-grading-rules.md",
       "assigned": "Stringer · Build",
+      "merged": true,
+      "passes": false,
+      "commit": null,
+      "notes": "Prototype 1. Pure C#, EditMode tests; can be built any time. Scope: all 8 accepted (tuning SO in own asmdef; Victim role mapped by viewfinder; tags whole clip, breakdown best window). Merged 2026-12-13: EditMode 4 own tests pass; call accepted: Dark = top-scoring subject light < 0.2.",
+      "files_checked": null
+    },
+    {
+      "id": "p1-viewfinder",
+      "batch": 1,
+      "areas": [
+        "recording",
+        "ui",
+        "shared",
+        "project"
+      ],
+      "title": "Raise the camcorder, record, and watch a live grade meter in the viewfinder",
+      "spec": "specs/p1-viewfinder.md",
+      "assigned": "Stringer · Build",
       "merged": false,
       "passes": false,
       "commit": null,
-      "notes": "Prototype 1. Pure C#, EditMode tests; can be built any time. Scope: all 8 accepted (tuning SO in own asmdef; Victim role mapped by viewfinder; tags whole clip, breakdown best window).",
+      "notes": "Prototype 1. Mockup picked: \"B - Side rails (Recommended)\" (mockups/approved/p1-viewfinder-2.png).",
       "files_checked": null
     },
     {
@@ -213,24 +231,6 @@
       "passes": false,
       "commit": null,
       "notes": "Gap from p1-victim-props merge: the dead-light corner stays black with flares lit. Uses the spare 4th real light (cop car has none).",
-      "files_checked": null
-    },
-    {
-      "id": "p1-viewfinder",
-      "batch": 1,
-      "areas": [
-        "recording",
-        "ui",
-        "shared",
-        "project"
-      ],
-      "title": "Raise the camcorder, record, and watch a live grade meter in the viewfinder",
-      "spec": "specs/p1-viewfinder.md",
-      "assigned": null,
-      "merged": false,
-      "passes": false,
-      "commit": null,
-      "notes": "Prototype 1. Mockup picked: \"B - Side rails (Recommended)\" (mockups/approved/p1-viewfinder-2.png).",
       "files_checked": null
     },
     {
