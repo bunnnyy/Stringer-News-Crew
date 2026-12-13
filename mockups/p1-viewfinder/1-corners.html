@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Viewfinder option A: camcorder corners</title>
+<link rel="stylesheet" href="../_kit/kit.css">
+<link rel="stylesheet" href="vf.css">
+<style>
+  .grade-box { right: 120px; bottom: 150px; width: 420px; text-align: right; }
+  .grade-box .letter { font-size: 96px; color: var(--sodium); line-height: 1; }
+  .grade-box .lbl { font-size: 18px; color: var(--fog-light); margin-right: 16px; vertical-align: 8px; }
+  .grade-box .meter { margin-top: 14px; }
+  .grade-box .ladder { margin-top: 8px; }
+  .grade-box .tags { margin-top: 18px; text-shadow: none; }
+  .grade-box .tag { margin: 0 0 0 8px; }
+  .heat-box { left: 120px; bottom: 150px; width: 380px; }
+  .heat-box .lbl { font-size: 18px; margin-bottom: 14px; }
+  .heat-box .meter { position: relative; }
+  .pop { right: 120px; bottom: 440px; font-size: 30px; color: var(--sodium); }
+  .take-c { left: 0; right: 0; top: 100px; text-align: center; }
+  .siren-c { left: 50%; top: 140px; transform: translateX(-50%); }
+  .bark-c { left: 700px; top: 640px; }
+</style>
+</head>
+<body>
+<div class="sheet">
+<div class="frame now">
+  <canvas class="shot" data-cop="far"></canvas>
+  <div class="vhs"></div>
+  <div class="centre"></div>
+
+  <div class="rec">REC</div>
+  <div class="timecode"><span class="now-only">00:00:38:12</span><span class="later-only">00:01:04:20</span></div>
+  <div class="hud take take-c"><span class="now-only">TAKE 0:47</span><span class="later-only">TAKE 1:31</span></div>
+  <div class="hud siren siren-c now-only"><i></i>Cop ETA 0:15</div>
+  <div class="tape">TAPE <span class="now-only">2:22</span><span class="later-only">1:56</span></div>
+  <div class="battery">BATT ▮▮▮▮</div>
+
+  <!-- Live grade: letter, bar with the letter ladder, current tags -->
+  <div class="hud grade-box">
+    <div><span class="lbl">SHOT</span><span class="letter"><span class="now-only">B</span><span class="later-only">C</span></span></div>
+    <div class="meter"><i class="now-only" style="width:43%"></i><i class="later-only" style="width:27%"></i></div>
+    <div class="ladder h"><b class="F">F</b><b class="D">D</b><b class="C">C</b><b class="B">B</b><b class="A">A</b><b class="S">S</b></div>
+    <div class="tags">
+      <span class="now-only"><span class="tag tragedy">TRAGEDY</span><span class="tag spectacle">SPECTACLE</span><span class="tag penalty">DARK</span></span>
+      <span class="later-only"><span class="tag tragedy">TRAGEDY</span><span class="tag crime">CRIME</span><span class="tag penalty">OBSTRUCTED</span></span>
+    </div>
+  </div>
+  <div class="hud pop now-only">+FAMILY TRAGEDY x1.5</div>
+
+  <!-- Heat: bar with Warning / Kicked off / Tape marks -->
+  <div class="hud heat-box">
+    <div class="lbl">HEAT <span class="heatword later-only">WARNING</span></div>
+    <div class="meter heat"><i class="now-only" style="width:0%"></i><i class="later-only" style="width:38%"></i>
+      <div class="marks h"><i style="left:25%"></i><i style="left:50%"></i><i style="left:80%"></i></div></div>
+  </div>
+
+  <div class="hud bark bark-c later-only">"Hey. Back off."</div>
+  <div class="option">A - Corners</div>
+</div>
+<div class="strip">
+  <div class="mini"></div>
+  <div class="notes">
+    <h2>A - CAMCORDER CORNERS (annotation)</h2>
+    <p>Every readout sits in a corner, like a real 90s camcorder. No boxes, just text with a hard shadow. The middle of the shot stays empty.</p>
+    <p>Grade bottom-right: letter, bar, tags. Heat bottom-left. The siren warning drops in top-centre under the take clock.</p>
+    <p>Left: the same view a minute later. Cop on scene, Heat at Warning, the cop is in the way so the grade falls to C.</p>
+  </div>
+</div>
+</div>
+<script>
+  const f = document.querySelector('.frame'), c = f.cloneNode(true);
+  c.classList.replace('now', 'later'); c.querySelector('canvas').dataset.cop = 'here'; c.querySelector('canvas').dataset.tape = '1';
+  document.querySelector('.mini').appendChild(c);
+</script>
+<script src="scene.js"></script>
+</body>
+</html>

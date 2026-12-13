@@ -114,7 +114,8 @@ sinkhole, raccoon at city council). Weather/calendar shift the mix.
 - **Art style:** low-poly 3D with hand-painted pixel textures, rendered at a reduced internal
   resolution (pixel scale is a setting), point-filtered. Heavy fog, muted palette, pixel font UI,
   floating "+$" popups. Night city: sodium-orange streetlights, red/blue cop lights in fog, wet roads.
-- **Viewfinder = filter:** REC dot, timecode, battery; image quality matches camera tier.
+- **Viewfinder = filter:** REC dot, timecode, battery; image quality matches camera tier. Layout "side rails":
+  shot grade bar on the right, Heat bar on the left (Heat also shows in third person); mockups/approved/p1-viewfinder-2.png.
 - **Camera:** third-person walking/driving, first-person viewfinder when filming.
 - **Narration:** protagonist's deadpan self-help one-liners (text vs voice TBD).
 - **References:** Nightcrawler (premise/tone), Dead Rising photo mode, Content Warning,

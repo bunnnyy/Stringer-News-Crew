@@ -8,7 +8,13 @@ Size: big (feeds the grading rules).
 - Left mouse (while raised) starts and stops recording. Scroll zooms.
 - Viewfinder overlay: REC dot, timecode, tape left, battery, corner brackets, scanlines, noise that grows
   in the dark, and the live grade meter (letter, bar, current tags). "+FAMILY TRAGEDY x1.5" pops up the
-  first time a combo hits in a clip. The look comes from the user's pick in mockups/p1-viewfinder.
+  first time a combo hits in a clip.
+- Layout (the director's pick "B - Side rails", mockups/approved/p1-viewfinder-2.png): readouts in the corner
+  brackets (REC top-left, clip timecode top-right, TAPE bottom-left, BATT bottom-right), take clock top-centre,
+  a faint centre +. Shot rail on the right edge: tall bar filling upward in sodium orange, big letter and
+  "SHOT" above, F-S marks beside it at their GradingTuning thresholds (bar top = score 30, tuning), live tags
+  stacked under it. The combo pop-up ("+FAMILY TRAGEDY" / "x1.5") appears left of the bar at its fill
+  height, then fades. Live tags use the last 2 s with the clip tag rules.
 
 ## Rules
 - Camera at eye height 1.6 m, field of view 50 degrees, zoom 30-60. Walking while raised is slowed to
@@ -28,11 +34,11 @@ Size: big (feeds the grading rules).
 
 ## Done when
 - [ ] Rule test: screen area and off-centre from bounds corners (centred box, box behind camera).
-- [ ] Screenshot beside the picked mockup (mockups/approved/p1-viewfinder-*), differences fixed or listed.
+- [ ] Screenshot beside mockups/approved/p1-viewfinder-2.png, differences fixed or listed.
 
 ## Links
 - Design doc: design/concept.md "Mechanics & controls" (Record), "Video grading", "Look & feel" (Viewfinder = filter).
-- Mockups: mockups/p1-viewfinder (to be drawn by Stringer · Mockups; the user picks before this UI is built).
+- Mockups: mockups/approved/p1-viewfinder-2.png (options in mockups/p1-viewfinder/README.md).
 
 ## Open questions
 - None.

@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Viewfinder option B: side rails</title>
+<link rel="stylesheet" href="../_kit/kit.css">
+<link rel="stylesheet" href="../p1-viewfinder/vf.css">
+<style>
+  .rail { position: absolute; top: 330px; width: 32px; height: 420px; background: #000; border: 4px solid var(--fog-light); }
+  .rail > i { position: absolute; left: 0; right: 0; bottom: 0; background: var(--sodium); }
+  .rail.heat > i { background: linear-gradient(0deg, var(--cop-blue), var(--cop-red)); }
+  .rail.grade { right: 120px; } .rail.heat { left: 120px; }
+  .ladder.v { position: absolute; top: 330px; height: 420px; right: 176px; } .ladder.v b { right: 0; }
+  .gletter { right: 120px; top: 200px; font-size: 96px; color: var(--sodium); line-height: 1; }
+  .glbl { right: 120px; top: 306px; font-size: 14px; color: var(--fog-light); }
+  .tags-r { right: 120px; top: 784px; width: 320px; text-align: right; text-shadow: none; }
+  .tags-r .tag { margin: 0 0 8px 8px; }
+  .pop { right: 236px; top: 500px; font-size: 28px; color: var(--sodium); text-align: right; line-height: 1.5; }
+  .hlbl { left: 120px; top: 292px; font-size: 18px; }
+  .hwords { position: absolute; left: 172px; top: 330px; height: 420px; width: 260px; font-family: "Pixel"; font-size: 14px;
+    color: var(--fog-light); text-shadow: 2px 2px 0 #000; }
+  .hwords b { position: absolute; left: 0; font-weight: normal; transform: translateY(50%); }
+  .hwords .on { color: var(--rec); font-size: 18px; }
+  .siren-l { left: 120px; top: 196px; }
+  .take-c { left: 0; right: 0; top: 100px; text-align: center; }
+  .bark-c { left: 700px; top: 640px; }
+</style>
+</head>
+<body>
+<div class="sheet">
+<div class="frame now">
+  <canvas class="shot" data-cop="far"></canvas>
+  <div class="vhs"></div>
+  <div class="centre"></div>
+
+  <div class="rec">REC</div>
+  <div class="timecode"><span class="now-only">00:00:38:12</span><span class="later-only">00:01:04:20</span></div>
+  <div class="hud take take-c"><span class="now-only">TAKE 0:47</span><span class="later-only">TAKE 1:31</span></div>
+  <div class="tape">TAPE <span class="now-only">2:22</span><span class="later-only">1:56</span></div>
+  <div class="battery">BATT ▮▮▮▮</div>
+
+  <!-- Right rail: the shot grade fills upward from F to S -->
+  <div class="hud gletter"><span class="now-only">B</span><span class="later-only">C</span></div>
+  <div class="hud glbl">SHOT</div>
+  <div class="rail grade"><i class="now-only" style="height:43%"></i><i class="later-only" style="height:27%"></i></div>
+  <div class="ladder v">
+    <span class="now-only"><b class="F">F</b><b class="D">D</b><b class="C">C</b><b class="B on">B</b><b class="A">A</b><b class="S">S</b></span>
+    <span class="later-only"><b class="F">F</b><b class="D">D</b><b class="C on">C</b><b class="B">B</b><b class="A">A</b><b class="S">S</b></span>
+  </div>
+  <div class="hud tags-r">
+    <span class="now-only"><span class="tag tragedy">TRAGEDY</span><br><span class="tag spectacle">SPECTACLE</span><br><span class="tag penalty">DARK</span></span>
+    <span class="later-only"><span class="tag tragedy">TRAGEDY</span><br><span class="tag crime">CRIME</span><br><span class="tag penalty">OBSTRUCTED</span></span>
+  </div>
+  <div class="hud pop now-only">+FAMILY TRAGEDY<br>x1.5</div>
+
+  <!-- Left rail: Heat fills upward; the three steps are written beside it -->
+  <div class="hud siren siren-l now-only"><i></i>Cop ETA 0:15</div>
+  <div class="hud hlbl">HEAT</div>
+  <div class="rail heat"><i class="now-only" style="height:0%"></i><i class="later-only" style="height:38%"></i>
+    <div class="marks v"><i style="bottom:25%"></i><i style="bottom:50%"></i><i style="bottom:80%"></i></div></div>
+  <div class="hwords">
+    <b style="bottom:25%" class="later-only on">WARNING</b><b style="bottom:25%" class="now-only">WARNING</b>
+    <b style="bottom:50%">KICKED OFF</b><b style="bottom:80%">TAPE TAKEN</b>
+  </div>
+
+  <div class="hud bark bark-c later-only">"Hey. Back off."</div>
+  <div class="option suggested">B - Side rails</div>
+</div>
+<div class="strip">
+  <div class="mini"></div>
+  <div class="notes">
+    <h2>B - SIDE RAILS (annotation)</h2>
+    <p>Two tall bars face each other at eye level: the shot on the right climbs from F to S, Heat on the left climbs toward "Tape taken". Your shot against your risk, always in the corner of your eye.</p>
+    <p>Camera readouts stay in the corners. The combo pops out beside the shot bar. The siren warning sits on top of the Heat bar.</p>
+    <p>Left: a minute later. Cop on scene, Heat at Warning, grade down to C.</p>
+  </div>
+</div>
+</div>
+<script>
+  const f = document.querySelector('.frame'), c = f.cloneNode(true);
+  c.classList.replace('now', 'later'); c.querySelector('canvas').dataset.cop = 'here'; c.querySelector('canvas').dataset.tape = '1';
+  document.querySelector('.mini').appendChild(c);
+</script>
+<script src="../p1-viewfinder/scene.js"></script>
+</body>
+</html>
