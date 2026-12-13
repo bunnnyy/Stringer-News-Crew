@@ -110,6 +110,20 @@
         "Game/Assets/ArtTest.meta",
         "mockups/art-look-test/**"
       ]
+    },
+    "rival": {
+      "desc": "The rival stringer AI, van and vantage points",
+      "paths": [
+        "Game/Assets/Prototype1/Rival/**",
+        "Game/Assets/Prototype1/Rival.meta"
+      ]
+    },
+    "news": {
+      "desc": "Morning-news broadcast, chyron, price",
+      "paths": [
+        "Game/Assets/Prototype1/News/**",
+        "Game/Assets/Prototype1/News.meta"
+      ]
     }
   },
   "items": [
@@ -610,6 +624,99 @@
       "passes": false,
       "commit": null,
       "notes": "Director: \"yes queue both\".",
+      "files_checked": null
+    },
+    {
+      "id": "p3-story-kit",
+      "batch": 3,
+      "areas": [
+        "staging",
+        "world",
+        "rules",
+        "project",
+        "debug"
+      ],
+      "title": "The crash tells its story: phone, adult shoe, takeout, leash, hazards",
+      "spec": "specs/p3-story-kit.md",
+      "assigned": null,
+      "merged": false,
+      "passes": false,
+      "commit": null,
+      "notes": "Director: \"queue it all yeah\" (2026-12-13). Vibe pick A.",
+      "files_checked": null
+    },
+    {
+      "id": "p3-living-block",
+      "batch": 3,
+      "areas": [
+        "world",
+        "render",
+        "project",
+        "debug"
+      ],
+      "title": "The block is alive: laundromat, TVs, steam, laundry, bus, clerk, rain",
+      "spec": "specs/p3-living-block.md",
+      "assigned": null,
+      "merged": false,
+      "passes": false,
+      "commit": null,
+      "notes": "Director: \"queue it all yeah\" (2026-12-13). Vibe pick B.",
+      "files_checked": null
+    },
+    {
+      "id": "p3-arrival",
+      "batch": 3,
+      "areas": [
+        "ui",
+        "shared"
+      ],
+      "title": "Arrival like a broadcast: letterbox, scanner call, deadpan line",
+      "spec": "specs/p3-arrival.md",
+      "assigned": null,
+      "merged": false,
+      "passes": false,
+      "commit": null,
+      "notes": "Director: \"queue it all yeah\" (2026-12-13). Vibe pick C.",
+      "files_checked": null
+    },
+    {
+      "id": "p3-morning-news",
+      "batch": 3,
+      "areas": [
+        "news",
+        "ui",
+        "rules",
+        "recording",
+        "shared",
+        "project"
+      ],
+      "title": "Your best clip airs on the morning news, with a chyron choice and a price",
+      "spec": "specs/p3-morning-news.md",
+      "assigned": null,
+      "merged": false,
+      "passes": false,
+      "commit": null,
+      "notes": "Director: \"queue it all yeah\" (2026-12-13).",
+      "files_checked": null
+    },
+    {
+      "id": "p3-rival-crew",
+      "batch": 3,
+      "areas": [
+        "rival",
+        "rules",
+        "recording",
+        "shared",
+        "project",
+        "debug"
+      ],
+      "title": "A rival stringer arrives and fights you for the shot",
+      "spec": "specs/p3-rival-crew.md",
+      "assigned": null,
+      "merged": false,
+      "passes": false,
+      "commit": null,
+      "notes": "Director: \"queue it all yeah\" (2026-12-13).",
       "files_checked": null
     }
   ]
