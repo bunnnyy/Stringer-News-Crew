@@ -42,3 +42,5 @@ Writes: Game/, tools/, docs/PROGRESS.md. Never queue.json or specs.
 - Compile the way the engine does: asmdefs make separate assemblies, so a missing reference only shows in Unity.
 - A windowed editor can sit behind a modal dialog (e.g. URP material upgrade) and block the bridge; batchmode never does.
 - Never run two Unity processes on the project at once.
+- First ship: ship.mjs crashed after the commit (git() with stdio inherit returns null); fixed in tools/lib.mjs.
+  If a ship stops midway, check `git log origin/main` before redoing any step; never commit twice.
