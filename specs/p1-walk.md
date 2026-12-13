@@ -14,7 +14,8 @@ Size: small.
 - Input System actions asset (shared area): one "Player" map with all Prototype 1 actions so later items
   need not touch it: Move (WASD), Look (mouse), Run (Shift), Grab (hold F), Tape (G), RotateHeld (Q/E),
   HoldDistance (scroll), RaiseCamera (hold right mouse), Record (left mouse), Zoom (scroll while raised),
-  EndTake (hold Tab), Restart (R), Pause (Esc), PixelScale (F5).
+  EndTake (hold Tab), Restart (R), Pause (Esc). (F5 pixel scale is read by p1-pixel-render directly.)
+- The game camera is the `PixelCamera` prefab from p1-pixel-render; this item adds the orbit to it.
 - Cursor locked and hidden while playing; Esc frees it.
 - All numbers in a `PlayerTuning` ScriptableObject.
 

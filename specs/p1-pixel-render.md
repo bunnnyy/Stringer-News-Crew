@@ -9,8 +9,11 @@ Size: small.
 - Heavy fog swallows the far end of the street; colours are muted except sodium orange and cop red/blue.
 
 ## Rules
-- Internal resolution = output size / pixel scale, rounded up to whole pixels (1920x1080 at 4 = 480x270).
-  Default pixel scale 4 (design/concept.md "Art style": pixel scale is a setting).
+- Internal resolution = output size / pixel scale, rounded up to whole pixels (1920x1080 at 4 = 480x270),
+  made with URP's render scale and its Point upscale filter; the height may be 1 px under at odd window
+  sizes. Default pixel scale 4 (design/concept.md "Art style": pixel scale is a setting).
+- F5 is read straight from the keyboard (no input-actions entry) until a settings menu exists.
+- One render path: the PC URP asset on every quality level; the Mobile assets and quality level are removed.
 - Upscale with point filtering only; no anti-aliasing, no bilinear blur, no MSAA at the low resolution.
 - Fog: exponential-squared, colour #4F5663, density 0.035 (tuning). Far clip 120 m.
 - Colour grading via a URP Volume: saturation -30, slight cool shadows / warm highlights, low exposure.
@@ -18,8 +21,9 @@ Size: small.
 - Fake light cone shader: unlit, additive, fades with distance from the cone tip and with fog; used for
   streetlights, flares, clamp lights and cop lights (Game/CLAUDE.md "Few real lights").
 - Emissive material set: sodium head, lit window, cop red, cop blue, flare red.
-- One render path for the whole game; the PC URP asset only. Shadows off by default; at most 4 real
-  lights per scene (others are emissive + fake cones).
+- Shadows off by default; at most 4 real lights per scene (others are emissive + fake cones).
+- `PixelCamera` prefab (camera, night-grade Volume, controller, far clip 120 m) is the game camera that
+  later items use.
 - Pixel scale, fog and quantise values live in a `RenderTuning` ScriptableObject.
 
 ## Not in scope
