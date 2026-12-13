@@ -206,7 +206,9 @@
         "recording",
         "ui",
         "shared",
-        "project"
+        "project",
+        "render",
+        "player"
       ],
       "title": "Raise the camcorder, record, and watch a live grade meter in the viewfinder",
       "spec": "specs/p1-viewfinder.md",
@@ -214,7 +216,7 @@
       "merged": false,
       "passes": false,
       "commit": null,
-      "notes": "Prototype 1. Mockup picked: \"B - Side rails (Recommended)\" (mockups/approved/p1-viewfinder-2.png).",
+      "notes": "Prototype 1. Mockup picked: \"B - Side rails (Recommended)\" (mockups/approved/p1-viewfinder-2.png). Scope: all 10 accepted; render + player areas added (still-copy pass on PC_Renderer, OrbitCamera hand-over hooks).",
       "files_checked": null
     },
     {
