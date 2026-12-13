@@ -1,0 +1,17 @@
+/* Shared pieces for the p2-trunk-loadout options (on top of ../p2-hotbar/hb.css). Game UI unless marked "annotation". */
+/* The approved bag strip (mockups/approved/p2-hotbar-1.png), shown at full strength while the trunk is open. */
+.hb { position: absolute; left: 580px; bottom: 56px; display: flex; gap: 8px; }
+.slot { position: relative; width: 88px; height: 88px; background: rgba(11,13,18,.62); border: 4px solid rgba(138,144,155,.75);
+  display: flex; align-items: center; justify-content: center; }
+.slot .k { position: absolute; left: 4px; top: 4px; font-family: "Pixel"; font-size: 12px; color: var(--fog-light); }
+.slot .n { position: absolute; right: 4px; bottom: 4px; font-family: "Pixel"; font-size: 12px; color: var(--paper); text-shadow: 2px 2px 0 #000; }
+.slot.sel { border-color: var(--sodium); background: rgba(11,13,18,.88); transform: translateY(-12px); }
+.slot.sel .k { color: var(--sodium); }
+.slot.new { border-color: var(--good); background: rgba(11,13,18,.88); transform: translateY(-12px); }
+.hbname { left: 0; right: 0; bottom: 184px; text-align: center; font-size: 22px; }
+.hbname small { display: block; margin-top: 12px; font-size: 14px; color: var(--fog-light); }
+.full { color: var(--rec); }
+.toph { left: 0; right: 0; top: 96px; text-align: center; font-size: 16px; color: var(--fog-light); word-spacing: -4px; }
+.toph span { margin: 0 18px; }
+.toph .key { font-size: 14px; padding: 3px 6px; border-width: 3px; }
+.cnt { position: absolute; font-family: "Pixel"; font-size: 16px; color: var(--paper); text-shadow: 3px 3px 0 #000; }

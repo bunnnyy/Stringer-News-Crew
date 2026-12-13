@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Trunk option A: the real trunk</title>
+<link rel="stylesheet" href="../_kit/kit.css">
+<link rel="stylesheet" href="../p2-hotbar/hb.css">
+<link rel="stylesheet" href="../p2-trunk-loadout/tr.css">
+<style>
+  .tag { position: absolute; left: 864px; top: 352px; font-family: "Pixel"; font-size: 18px; color: #1b1f27; background: var(--paper);
+    padding: 10px 14px; box-shadow: 4px 4px 0 #000; white-space: nowrap; border: 0; margin: 0; }
+  .tag small { display: block; margin-top: 8px; font-size: 12px; color: #4f5663; }
+</style>
+</head>
+<body>
+<div class="sheet">
+<div class="frame sw">
+  <canvas class="shot" data-items="flare,cassette,vest,battery,carseat,stand,donuts,tape" data-hl="carseat"></canvas>
+
+  <div class="hud toph"><span><b class="key">LMB</b>OR DRAG TO A SLOT: INTO BAG</span><span>DRAG SLOT TO SLOT: SWAP</span><span>DRAG A SLOT OUT: BACK IN TRUNK</span><span><b class="key">E</b>CLOSE</span></div>
+  <div class="cnt" style="left:470px; top:610px">x3</div>
+  <div class="cnt" style="left:712px; top:610px">x3</div>
+  <div class="cnt" style="left:740px; top:770px">x2</div>
+  <div class="dot sw-only"></div>
+  <div class="tag sw-only">CAR SEAT<small>LMB: INTO BAG</small></div>
+
+  <div class="hud hbname"><span class="sw-only">BAG 7/8</span><span class="idle-only">CAR SEAT<small class="full">BAG 8/8 FULL</small></span></div>
+  <div class="hb">
+    <div class="slot"><b class="k">1</b><canvas class="ic" data-ic="teddy"></canvas></div>
+    <div class="slot"><b class="k">2</b><canvas class="ic" data-ic="shoe"></canvas></div>
+    <div class="slot"><b class="k">3</b><canvas class="ic" data-ic="juice"></canvas></div>
+    <div class="slot"><b class="k">4</b><canvas class="ic" data-ic="flare"></canvas><b class="n">x3</b></div>
+    <div class="slot"><b class="k">5</b><canvas class="ic" data-ic="tape"></canvas></div>
+    <div class="slot"><b class="k">6</b><canvas class="ic" data-ic="camlight"></canvas></div>
+    <div class="slot"><b class="k">7</b><canvas class="ic" data-ic="stand"></canvas></div>
+    <div class="slot s8"><b class="k">8</b></div>
+  </div>
+
+  <div class="option suggested">A - The real trunk</div>
+</div>
+<div class="strip">
+  <div class="mini"></div>
+  <div class="notes">
+    <h2>A - THE REAL TRUNK (annotation)</h2>
+    <p>Press E at the back of your car: the lid goes up and you look into the real trunk. Everything you own lies there. Aim at a thing: it gets the orange outline and a paper tag. Click: it goes in the bag.</p>
+    <p>The bag strip from the hotbar shows at full strength while the trunk is open; drag a thing onto a slot, drag slots to swap them, drag a slot off the strip to put it back in the trunk (only here, never in play).</p>
+    <p>Left: the car seat is in the bag. Bag full. Works any time of night.</p>
+  </div>
+</div>
+</div>
+<script>
+  const f = document.querySelector('.frame'), c = f.cloneNode(true);
+  c.classList.replace('sw', 'idle');
+  Object.assign(c.querySelector('canvas.shot').dataset, { items: 'flare,cassette,vest,battery,stand,donuts,tape', hl: '' });
+  const s8 = c.querySelector('.s8'); s8.classList.add('new'); s8.innerHTML = '<b class="k">8</b><canvas class="ic" data-ic="carseat"></canvas>';
+  document.querySelector('.mini').appendChild(c);
+</script>
+<script src="../p2-hotbar/gear.js"></script>
+<script src="../p2-trunk-loadout/trunk.js"></script>
+</body>
+</html>

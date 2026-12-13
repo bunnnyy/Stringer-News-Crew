@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Trunk option B: two panels</title>
+<link rel="stylesheet" href="../_kit/kit.css">
+<link rel="stylesheet" href="../p2-hotbar/hb.css">
+<link rel="stylesheet" href="tr.css">
+<style>
+  .pn { position: absolute; top: 170px; height: 660px; background: rgba(11,13,18,.88); border: 4px solid var(--fog); box-shadow: 4px 4px 0 #000; padding: 24px 28px; }
+  .pn.trunk { left: 120px; width: 900px; } .pn.bag { left: 1080px; width: 720px; }
+  .pn h3 { font-family: "Pixel"; font-size: 24px; color: var(--sodium); margin-bottom: 24px; font-weight: normal; }
+  .pn h3 small { font-size: 16px; color: var(--fog-light); margin-left: 16px; }
+  .grid { display: grid; gap: 14px; }
+  .trunk .grid { grid-template-columns: repeat(4, 196px); } .bag .grid { grid-template-columns: repeat(4, 152px); }
+  .cell { position: relative; height: 170px; background: #11141a; border: 4px solid #2c313b; display: flex; flex-direction: column;
+    align-items: center; justify-content: center; font-family: "Pixel"; font-size: 12px; color: var(--fog-light); text-align: center; line-height: 1.5; }
+  .cell canvas.ic { margin-bottom: 14px; }
+  .cell .n { position: absolute; right: 8px; top: 8px; color: var(--paper); font-size: 14px; }
+  .cell .k { position: absolute; left: 8px; top: 8px; color: var(--fog-light); font-size: 12px; }
+  .cell.hov { border-color: var(--sodium); color: var(--paper); background: #1b1f27; }
+  .cell.new { border-color: var(--good); color: var(--paper); }
+  .cell.gone { opacity: .35; }
+  .foot { left: 0; right: 0; top: 870px; text-align: center; font-size: 16px; color: var(--fog-light); word-spacing: -4px; }
+  .foot span { margin: 0 18px; } .foot .key { font-size: 14px; padding: 3px 6px; border-width: 3px; }
+  .arrow { left: 1030px; top: 470px; font-size: 32px; color: var(--sodium); }
+</style>
+</head>
+<body>
+<div class="sheet">
+<div class="frame sw">
+  <canvas class="shot" data-items="flare,cassette,vest,battery,carseat,stand,donuts,tape" data-dim="1"></canvas>
+
+  <div class="pn trunk"><h3>TRUNK<small>EVERYTHING YOU OWN</small></h3>
+    <div class="grid">
+      <div class="cell hov c-seat"><canvas class="ic" data-ic="carseat"></canvas>CAR SEAT</div>
+      <div class="cell"><canvas class="ic" data-ic="flare"></canvas>ROAD FLARE<b class="n">x3</b></div>
+      <div class="cell"><canvas class="ic" data-ic="cassette"></canvas>SPARE TAPE<b class="n">x3</b></div>
+      <div class="cell"><canvas class="ic" data-ic="battery"></canvas>BATTERY<b class="n">x2</b></div>
+      <div class="cell"><canvas class="ic" data-ic="vest"></canvas>HI-VIS VEST</div>
+      <div class="cell"><canvas class="ic" data-ic="stand"></canvas>LIGHT STAND</div>
+      <div class="cell"><canvas class="ic" data-ic="tape"></canvas>GAFFER TAPE</div>
+      <div class="cell"><canvas class="ic" data-ic="donuts"></canvas>DONUTS</div>
+    </div></div>
+  <div class="hud arrow sw-only">&gt;</div>
+  <div class="pn bag"><h3>BAG<small class="b78">7/8</small></h3>
+    <div class="grid">
+      <div class="cell"><b class="k">1</b><canvas class="ic" data-ic="teddy"></canvas>TEDDY BEAR</div>
+      <div class="cell"><b class="k">2</b><canvas class="ic" data-ic="shoe"></canvas>SMALL SHOE</div>
+      <div class="cell"><b class="k">3</b><canvas class="ic" data-ic="juice"></canvas>JUICE BOX</div>
+      <div class="cell"><b class="k">4</b><canvas class="ic" data-ic="flare"></canvas>ROAD FLARE<b class="n">x3</b></div>
+      <div class="cell"><b class="k">5</b><canvas class="ic" data-ic="tape"></canvas>GAFFER TAPE</div>
+      <div class="cell"><b class="k">6</b><canvas class="ic" data-ic="camlight"></canvas>CAMERA LIGHT</div>
+      <div class="cell"><b class="k">7</b><canvas class="ic" data-ic="stand"></canvas>LIGHT STAND</div>
+      <div class="cell b8"><b class="k">8</b>EMPTY</div>
+    </div></div>
+
+  <div class="hud foot"><span><b class="key">LMB</b>MOVE TO THE OTHER SIDE</span><span>OR DRAG</span><span><b class="key">E</b>CLOSE</span></div>
+  <div class="option">B - Two panels</div>
+</div>
+<div class="strip">
+  <div class="mini"></div>
+  <div class="notes">
+    <h2>B - TWO PANELS (annotation)</h2>
+    <p>E at the trunk opens a plain menu over the darkened trunk: everything you own on the left, the bag's 8 pockets on the right, with names and counts. Click to move a thing across, or drag it.</p>
+    <p>Left: the car seat moved into pocket 8. Bag full.</p>
+    <p>Fastest to use once you own a lot of gear. Least grounded: a menu, not the car.</p>
+  </div>
+</div>
+</div>
+<script>
+  const f = document.querySelector('.frame'), c = f.cloneNode(true);
+  c.classList.replace('sw', 'idle');
+  c.querySelector('.c-seat').classList.replace('hov', 'gone');
+  c.querySelector('.b78').textContent = '8/8 FULL'; c.querySelector('.b78').classList.add('full');
+  const b8 = c.querySelector('.b8'); b8.classList.add('new'); b8.innerHTML = '<b class="k">8</b><canvas class="ic" data-ic="carseat"></canvas>CAR SEAT';
+  document.querySelector('.mini').appendChild(c);
+</script>
+<script src="../p2-hotbar/gear.js"></script>
+<script src="trunk.js"></script>
+</body>
+</html>

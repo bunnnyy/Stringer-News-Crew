@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Hotbar option B: the bag itself</title>
+<link rel="stylesheet" href="../_kit/kit.css">
+<link rel="stylesheet" href="hb.css">
+<style>
+  /* The shoulder bag, swung round to your hip and looked at: a real object in the bottom-left of the view. */
+  .bag { position: absolute; left: 110px; bottom: 30px; width: 640px; height: 312px; transform: rotate(-3deg);
+    background: #4a4630; border: 8px solid #2e2b1d; box-shadow: 8px 8px 0 #000; }
+  .bag::before { /* open flap folded back over the top edge */
+    content: ""; position: absolute; left: -8px; right: -8px; top: -44px; height: 44px; background: #3a3726;
+    border: 8px solid #2e2b1d; border-bottom: 0; }
+  .pks { position: absolute; left: 24px; top: 26px; display: grid; grid-template-columns: repeat(4, 140px); gap: 12px 10px; }
+  .pk { position: relative; height: 128px; }
+  .pk canvas.ic { position: absolute; left: 38px; top: 6px; }
+  .pk .front { position: absolute; left: 0; right: 0; bottom: 0; height: 66px; background: #57523a;
+    border-top: 4px dashed #8a8058; box-shadow: 0 -4px 0 #2e2b1d; }
+  .pk .k { position: absolute; left: 8px; bottom: 8px; font-family: "Pixel"; font-size: 14px; color: #c9bf94; }
+  .pk .n { position: absolute; right: 8px; bottom: 8px; font-family: "Pixel"; font-size: 14px; color: #e6e0d2; }
+  .pk.sel canvas.ic { top: -40px; }
+  .pk.sel .front { background: #6a6446; }
+  .pk.sel .k { color: var(--sodium); }
+  .label { position: absolute; left: 150px; top: -142px; font-family: "Pixel"; font-size: 18px; color: #1b1f27; background: var(--paper);
+    padding: 8px 12px; white-space: nowrap; box-shadow: 4px 4px 0 #000; }
+  .label::before { content: ""; position: absolute; left: -10px; top: 14px; width: 10px; height: 4px; background: var(--paper); }
+  .idle .bag { transform: translateY(300px) rotate(-3deg); }
+</style>
+</head>
+<body>
+<div class="sheet">
+<div class="frame sw">
+  <canvas class="shot" data-hand="teddy" data-ghost="1" data-torch="1"></canvas>
+
+  <div class="hud hints sw-only"><span><b class="key">LMB</b>PLACE</span><span><b class="key">Q</b><b class="key">E</b>TURN</span></div>
+  <div class="dot idle-only"></div>
+  <div class="hud prompt idle-only"><b class="key">F</b>GRAB ARM</div>
+
+  <div class="bag">
+    <div class="pks">
+      <div class="pk sel"><canvas class="ic" data-ic="teddy"></canvas><div class="front"><b class="k">1</b></div><span class="label sw-only">TEDDY BEAR</span></div>
+      <div class="pk"><canvas class="ic" data-ic="shoe"></canvas><div class="front"><b class="k">2</b></div></div>
+      <div class="pk"><canvas class="ic" data-ic="juice"></canvas><div class="front"><b class="k">3</b></div></div>
+      <div class="pk"><canvas class="ic" data-ic="flare"></canvas><div class="front"><b class="k">4</b><b class="n">x3</b></div></div>
+      <div class="pk"><canvas class="ic" data-ic="tape"></canvas><div class="front"><b class="k">5</b></div></div>
+      <div class="pk"><canvas class="ic" data-ic="camlight"></canvas><div class="front"><b class="k">6</b></div></div>
+      <div class="pk"><canvas class="ic" data-ic="stand"></canvas><div class="front"><b class="k">7</b></div></div>
+      <div class="pk"><div class="front"><b class="k">8</b></div></div>
+    </div>
+  </div>
+
+  <div class="option">B - The bag itself</div>
+</div>
+<div class="strip">
+  <div class="mini"></div>
+  <div class="notes">
+    <h2>B - THE BAG ITSELF (annotation)</h2>
+    <p>No hotbar on the screen: your actual shoulder bag swings up into the corner of your view when you press 1-8 or scroll. Each item sits in its own pocket; the chosen one lifts out with a paper tag.</p>
+    <p>Left: idle. The bag drops back to your hip, just its top edge showing. Most grounded, but it covers more of the view while you switch.</p>
+  </div>
+</div>
+</div>
+<script>
+  const f = document.querySelector('.frame'), c = f.cloneNode(true);
+  c.classList.replace('sw', 'idle');
+  Object.assign(c.querySelector('canvas.shot').dataset, { hand: 'none', ghost: '', hl: 'arm', shift: '40,-18' });
+  c.querySelector('.pk.sel').classList.remove('sel');
+  document.querySelector('.mini').appendChild(c);
+</script>
+<script src="fp.js"></script>
+<script src="gear.js"></script>
+</body>
+</html>

@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Clip HUD option A: top line</title>
+<link rel="stylesheet" href="../_kit/kit.css">
+<link rel="stylesheet" href="../p1-viewfinder/vf.css">
+<link rel="stylesheet" href="clip.css">
+<style>
+  .cline { left: 0; right: 0; top: 100px; text-align: center; font-size: 22px; }
+  .cline .dotr { display: inline-block; width: 16px; height: 16px; background: var(--rec); border-radius: 50%; margin-right: 12px; vertical-align: 1px; }
+  .cline .t { color: var(--fog-light); margin-left: 18px; }
+  .cline.saved { font-size: 26px; }
+  .cline.saved b { color: var(--sodium); font-weight: normal; margin-left: 18px; }
+  .tape b { color: var(--fog-light); font-weight: normal; margin-left: 24px; }
+</style>
+</head>
+<body>
+<div class="sheet">
+<div class="frame now">
+  <canvas class="shot" data-cop="far"></canvas>
+  <div class="vhs"></div>
+  <div class="centre"></div>
+
+  <div class="rec now-only">REC</div>
+  <div class="hud stby later-only">STBY</div>
+  <div class="timecode"><span class="now-only">00:00:07:12</span><span class="later-only">00:00:00:00</span></div>
+  <div class="hud cline now-only"><i class="dotr"></i>CLIP 4<span class="t">0:07</span></div>
+  <div class="hud cline saved later-only">CLIP 4 SAVED 0:12<b>B</b></div>
+  <div class="tape">TAPE <span class="now-only">2:22</span><span class="later-only">2:17</span><b>CLIPS <span class="now-only">3</span><span class="later-only">4</span></b></div>
+  <div class="battery">BATT ▮▮▮▮</div>
+
+  <!-- Right rail: big letter = this clip so far (slow); bar = what you're looking at now (smoothed) -->
+  <div class="hud gletter">B</div>
+  <div class="hud glbl"><span class="now-only">THIS CLIP</span><span class="later-only">LAST CLIP</span></div>
+  <div class="rail grade"><i style="height:62%"></i></div>
+  <div class="clipmark now-only" style="top:calc(330px + 420px * .55)"></div>
+  <div class="ladder v"><b class="F">F</b><b class="D">D</b><b class="C">C</b><b class="B">B</b><b class="A on">A</b><b class="S">S</b></div>
+  <div class="hud nowlbl">NOW</div>
+  <div class="hud tags-r"><span class="tag tragedy">TRAGEDY</span><br><span class="tag spectacle">SPECTACLE</span></div>
+
+  <!-- Left rail: Heat, unchanged -->
+  <div class="hud siren siren-l"><i></i>Cop ETA 0:15</div>
+  <div class="hud hlbl">HEAT</div>
+  <div class="rail heat"><i style="height:0%"></i>
+    <div class="marks v"><i style="bottom:25%"></i><i style="bottom:50%"></i><i style="bottom:80%"></i></div></div>
+  <div class="hwords"><b style="bottom:25%">WARNING</b><b style="bottom:50%">KICKED OFF</b><b style="bottom:80%">TAPE TAKEN</b></div>
+
+  <div class="option">A - Top line</div>
+</div>
+<div class="strip">
+  <div class="mini"></div>
+  <div class="notes">
+    <h2>A - TOP LINE (annotation)</h2>
+    <p>While recording, the top centre reads "CLIP 4 0:07" with a red dot. The clip count sits next to the tape left: "CLIPS 3".</p>
+    <p>Big letter = this clip so far, moves slowly. Bar = what you're looking at right now, smoothed. The white pointer marks the clip's grade on the bar.</p>
+    <p>Left: you stopped. REC turns to STBY, "CLIP 4 SAVED 0:12 B" shows for two seconds, CLIPS becomes 4.</p>
+  </div>
+</div>
+</div>
+<script>
+  const f = document.querySelector('.frame'), c = f.cloneNode(true);
+  c.classList.replace('now', 'later');
+  document.querySelector('.mini').appendChild(c);
+</script>
+<script src="../p1-viewfinder/scene.js"></script>
+</body>
+</html>

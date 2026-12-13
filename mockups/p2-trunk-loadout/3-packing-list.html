@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Trunk option C: packing list</title>
+<link rel="stylesheet" href="../_kit/kit.css">
+<link rel="stylesheet" href="../p2-hotbar/hb.css">
+<link rel="stylesheet" href="tr.css">
+<style>
+  /* A sheet of paper gaffer-taped inside the trunk lid. Ticked = in the bag. */
+  .paper { position: absolute; left: 600px; top: 70px; width: 720px; padding: 40px 48px 32px; background: #ddd6c4; color: #23262d;
+    transform: rotate(-1.5deg); box-shadow: 8px 8px 0 rgba(0,0,0,.6); font-family: "Term"; font-size: 34px; line-height: 1; }
+  .paper::before, .paper::after { content: ""; position: absolute; top: -14px; width: 120px; height: 34px; background: rgba(110,114,123,.85); }
+  .paper::before { left: 30px; transform: rotate(-6deg); } .paper::after { right: 30px; transform: rotate(5deg); }
+  .paper h3 { font-family: "Pixel"; font-size: 24px; font-weight: normal; margin-bottom: 8px; }
+  .paper .sub { color: #5a5d66; margin-bottom: 18px; }
+  .ln { display: flex; align-items: center; height: 42px; border-bottom: 2px solid #b9b1a0; padding: 0 6px; }
+  .ln i { display: inline-block; width: 26px; height: 26px; border: 3px solid #23262d; margin-right: 16px; position: relative; flex: none; }
+  .ln.on i::after { content: "X"; position: absolute; left: 2px; top: -8px; font-family: "Pixel"; font-size: 22px; color: #b52a24; font-style: normal; }
+  .ln .q { margin-left: auto; color: #5a5d66; }
+  .ln.hov { background: rgba(240,150,47,.35); }
+  .ln.off { color: #6d6a62; }
+  .tot { margin-top: 18px; display: flex; justify-content: space-between; align-items: baseline; }
+  .tot b { font-family: "Pixel"; font-size: 20px; color: #b52a24; font-weight: normal; border: 3px solid #b52a24; border-radius: 24px; padding: 8px 14px; }
+  .tot span { color: #5a5d66; font-size: 30px; }
+  .foot { left: 0; right: 0; top: 990px; text-align: center; font-size: 16px; color: var(--fog-light); word-spacing: -4px; }
+  .foot span { margin: 0 18px; } .foot .key { font-size: 14px; padding: 3px 6px; border-width: 3px; }
+</style>
+</head>
+<body>
+<div class="sheet">
+<div class="frame sw">
+  <canvas class="shot" data-items="flare,cassette,vest,battery,carseat,stand,donuts,tape"></canvas>
+
+  <div class="paper">
+    <h3>PACKING LIST</h3>
+    <div class="sub">8 pockets. Choose.</div>
+    <div class="ln on">  <i></i>TEDDY BEAR</div>
+    <div class="ln on">  <i></i>SMALL SHOE</div>
+    <div class="ln on">  <i></i>JUICE BOX</div>
+    <div class="ln on">  <i></i>ROAD FLARE<span class="q">3 of 6</span></div>
+    <div class="ln on">  <i></i>GAFFER TAPE<span class="q">1 of 2</span></div>
+    <div class="ln on">  <i></i>CAMERA LIGHT</div>
+    <div class="ln on">  <i></i>LIGHT STAND<span class="q">1 of 2</span></div>
+    <div class="ln hov seat"><i></i>CAR SEAT</div>
+    <div class="ln off"> <i></i>SPARE TAPE<span class="q">3</span></div>
+    <div class="ln off"> <i></i>BATTERY<span class="q">2</span></div>
+    <div class="ln off"> <i></i>HI-VIS VEST</div>
+    <div class="ln off"> <i></i>DONUTS<span class="q">12</span></div>
+    <div class="tot"><span>Travel light. Tragedy provides.</span><b class="cnt7">7/8</b></div>
+  </div>
+
+  <div class="hud foot"><span><b class="key">LMB</b>TICK / UNTICK</span><span><b class="key">E</b>CLOSE</span></div>
+  <div class="option">C - Packing list</div>
+</div>
+<div class="strip">
+  <div class="mini"></div>
+  <div class="notes">
+    <h2>C - PACKING LIST (annotation)</h2>
+    <p>Inside the trunk lid is a sheet of paper, taped up: everything you own, one line each. A ticked line is in the bag. Click a line to tick or untick it.</p>
+    <p>Left: car seat ticked. 8/8, circled in red marker.</p>
+    <p>Grounded and deadpan, fast to read. You see the list, not the things.</p>
+  </div>
+</div>
+</div>
+<script>
+  const f = document.querySelector('.frame'), c = f.cloneNode(true);
+  c.classList.replace('sw', 'idle');
+  c.querySelector('.seat').classList.replace('hov', 'on');
+  c.querySelector('.cnt7').textContent = '8/8';
+  c.querySelector('canvas.shot').dataset.items = 'flare,cassette,vest,battery,stand,donuts,tape';
+  document.querySelector('.mini').appendChild(c);
+</script>
+<script src="../p2-hotbar/gear.js"></script>
+<script src="trunk.js"></script>
+</body>
+</html>

@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Clip HUD option C: slate</title>
+<link rel="stylesheet" href="../_kit/kit.css">
+<link rel="stylesheet" href="../p1-viewfinder/vf.css">
+<link rel="stylesheet" href="clip.css">
+<style>
+  .slate { left: 120px; top: 790px; width: 520px; white-space: nowrap; background: rgba(11,13,18,.85); border: 4px solid var(--paper); text-shadow: none; }
+  .slate::before { content: ""; display: block; height: 20px; background: repeating-linear-gradient(-45deg, var(--paper) 0 16px, #11141a 16px 32px); }
+  .slate div { padding: 10px 14px; font-size: 22px; display: flex; justify-content: space-between; align-items: center; }
+  .slate .s2 { font-size: 14px; color: var(--fog-light); padding-top: 0; }
+  .slate .dotr { display: inline-block; width: 14px; height: 14px; background: var(--rec); border-radius: 50%; margin-right: 10px; }
+  .slate b { font-weight: normal; color: var(--sodium); }
+  .slate .saved { font-size: 18px; }
+  .tape b { color: var(--fog-light); font-weight: normal; margin-left: 24px; }
+</style>
+</head>
+<body>
+<div class="sheet">
+<div class="frame now">
+  <canvas class="shot" data-cop="far"></canvas>
+  <div class="vhs"></div>
+  <div class="centre"></div>
+
+  <div class="rec now-only">REC</div>
+  <div class="hud stby later-only">STBY</div>
+  <div class="timecode"><span class="now-only">00:00:07:12</span><span class="later-only">00:00:00:00</span></div>
+  <div class="hud slate">
+    <div><span>CLIP 04</span><span class="now-only"><i class="dotr"></i>0:07</span><span class="later-only saved">SAVED 0:12 <b>B</b></span></div>
+    <div class="s2"><span>IN THE CAN: <span class="now-only">3</span><span class="later-only">4</span></span></div>
+  </div>
+  <div class="tape">TAPE <span class="now-only">2:22</span><span class="later-only">2:17</span></div>
+  <div class="battery">BATT ▮▮▮▮</div>
+
+  <!-- Right rail: big letter = this clip so far (slow); bar = what you're looking at now (smoothed) -->
+  <div class="hud gletter">B</div>
+  <div class="hud glbl"><span class="now-only">THIS CLIP</span><span class="later-only">LAST CLIP</span></div>
+  <div class="rail grade"><i style="height:62%"></i></div>
+  <div class="clipmark now-only" style="top:calc(330px + 420px * .55)"></div>
+  <div class="ladder v"><b class="F">F</b><b class="D">D</b><b class="C">C</b><b class="B">B</b><b class="A on">A</b><b class="S">S</b></div>
+  <div class="hud nowlbl">NOW</div>
+  <div class="hud tags-r"><span class="tag tragedy">TRAGEDY</span><br><span class="tag spectacle">SPECTACLE</span></div>
+
+  <!-- Left rail: Heat, unchanged -->
+  <div class="hud siren siren-l"><i></i>Cop ETA 0:15</div>
+  <div class="hud hlbl">HEAT</div>
+  <div class="rail heat"><i style="height:0%"></i>
+    <div class="marks v"><i style="bottom:25%"></i><i style="bottom:50%"></i><i style="bottom:80%"></i></div></div>
+  <div class="hwords"><b style="bottom:25%">WARNING</b><b style="bottom:50%">KICKED OFF</b><b style="bottom:80%">TAPE TAKEN</b></div>
+
+  <div class="option">C - Slate</div>
+</div>
+<div class="strip">
+  <div class="mini"></div>
+  <div class="notes">
+    <h2>C - SLATE (annotation)</h2>
+    <p>A small film slate sits under the Heat bar: "CLIP 04" with a red dot and the clip's time, and "IN THE CAN: 3" for clips saved.</p>
+    <p>Big letter = this clip so far, slow. Bar = right now, smoothed. White pointer = the clip's grade on the bar.</p>
+    <p>Left: you stopped. STBY, the slate reads "SAVED 0:12 B", the count goes to 4. Everything about clips in one box.</p>
+  </div>
+</div>
+</div>
+<script>
+  const f = document.querySelector('.frame'), c = f.cloneNode(true);
+  c.classList.replace('now', 'later');
+  document.querySelector('.mini').appendChild(c);
+</script>
+<script src="../p1-viewfinder/scene.js"></script>
+</body>
+</html>

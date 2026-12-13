@@ -1,0 +1,25 @@
+/* Shared pieces for the p2-hotbar options. Game UI unless marked "annotation". */
+canvas.shot { position: absolute; inset: 0; width: 1920px; height: 1080px; image-rendering: pixelated; }
+canvas.ic { image-rendering: pixelated; width: 64px; height: 64px; display: block; }
+
+/* Sheet: main frame (switching gear) plus an annotation strip with the same view a few seconds later (idle). */
+.sheet { width: 1920px; background: #000; }
+.strip { display: flex; height: 540px; border-top: 6px solid #2c6fff; }
+.mini { position: relative; width: 960px; height: 540px; overflow: hidden; flex: none; }
+.mini .frame { transform: scale(.5); transform-origin: 0 0; }
+.notes { flex: 1; padding: 28px 40px; background: #0d1a33; color: #fff; font-family: "Term"; font-size: 30px; line-height: 1.15; }
+.notes h2 { font-family: "Pixel"; font-size: 18px; color: #8fb6ff; margin: 0 0 14px; line-height: 1.4; }
+.notes p { margin-bottom: 12px; }
+.idle .sw-only, .sw .idle-only { display: none !important; }
+.idle .option { display: none; }
+
+.hud { position: absolute; font-family: "Pixel"; color: var(--paper); text-shadow: 4px 4px 0 #000; }
+
+/* Aim dot: only shown over something you can grab, sitting on the highlighted part. */
+.dot { position: absolute; left: 954px; top: 534px; width: 12px; height: 12px; background: var(--paper); box-shadow: 0 0 0 4px #000; }
+.prompt { left: 0; right: 0; top: 572px; text-align: center; font-size: 18px; }
+.key { display: inline-block; padding: 4px 8px; margin-right: 8px; border: 4px solid var(--paper); color: var(--paper); text-shadow: none;
+  background: rgba(11,13,18,.7); }
+.hints { left: 0; right: 0; top: 650px; text-align: center; font-size: 16px; color: var(--fog-light); word-spacing: -4px; }
+.hints span { margin: 0 18px; }
+.hints .key { font-size: 14px; padding: 3px 6px; border-width: 3px; }

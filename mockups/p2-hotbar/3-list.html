@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Hotbar option C: side list</title>
+<link rel="stylesheet" href="../_kit/kit.css">
+<link rel="stylesheet" href="hb.css">
+<style>
+  .list { position: absolute; left: 100px; bottom: 100px; width: 440px; padding: 16px 0 8px; background: rgba(11,13,18,.5); }
+  .row { display: flex; align-items: center; height: 52px; padding: 0 12px; font-family: "Pixel"; font-size: 16px;
+    color: var(--fog-light); text-shadow: 3px 3px 0 #000; }
+  .row canvas.ic { width: 40px; height: 40px; margin: 0 16px 0 14px; }
+  .row .k { width: 20px; }
+  .row .n { margin-left: auto; color: var(--paper); }
+  .row.sel { color: var(--paper); background: rgba(11,13,18,.8); border-left: 8px solid var(--sodium); padding-left: 4px; font-size: 18px; }
+  .row.sel .k { color: var(--sodium); }
+  .row.empty { opacity: .6; }
+  .bagh { font-family: "Pixel"; font-size: 14px; color: var(--fog-light); margin: 0 0 14px 12px; text-shadow: 3px 3px 0 #000; }
+  .idle .list .row:not(.keep), .idle .bagh { opacity: 0; }
+  .idle .row.keep { opacity: .5; background: none; border: 0; } .idle .list { background: none; } .idle .row.keep .k { visibility: hidden; }
+</style>
+</head>
+<body>
+<div class="sheet">
+<div class="frame sw">
+  <canvas class="shot" data-hand="teddy" data-ghost="1" data-torch="1"></canvas>
+
+  <div class="hud hints sw-only"><span><b class="key">LMB</b>PLACE</span><span><b class="key">Q</b><b class="key">E</b>TURN</span></div>
+  <div class="dot idle-only"></div>
+  <div class="hud prompt idle-only"><b class="key">F</b>GRAB ARM</div>
+
+  <div class="list">
+    <div class="bagh">BAG 7/8</div>
+    <div class="row sel"><b class="k">1</b><canvas class="ic" data-ic="teddy"></canvas>TEDDY BEAR</div>
+    <div class="row"><b class="k">2</b><canvas class="ic" data-ic="shoe"></canvas>SMALL SHOE</div>
+    <div class="row"><b class="k">3</b><canvas class="ic" data-ic="juice"></canvas>JUICE BOX</div>
+    <div class="row"><b class="k">4</b><canvas class="ic" data-ic="flare"></canvas>ROAD FLARE<b class="n">x3</b></div>
+    <div class="row"><b class="k">5</b><canvas class="ic" data-ic="tape"></canvas>GAFFER TAPE</div>
+    <div class="row"><b class="k">6</b><canvas class="ic" data-ic="camlight"></canvas>CAMERA LIGHT</div>
+    <div class="row"><b class="k">7</b><canvas class="ic" data-ic="stand"></canvas>LIGHT STAND</div>
+    <div class="row empty keep"><b class="k">8</b><canvas class="ic"></canvas><span class="sw-only">-</span><span class="idle-only">HANDS FREE</span></div>
+  </div>
+
+  <div class="option">C - Side list</div>
+</div>
+<div class="strip">
+  <div class="mini"></div>
+  <div class="notes">
+    <h2>C - SIDE LIST (annotation)</h2>
+    <p>A written list down the left edge, every item named, like a packing list. Press 1-8 or scroll to move the bar.</p>
+    <p>Left: idle. The list fades out and only what is in your hands stays, small, in the corner. Easiest to read, least like a real object.</p>
+  </div>
+</div>
+</div>
+<script>
+  const f = document.querySelector('.frame'), c = f.cloneNode(true);
+  c.classList.replace('sw', 'idle');
+  Object.assign(c.querySelector('canvas.shot').dataset, { hand: 'none', ghost: '', hl: 'arm', shift: '40,-18' });
+  c.querySelector('.row.sel').classList.remove('sel');
+  document.querySelector('.mini').appendChild(c);
+</script>
+<script src="fp.js"></script>
+<script src="gear.js"></script>
+</body>
+</html>

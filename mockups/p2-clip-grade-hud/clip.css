@@ -1,0 +1,24 @@
+/* Shared pieces for p2-clip-grade-hud: the approved side-rails viewfinder (mockups/approved/p1-viewfinder-2.png)
+   plus clip number, saved message, clip counter, and the letter/bar split. Game UI unless marked "annotation". */
+.rail { position: absolute; top: 330px; width: 32px; height: 420px; background: #000; border: 4px solid var(--fog-light); }
+.rail > i { position: absolute; left: 0; right: 0; bottom: 0; background: var(--sodium); }
+.later .rail.grade > i { opacity: .45; }
+.rail.heat > i { background: linear-gradient(0deg, var(--cop-blue), var(--cop-red)); }
+.rail.grade { right: 120px; } .rail.heat { left: 120px; }
+.ladder.v { position: absolute; top: 330px; height: 420px; right: 176px; } .ladder.v b { right: 0; }
+.gletter { right: 120px; top: 200px; font-size: 96px; color: var(--sodium); line-height: 1; }
+.glbl { right: 120px; top: 306px; font-size: 14px; color: var(--fog-light); }
+.nowlbl { right: 120px; top: 770px; font-size: 14px; color: var(--fog-light); }
+.tags-r { right: 120px; top: 808px; width: 320px; text-align: right; text-shadow: none; }
+.tags-r .tag { margin: 0 0 8px 8px; }
+/* The clip's own grade so far, marked on the live bar: a small pointer just right of the rail. */
+.clipmark { position: absolute; right: 86px; width: 0; height: 0; border: 12px solid transparent; border-right: 18px solid var(--paper);
+  transform: translateY(50%); filter: drop-shadow(3px 3px 0 #000); }
+.hlbl { left: 120px; top: 292px; font-size: 18px; }
+.hwords { position: absolute; left: 172px; top: 330px; height: 420px; width: 260px; font-family: "Pixel"; font-size: 14px;
+  color: var(--fog-light); text-shadow: 2px 2px 0 #000; }
+.hwords b { position: absolute; left: 0; font-weight: normal; transform: translateY(50%); }
+.siren-l { left: 120px; top: 196px; }
+/* Camcorder standby: shown instead of REC when not recording. */
+.stby { top: 96px; left: 120px; font-size: 28px; color: var(--paper); }
+.saved { color: var(--good); }
