@@ -214,6 +214,9 @@ being judged together before any building:
 - "it feels super basic and boring right now. Like its not rlly what i imagined, theres no vibe and enviroment or
   storytelling or anything. But i know its a prottype. Can we mockup some ideas on that."
 - "we should be able to crouch and jump and also view bob is way too strong still"
+- "the whole part of the game of setting up a scene, with props doesnt feel great right now. Like putting the
+  teddybear or light or whatever and doing all that setup. Doesnt feel like im really being that sneaky and unethical"
+- Asked to compare with the film: the loop is only the middle (staging/filming); no race, payoff, rival or climb.
 
 ## Changelog
 - 2026-12-13 - Created from brainstorm.
