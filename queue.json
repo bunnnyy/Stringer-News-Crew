@@ -392,6 +392,23 @@
       "files_checked": null
     },
     {
+      "id": "p2-look-b",
+      "batch": 2,
+      "areas": [
+        "render",
+        "recording",
+        "project"
+      ],
+      "title": "Use the picked look: milder pixels with reduced, dithered colours",
+      "spec": "specs/p2-look-b.md",
+      "assigned": null,
+      "merged": false,
+      "passes": false,
+      "commit": null,
+      "notes": "Director: \"Lets go B reduced colours for now\". Dither instead of hard steps is a Manager call (avoids road bands).",
+      "files_checked": null
+    },
+    {
       "id": "p2-bag-hotbar",
       "batch": 2,
       "areas": [

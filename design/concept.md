@@ -124,6 +124,7 @@ sinkhole, raccoon at city council). Weather/calendar shift the mix.
 - **No children in the game at all** - not as victims, bystanders or NPCs. Props (car seat,
   teddy, small shoe) may hint at an off-screen story for staging combos.
 - **Art style:** low-poly 3D with hand-painted pixel textures, rendered at a reduced internal
+  Current pick (Prototype 1 gate): pixel scale 2 with a reduced, dithered palette (look B); all values are tuning.
   resolution (pixel scale is a setting), point-filtered. Heavy fog, muted palette, pixel font UI,
   floating "+$" popups. Night city: sodium-orange streetlights, red/blue cop lights in fog, wet roads.
 - **Viewfinder = filter:** REC dot, timecode, battery; image quality matches camera tier. Layout "side rails":
