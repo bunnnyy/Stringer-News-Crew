@@ -80,8 +80,21 @@ Open: the block kit (tenements, bodegas, stoops, fire escapes, water towers, wir
 wealth shows.
 
 ## 8. Characters
-Settled: adults only, no children anywhere. Open: proportions, faces, clothing, the stringer, cops, victims (shapes,
-never gore close-ups).
+Picked 2026-12-13: "Mix D and G" (mockups/approved/art-characters-8.png): PS1-painted faces on a body shape per role.
+- **Adults only, always.** Adult proportions (head about 1/7 of height, never more than 1/5) and adult cues on every
+  body (shoulders, stubble, posture, clothes). No childlike figures anywhere; props may only imply a story.
+- **A silhouette per role** (about two thirds as exaggerated as a pulp caricature): cops are broad, bodega clerks round,
+  the stringer thin, rivals stocky, pedestrians tall. Roles read from across the street; a cop is spotted by shape.
+- **Bodies:** smooth low-poly (no boxes): tapered arms and legs, round skulls, shaped jaws (moderate, not square),
+  simple hands. Detail is painted, not modelled.
+- **Faces:** small and detailed, painted to the material rules: eye whites and pupils, brows, nose shade, mouth line,
+  stubble or moustache where it fits. Deadpan; nobody emotes much.
+- **Clothes:** mundane, dull city colours, painted with seams, zips, badges, aprons, plaid; every role has one or two
+  colour keys (stringer olive, cop navy and gold, clerk plaid and apron, rival red, pedestrian grey coat).
+- **Skin:** varied adult skin tones, each a 5-step ramp (light, medium, dark in the picked sheet).
+- **Victims** are ordinary pedestrians; never gore close-ups.
+- Shown roles: the stringer, cop, bodega clerk, rival stringer, pedestrian. Names are original when given.
+Open: co-op player variants, paramedics and detectives, animation feel.
 
 ## 9. Props
 Open: staging props (teddy, small shoe, car seat, juice box, flares, gas can, lighter, handbag), readability at a

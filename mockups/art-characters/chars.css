@@ -1,0 +1,22 @@
+/* Character sheet. Annotation styling only; the figures are the painted look. */
+.sheet { width: 1920px; background: #000; }
+.page { position: relative; width: 1920px; height: 1080px; background: #16131c; color: #fff; font-family: "Term"; }
+.page h1 { position: absolute; left: 700px; top: 26px; font-family: "Pixel"; font-size: 22px; color: #e6e0d2; font-weight: normal; }
+.page .sub { position: absolute; left: 700px; top: 62px; width: 1180px; font-size: 24px; color: #8a909b; }
+.floor { position: absolute; left: 60px; right: 60px; top: 448px; height: 4px; background: #3a3440; }
+.ruler { position: absolute; left: 60px; width: 1800px; height: 0; border-top: 2px dashed #3e3848; }
+.ruler span { position: absolute; left: 0; top: -26px; font-family: "Pixel"; font-size: 12px; color: #8a909b; }
+.figs { position: absolute; left: 190px; top: 140px; display: flex; gap: 44px; }
+.figs .t { width: 256px; } .figs canvas.fig { width: 256px; height: 320px; image-rendering: pixelated; display: block; }
+.figs b, .heads b { display: block; font-family: "Pixel"; font-size: 13px; color: #ffd08a; font-weight: normal; margin-top: 8px; }
+.figs p { font-size: 20px; color: #d8d2c4; line-height: 1; margin-top: 4px; height: 40px; }
+.heads { position: absolute; left: 190px; top: 640px; display: flex; gap: 140px; }
+.heads canvas.head { width: 160px; height: 160px; image-rendering: pixelated; display: block; background: #201c28; border: 4px solid #2e2838; }
+.notes { padding: 24px 40px; background: #0d1a33; color: #fff; font-family: "Term"; font-size: 27px; line-height: 1.12; border-top: 6px solid #2c6fff; }
+.notes h2 { font-family: "Pixel"; font-size: 18px; color: #8fb6ff; margin: 0 0 12px; }
+.notes b { color: #ffd08a; font-weight: normal; } .notes p { margin-bottom: 8px; }
+/* round 2: bigger, smoother figures */
+.figs.r2 { left: 160px; top: 130px; gap: 40px; } .figs.r2 .t { width: 288px; }
+.figs.r2 canvas.fig2 { width: 288px; height: 360px; image-rendering: pixelated; display: block; }
+.heads.r2 { left: 220px; top: 660px; gap: 160px; }
+.heads.r2 canvas.head2 { width: 168px; height: 168px; image-rendering: pixelated; display: block; background: #201c28; border: 4px solid #2e2838; }
