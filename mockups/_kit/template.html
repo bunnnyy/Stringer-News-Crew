@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<!-- Copy this file into mockups/<topic>/<n>-<what>.html, keep the kit.css link path correct,
+     then: node mockups/_kit/render.mjs mockups/<topic>/<n>-<what>.html
+     Swap .scene for <img class="shot" src="..."> to draw over a real game screenshot. -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Mockup template: viewfinder</title>
+<link rel="stylesheet" href="kit.css">
+</head>
+<body>
+<div class="frame">
+  <div class="scene"></div>
+  <div class="vhs"></div>
+
+  <div class="rec">REC</div>
+  <div class="timecode">00:01:42:07</div>
+  <div class="tape">TAPE 01:18</div>
+  <div class="battery">BATT ▮▮▮▯</div>
+
+  <!-- Live grade meter -->
+  <div class="panel" style="right:120px; top:180px; width:360px;">
+    <div class="title">Shot</div>
+    <div class="grade" style="font-size:96px;">B</div>
+    <div class="meter" style="margin:16px 0 8px;"><i style="width:62%"></i></div>
+    <div class="ticks"><span>F</span><span>C</span><span>B</span><span>A</span><span>S</span></div>
+    <div style="margin-top:18px;">
+      <span class="tag tragedy">TRAGEDY</span><span class="tag spectacle">SPECTACLE</span><span class="tag penalty">SHAKY</span>
+    </div>
+  </div>
+
+  <div class="popup" style="left:640px; top:600px;">+ FAMILY TRAGEDY x1.5</div>
+
+  <!-- Heat -->
+  <div class="panel" style="left:120px; top:180px; width:320px;">
+    <div class="title">Heat</div>
+    <div class="meter heat"><i style="width:30%"></i></div>
+    <div class="dim" style="margin-top:10px;">Cop ETA 0:14</div>
+  </div>
+
+  <div class="option suggested">A</div>
+</div>
+</body>
+</html>

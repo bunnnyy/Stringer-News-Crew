@@ -1,0 +1,97 @@
+/* Stringer: News Crew mockup kit. Night city, fog-muted palette, sodium orange, VHS viewfinder.
+   Use with template.html; render with: node mockups/_kit/render.mjs <page.html> [out.png] */
+@font-face { font-family: "Pixel"; src: url("fonts/PressStart2P-Regular.ttf"); }
+@font-face { font-family: "Term"; src: url("fonts/VT323-Regular.ttf"); }
+
+:root {
+  --night: #0b0d12;      /* sky and deep shadow */
+  --asphalt: #1b1f27;    /* wet road */
+  --fog: #4f5663;        /* fog body */
+  --fog-light: #8a909b;  /* fog lit edge, secondary text */
+  --paper: #e6e0d2;      /* main text */
+  --sodium: #f0962f;     /* streetlights, highlights, money */
+  --sodium-dim: #9c5a1c;
+  --rec: #e0312b;        /* REC dot, danger */
+  --cop-red: #c8383a;
+  --cop-blue: #3f72c9;
+  --good: #8fbf5a;       /* grade up */
+  --px: 4px;             /* one "game pixel" at 1080p with pixel scale 4 */
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body { background: #000; }
+body { font-family: "Term", monospace; color: var(--paper); font-size: 32px; line-height: 1.05; }
+
+/* The game frame: 1920x1080, everything placed inside it. */
+.frame { position: relative; width: 1920px; height: 1080px; overflow: hidden; background: var(--night); }
+
+/* Stand-in night scene when there is no game screenshot: fog, sodium glows, wet road. */
+.scene {
+  position: absolute; inset: 0;
+  background:
+    radial-gradient(ellipse 260px 420px at 22% 38%, rgba(240,150,47,.55), transparent 70%),
+    radial-gradient(ellipse 220px 380px at 71% 34%, rgba(240,150,47,.42), transparent 70%),
+    radial-gradient(ellipse 160px 90px at 58% 62%, rgba(200,56,58,.35), transparent 70%),
+    radial-gradient(ellipse 160px 90px at 64% 62%, rgba(63,114,201,.35), transparent 70%),
+    linear-gradient(180deg, #10131a 0%, #2a2f39 48%, #3a3a38 56%, var(--asphalt) 100%);
+}
+.scene::after { /* coarse fog bands */
+  content: ""; position: absolute; inset: 0;
+  background: repeating-linear-gradient(180deg, rgba(138,144,155,.08) 0 24px, transparent 24px 48px);
+}
+/* A real game screenshot as the background; stays chunky. */
+.shot { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; image-rendering: pixelated; }
+
+/* VHS camcorder viewfinder overlay. */
+.vhs { position: absolute; inset: 0; pointer-events: none;
+  background: repeating-linear-gradient(180deg, rgba(0,0,0,.18) 0 2px, transparent 2px 6px); }
+.vhs::before { /* corner brackets */
+  --c: linear-gradient(var(--paper), var(--paper));
+  content: ""; position: absolute; inset: 64px; opacity: .8;
+  background:
+    var(--c) left top / 120px 4px no-repeat, var(--c) left top / 4px 120px no-repeat,
+    var(--c) right top / 120px 4px no-repeat, var(--c) right top / 4px 120px no-repeat,
+    var(--c) left bottom / 120px 4px no-repeat, var(--c) left bottom / 4px 120px no-repeat,
+    var(--c) right bottom / 120px 4px no-repeat, var(--c) right bottom / 4px 120px no-repeat;
+}
+.rec { position: absolute; top: 96px; left: 120px; font-family: "Pixel"; font-size: 28px; color: var(--paper); }
+.rec::before { content: ""; display: inline-block; width: 22px; height: 22px; margin-right: 14px;
+  background: var(--rec); border-radius: 50%; vertical-align: -2px; }
+.timecode { position: absolute; top: 96px; right: 120px; font-family: "Pixel"; font-size: 28px; }
+.battery { position: absolute; bottom: 96px; right: 120px; font-family: "Pixel"; font-size: 20px; }
+.tape { position: absolute; bottom: 96px; left: 120px; font-family: "Pixel"; font-size: 20px; }
+
+/* Generic UI pieces. */
+.pixel { font-family: "Pixel"; }
+.panel { position: absolute; background: rgba(11,13,18,.82); border: var(--px) solid var(--fog);
+  padding: 24px 28px; box-shadow: var(--px) var(--px) 0 #000; }
+.title { font-family: "Pixel"; font-size: 28px; color: var(--sodium); margin-bottom: 18px; text-transform: uppercase; }
+.dim { color: var(--fog-light); }
+.sodium { color: var(--sodium); }
+.danger { color: var(--rec); }
+
+.meter { position: relative; height: 28px; background: #000; border: var(--px) solid var(--fog-light); }
+.meter > i { position: absolute; inset: 0 auto 0 0; background: var(--sodium); }
+.meter.heat > i { background: linear-gradient(90deg, var(--cop-blue), var(--cop-red)); }
+.ticks { display: flex; justify-content: space-between; font-size: 22px; color: var(--fog-light); }
+
+.grade { font-family: "Pixel"; font-size: 160px; color: var(--sodium); text-shadow: 8px 8px 0 #000; }
+.tag { display: inline-block; font-family: "Pixel"; font-size: 16px; padding: 8px 10px; margin: 0 8px 8px 0;
+  border: var(--px) solid currentColor; }
+.tag.tragedy { color: #b9b2a4; } .tag.spectacle { color: var(--sodium); } .tag.crime { color: var(--cop-blue); }
+.tag.human { color: var(--good); } .tag.absurd { color: #c58ad9; } .tag.penalty { color: var(--rec); }
+
+.popup { position: absolute; font-family: "Pixel"; font-size: 32px; color: var(--sodium); text-shadow: 4px 4px 0 #000; }
+.chyron { position: absolute; left: 0; right: 0; bottom: 120px; background: var(--rec); color: #fff;
+  font-family: "Pixel"; font-size: 34px; padding: 18px 40px; }
+.callout { position: absolute; font-family: "Term"; font-size: 26px; color: #fff; background: #2c6fff;
+  padding: 4px 10px; } /* mockup annotation only, never part of the game */
+
+table.rows { border-collapse: collapse; width: 100%; font-size: 30px; }
+table.rows td { padding: 6px 0; border-bottom: 2px dashed var(--fog); }
+table.rows td:last-child { text-align: right; }
+
+/* Option label for multi-picture comparisons. */
+.option { position: absolute; top: 20px; left: 20px; font-family: "Pixel"; font-size: 22px; color: #000;
+  background: var(--paper); padding: 10px 14px; }
+.option.suggested::after { content: " (suggested)"; color: var(--sodium-dim); }

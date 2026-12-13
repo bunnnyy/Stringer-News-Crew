@@ -149,6 +149,8 @@ sinkhole, raccoon at city council). Weather/calendar shift the mix.
     recording with live grade meter, end-of-take grade breakdown, one cop who arrives
     after ~60 s with a vision cone + Heat.
   - **Out:** driving, scanner, map, editing, stations, money, networking, real art, audio.
+- **Queued** as batch 1 (queue.json p1-*, specs/p1-*.md): pixel look, street block, walk, grab + tape,
+  victim + 8 props, grading rules, viewfinder, cop + Heat, take loop with results.
 - **Next:** Prototype 2 = drive + scanner + 6 AM deadline loop. Then a networked vertical slice.
 
 ## Open questions
@@ -160,6 +162,11 @@ sinkhole, raccoon at city council). Weather/calendar shift the mix.
 - Which Unity MCP bridge; Unity version.
 - Economy numbers, night length, save system.
 - Controller support from day one?
+
+## Turned down
+Ideas the director said no to. Never offer them again. Format: "- keyword: what and why" (the guard
+flags any spec that mentions the keyword outside its Not in scope list).
+- (none yet)
 
 ## Prototype findings
 - (none yet)

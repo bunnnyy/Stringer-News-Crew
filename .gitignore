@@ -52,7 +52,7 @@ crashlytics-build.properties
 
 # ---- Tools ----
 node_modules/
-tools/.state/
+tools/_state/
 
 # ---- Claude: personal settings stay local ----
 .claude/settings.local.json

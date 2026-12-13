@@ -1,0 +1,39 @@
+# One take, start to grade (p1-take-loop)
+Goal: a take runs from arrival to a grade breakdown, and the player can go again at once.
+Size: small. Ends batch 1: after it, Prototype 1 is playable and ships.
+
+## Player sees / does
+- Start: at the car, a short line: "Golden minutes. Find the angle." A take clock runs top-centre.
+- The take ends when the player holds Tab for 1 s ("Wrap it up"), the tape is confiscated, or 5:00 passes
+  ("Scene cleared").
+- Results screen (look from the user's pick in mockups/p1-results): the best clip's big letter, the clip list
+  (number, length, letter, score), the best clip's breakdown (size, centre, steadiness, light, freshness,
+  combos, category and penalty tags), peak Heat, and one deadpan line for the grade.
+- R restarts a fresh take. Esc pauses: Resume, Restart, Pixel scale, Quit.
+
+## Rules
+- States: Arrival -> Golden -> CopsOnScene -> Results. Golden starts when the player first moves.
+- Restart reloads the scene (acceptable in the prototype; it is not steady-state play).
+- Deadpan lines (original; one shown, picked by letter):
+  - S: "That's not a crash. That's a content pillar."
+  - A: "Strong deliverable. Let's circle back to the bleeding."
+  - B: "Solid. Mediocrity is a choice, and today you chose it partially."
+  - C: "We learn more from our failures. Unfortunately, so do the police."
+  - D: "Every no brings you closer to a yes. This was a no."
+  - F: "Setbacks are just setups. Also, they kept the tape."
+- A take with no clips shows F and "No footage. No story."
+- Take length, wrap-up hold time and the lines live in a `TakeTuning` asset.
+
+## Not in scope
+- Money, stations, editing, chyrons, saving takes between sessions, multiple scenes.
+
+## Done when
+- [ ] PlayMode test: ending a take with one recorded clip shows the results with that clip and its letter.
+- [ ] Screenshot of the results screen beside the picked mockup, differences fixed or listed.
+
+## Links
+- Design doc: design/concept.md "MVP / prototype goal" (end-of-take grade breakdown), "Narration".
+- Mockups: mockups/p1-results (to be drawn by Stringer · Mockups; the user picks before this UI is built).
+
+## Open questions
+- None.
