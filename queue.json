@@ -599,7 +599,8 @@
         "player",
         "cops",
         "shared",
-        "project"
+        "project",
+        "staging"
       ],
       "title": "Resize the street and player to the art bible's game scale",
       "spec": "specs/p2-game-scale.md",
@@ -607,7 +608,7 @@
       "merged": false,
       "passes": false,
       "commit": null,
-      "notes": "Director: \"yes queue both\".",
+      "notes": "Director: \"yes queue both\". Scope: all 6 accepted (sidewalk 4 m + 0.2 kerb, buildings 2-4 storeys of 3.6 m, lamps 7.5 m with spot 18 -> 34, cars 2.0 x 1.55, eye 1.7). staging area added (props origin, trunk opening).",
       "files_checked": null
     },
     {
