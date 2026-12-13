@@ -1,0 +1,6 @@
+/* p2-grab-dot: grab mark painted on the model. Main frame = in play; mini = 3x close-up of the same frame. */
+.hb { position: absolute; left: 580px; bottom: 56px; display: flex; gap: 8px; opacity: .14; }
+.slot { position: relative; width: 88px; height: 88px; background: rgba(11,13,18,.62); border: 4px solid rgba(138,144,155,.75); }
+.slot .k { position: absolute; left: 4px; top: 4px; font-family: "Pixel"; font-size: 12px; color: var(--fog-light); }
+.mini.zoom .frame { transform: translate(-2400px, -1440px) scale(3); transform-origin: 0 0; }
+.mini.zoom .option, .mini.zoom .hb { display: none; }

@@ -69,6 +69,17 @@
       ['#8a6f5c', 202, 151, 9, 6], ['#8a6f5c', 211, 152, 3, 4]];
     if (d.hl === 'arm') for (const [, x, y, w, h] of arm) rect(g, '#f0962f', x - 1, y - 1, w + 2, h + 2);
     for (const [c, x, y, w, h] of arm) rect(g, d.hl === 'arm' ? (c === '#8a6f5c' ? '#a5866f' : '#4d3d32') : c, x, y, w, h);
+    // grab mark painted onto the part's surface (a decal), clipped to the part so it never floats off the model
+    if (d.mark) { const ax = 240 - dx, ay = 135 - dy;
+      g.save(); g.beginPath(); for (const [, x, y, w, h] of arm) g.rect(x, y, w, h); g.clip();
+      const paint = (rows, x0, y0) => rows.forEach((row, j) => [...row].forEach((ch, i) => {
+        const c = { X: '#b86a20', O: '#f0962f', W: '#fff2c8', s: 'rgba(0,0,0,.35)' }[ch]; if (c) rect(g, c, x0 + i, y0 + j, 1, 1); }));
+      if (d.mark === 'dot') paint(['..XXX..', '.XOOOX.', 'XOWOOOX', '.XOOOX.', '..XXX..', '...sss.'], ax - 3, ay - 2);
+      if (d.mark === 'ring') paint(['...XXXXX...', '.XX.....XX.', 'X....W....X', '.XX.....XX.', '...XXXXX...'], ax - 5, ay - 2);
+      if (d.mark === 'pattern') { for (const [, x, y, w, h] of arm) for (let py = y; py < y + h; py += 2) for (let px = x + (py % 4 ? 1 : 0); px < x + w; px += 3)
+          rect(g, 'rgba(240,150,47,.55)', px, py, 1, 1);
+        paint(['.X.', 'XWX', '.X.'], ax - 1, ay - 1); }
+      g.restore(); }
     // a teddy already placed beside the head
     if (d.teddy) { g.save(); g.globalAlpha = 0.35; poly(g, '#000', [228, 152, 254, 152, 258, 156, 224, 156]); g.restore();
       teddy(g, 233, 124, 2, '#7a5232', '#a07a52'); rect(g, '#1a0f08', 236, 128, 2, 2); rect(g, '#1a0f08', 242, 128, 2, 2); }

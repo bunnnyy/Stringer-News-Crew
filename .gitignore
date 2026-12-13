@@ -61,3 +61,7 @@ tools/_state/
 .DS_Store
 Thumbs.db
 desktop.ini
+
+# Unity Test Framework temp scenes (created during PlayMode runs)
+/Game/Assets/InitTestScene*.unity
+/Game/Assets/InitTestScene*.unity.meta

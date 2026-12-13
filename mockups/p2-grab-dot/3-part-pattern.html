@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Grab mark option C - Dotted part</title>
+<link rel="stylesheet" href="../_kit/kit.css">
+<link rel="stylesheet" href="../p2-hotbar/hb.css">
+<link rel="stylesheet" href="grab.css">
+</head>
+<body>
+<div class="sheet">
+<div class="frame">
+  <canvas class="shot" data-hand="none" data-mark="pattern" data-shift="40,-18" data-torch="1"></canvas>
+  <div class="hud prompt"><b class="key">F</b>GRAB ARM</div>
+  <div class="hb"><div class="slot"><b class="k">1</b></div><div class="slot"><b class="k">2</b></div><div class="slot"><b class="k">3</b></div><div class="slot"><b class="k">4</b></div><div class="slot"><b class="k">5</b></div><div class="slot"><b class="k">6</b></div><div class="slot"><b class="k">7</b></div><div class="slot"><b class="k">8</b></div></div>
+  <div class="option">C - Dotted part</div>
+</div>
+<div class="strip">
+  <div class="mini zoom"></div>
+  <div class="notes">
+    <h2>C - DOTTED PART (annotation)</h2>
+    <p>The whole grabbable part gets a faint orange dot pattern painted over it, with a brighter dot where you point. Shows the full part, like the outline did, but as a texture on the model instead of a line around it.</p>
+    <p>Most visible, least subtle.</p>
+    <p>Left: close-up, 3x.</p>
+  </div>
+</div>
+</div>
+<script>
+  const f = document.querySelector('.frame'), c = f.cloneNode(true);
+  document.querySelector('.mini').appendChild(c);
+</script>
+<script src="../p2-hotbar/fp.js"></script>
+</body>
+</html>

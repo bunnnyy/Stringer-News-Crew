@@ -391,7 +391,7 @@
       "merged": false,
       "passes": false,
       "commit": null,
-      "notes": "Prototype 1 revision. Director: \"Yes, queue them\" (2026-12-13). Scope: 1-6 accepted; cops/render/debug added (OrbitCamera.Snap callers). Test-change approval: HitchReproTest OrbitCamera.Snap() -> FirstPersonCamera.Snap() (orbit camera removed by spec; same purpose).",
+      "notes": "Prototype 1 revision. Director: \"Yes, queue them\" (2026-12-13). Scope: 1-6 accepted; cops/render/debug added (OrbitCamera.Snap callers). Test-change approval: HitchReproTest OrbitCamera.Snap() -> FirstPersonCamera.Snap() (orbit camera removed by spec; same purpose). Grab dot changed to the director pick \"A - Dot on the surface\" (mockups/approved/p2-grab-dot-1.png); lift from that point; dot on placed props too; fix GRAB_ARM underscore.",
       "files_checked": null
     },
     {
