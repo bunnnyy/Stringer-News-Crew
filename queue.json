@@ -304,7 +304,7 @@
       "merged": true,
       "passes": false,
       "commit": null,
-      "notes": "User: 'Yes please' to adding speed tests and a frame-time log; 'dont overtest/overcheck stuff please, Goal is to get the game going'. One speed test only, full suite only. Scope: 1-5 accepted; 6 change: rename company Stringer / product Stringer News Crew; headless preview build must not repoint the desktop shortcut. Merged 2026-12-13: speed test median main 0.34 ms, physics 0.31 ms (3 dragged ragdolls, headless); preview build wrote a perf CSV, no exceptions. Rename + --no-shortcut not done (messages crossed) -> moved into p1-take-loop.",
+      "notes": "User: 'Yes please' to adding speed tests and a frame-time log; 'dont overtest/overcheck stuff please, Goal is to get the game going'. One speed test only, full suite only. Scope: 1-5 accepted; 6 change: rename company Stringer / product Stringer News Crew; headless preview build must not repoint the desktop shortcut. Merged 2026-12-13: speed test median main 0.34 ms, physics 0.31 ms (3 dragged ragdolls, headless); preview build wrote a perf CSV, no exceptions. Rename (Stringer / Stringer News Crew) and build.mjs --no-shortcut done.",
       "files_checked": null
     },
     {
@@ -313,8 +313,7 @@
       "areas": [
         "ui",
         "shared",
-        "project",
-        "tools"
+        "project"
       ],
       "title": "One take from arrival to the grade breakdown, then restart",
       "spec": "specs/p1-take-loop.md",
@@ -322,7 +321,7 @@
       "merged": false,
       "passes": false,
       "commit": null,
-      "notes": "Prototype 1. Mockup picked: \"B - Freeze frame (Recommended)\" (mockups/approved/p1-results-2.png). Ends batch 1: first playable ship. Also: rename company Stringer / product Stringer News Crew; tools/build.mjs --no-shortcut for headless-only builds.",
+      "notes": "Prototype 1. Mockup picked: \"B - Freeze frame (Recommended)\" (mockups/approved/p1-results-2.png). Ends batch 1: first playable ship.",
       "files_checked": null
     }
   ]
