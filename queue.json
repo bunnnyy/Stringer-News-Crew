@@ -351,7 +351,7 @@
       "merged": false,
       "passes": false,
       "commit": null,
-      "notes": "Bug from the Prototype 1 gate: \"lots of lag when i go near cop/cop car\"; \"i also lag like crazy moving a body\". Bugs are always queued.",
+      "notes": "Bug from the Prototype 1 gate: \"lots of lag when i go near cop/cop car\"; \"i also lag like crazy moving a body\". Bugs are always queued. Test-change approval: PerfSpeedTest physics read replaced by PhysicsTimer.Read() (non-invasive FixedUpdate +10000 / WaitForFixedUpdate timer); the old marker read measured nothing. Script-driven physics stepping refused (no Rigidbody interpolation in Script mode).",
       "files_checked": null
     },
     {
