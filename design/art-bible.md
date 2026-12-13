@@ -100,6 +100,14 @@ own building kit, so you know where you are (and how rich it is) from one glance
   hydrants, kerbs, wires, the bodega), so districts differ in walls and props, not in style.
 - Street kit everywhere: bodegas with awnings, stoops, fire escapes (poor), water towers, sagging wires, manhole steam
   stacks, trash bags, hydrants.
+- **Story at every scene** (vibe pick A, mockups/approved/vibe-1-story.png): each incident spawns a small "what just
+  happened" kit painted to section 9: glass, an open door with its dome light on, hazards blinking, a phone lighting
+  up with missed calls, spilled takeout, one shoe off, a leash with no dog. Details only imply; never gore, never a child.
+- **A living block** (vibe pick B, mockups/approved/vibe-2-alive.png): a 24-hour laundromat, TVs flickering in windows,
+  steam stacks, laundry lines across the street, a late bus, the bodega clerk in the doorway, light rain on a wet street
+  that mirrors every lamp. Glow is emissive; real lights stay within the budget (section 4).
+- **Arrival framing** (vibe pick C, mockups/approved/vibe-3-arrival.png): letterbox bars, the scanner line in green
+  monospace, one deadpan voice-over line in the pixel font.
 Open: landmarks per district; how many districts the vertical slice needs (design/concept.md Scope: one district).
 
 ## 8. Characters

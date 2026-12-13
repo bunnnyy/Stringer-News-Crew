@@ -1,0 +1,15 @@
+/* Vibe mockups: first person at the crash. Game UI unless marked annotation. */
+canvas.fpv { position: absolute; inset: 0; width: 1920px; height: 1080px; image-rendering: pixelated; }
+.sheet { width: 1920px; background: #000; }
+.strip { display: flex; min-height: 420px; border-top: 6px solid #2c6fff; background: #0d1a33; }
+.notes { flex: 1; padding: 26px 40px; color: #fff; font-family: "Term"; font-size: 27px; line-height: 1.12; }
+.notes h2 { font-family: "Pixel"; font-size: 18px; color: #8fb6ff; margin: 0 0 12px; }
+.notes b { color: #ffd08a; font-weight: normal; } .notes p { margin-bottom: 8px; }
+.notes.cost { border-left: 4px solid #1d3466; flex: 0 0 640px; }
+.callout { font-size: 24px; }
+.letter { position: absolute; left: 0; right: 0; height: 120px; background: #000; }
+.vo { position: absolute; left: 0; right: 0; bottom: 34px; text-align: center; font-family: "Pixel"; font-size: 22px; color: #e6e0d2; }
+.scan { position: absolute; left: 700px; top: 40px; font-family: "Term"; font-size: 30px; color: #8fbf5a; text-shadow: 2px 2px 0 #000; }
+.scan i { color: #e6e0d2; font-style: normal; }
+.bark { position: absolute; font-family: "Pixel"; font-size: 16px; color: #fff; text-shadow: 3px 3px 0 #000; white-space: nowrap; }
+.bark.r { transform: translateX(-100%) translateX(-40px); }

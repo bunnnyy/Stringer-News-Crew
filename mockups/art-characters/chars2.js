@@ -130,6 +130,7 @@
       const k = x / W, t = (BY[(y & 3) * 4 + (x & 3)] / 16 - 0.47) * q;
       d[i] = Math.round((d[i] * (0.92 + 0.2 * k) + t) / q) * q; d[i + 1] = Math.round((d[i + 1] * (0.9 + 0.1 * k) + t) / q) * q; d[i + 2] = Math.round((d[i + 2] * (1.04 - 0.1 * k) + t) / q) * q; }
     g.putImageData(img, 0, 0); }
+  window.SNC = { figure, finish, W, H, FEET };
   document.querySelectorAll('canvas.fig2').forEach((cv) => { cv.width = W; cv.height = H; const g = cv.getContext('2d'); figure(g, cv.dataset.who, cv.dataset.style); finish(g); });
   document.querySelectorAll('canvas.head2').forEach((cv) => { const o = document.createElement('canvas'); o.width = W; o.height = H; const g = o.getContext('2d');
     const r = figure(g, cv.dataset.who, cv.dataset.style); finish(g); cv.width = 28; cv.height = 28; cv.getContext('2d').drawImage(o, CX - 14, Math.round(r.top) - 5, 28, 28, 0, 0, 28, 28); });
