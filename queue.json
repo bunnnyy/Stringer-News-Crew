@@ -143,10 +143,10 @@
       "title": "Walk and run around in third person",
       "spec": "specs/p1-walk.md",
       "assigned": "Stringer · Build",
-      "merged": false,
+      "merged": true,
       "passes": false,
       "commit": null,
-      "notes": "Prototype 1. Scope: all 8 accepted; 1 spec test range now 9.5-11.5 m (accel 12 kept); 4 plus a one-call Stringer.EditorTools.BuildAll.P1 rebuild chain (project area added).",
+      "notes": "Prototype 1. Scope: all 8 accepted; 1 spec test range now 9.5-11.5 m (accel 12 kept); 4 plus a one-call Stringer.EditorTools.BuildAll.P1 rebuild chain (project area added). Merged 2026-12-13: PlayMode run test 9.5-11.5 m passes; fixed CharacterController min-move bug at high fps. BuildAll chain moved to p1-grab-tape. Look note: character is a dark silhouette at ambient 0.12.",
       "files_checked": null
     },
     {
@@ -154,15 +154,16 @@
       "batch": 1,
       "areas": [
         "staging",
-        "shared"
+        "shared",
+        "project"
       ],
       "title": "Grab and drag things (heavy things are slow), and gaffer-tape them in place",
       "spec": "specs/p1-grab-tape.md",
-      "assigned": null,
+      "assigned": "Stringer · Build",
       "merged": false,
       "passes": false,
       "commit": null,
-      "notes": "Prototype 1.",
+      "notes": "Prototype 1. Also adds Stringer.EditorTools.BuildAll.P1 (one-call rebuild chain), hence project area.",
       "files_checked": null
     },
     {
