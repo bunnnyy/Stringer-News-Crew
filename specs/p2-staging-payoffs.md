@@ -34,6 +34,7 @@ Size: big (grading rules).
 
 ## Links
 - Design doc: design/concept.md "Staging" (Feedback, Payoffs, Deadpan hints). specs/p1-grading-rules.md.
+- Mockup: mockups/approved/p2-hotbar-4-staging.png (muttered hint, "+TEDDY · FAMILY" pop-up).
 
 ## Open questions
 - None.

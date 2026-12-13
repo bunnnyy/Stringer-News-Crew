@@ -16,6 +16,7 @@
     flare: ['flare', 80, 120, 2, 3], cassette: ['cassette', 140, 118, 2, 3], vest: ['vest', 90, 160, 2, 1],
     battery: ['battery', 150, 166, 2, 2], carseat: ['carseat', 216, 108, 3, 1], stand: ['stand', 300, 112, 2, 1],
     donuts: ['donuts', 350, 120, 2, 1], tape: ['tape', 310, 166, 2, 1],
+    gascan: ['gascan', 90, 158, 2, 1], lighter: ['lighter', 156, 170, 2, 1], handbag: ['handbag', 350, 118, 2, 1],
   };
   function icon(g, name, x, y, s, hl) {
     if (hl) { // orange outline: the icon's shape, tinted, drawn one pixel around

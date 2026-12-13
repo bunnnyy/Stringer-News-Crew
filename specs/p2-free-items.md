@@ -29,6 +29,7 @@ Size: big (new physical system, Heat).
 
 ## Links
 - Design doc: design/concept.md "Staging" (Free item use, fire & atmosphere), "Cops & Heat".
+- Mockup: mockups/approved/p2-hotbar-4-staging.png (gas can pouring a trail; small "LMB POUR" key hint like "LMB PLACE").
 
 ## Open questions
 - None.

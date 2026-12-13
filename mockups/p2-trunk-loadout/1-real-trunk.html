@@ -15,12 +15,11 @@
 <body>
 <div class="sheet">
 <div class="frame sw">
-  <canvas class="shot" data-items="flare,cassette,vest,battery,carseat,stand,donuts,tape" data-hl="carseat"></canvas>
+  <canvas class="shot" data-items="flare,cassette,gascan,lighter,carseat,stand,handbag" data-hl="carseat"></canvas>
 
   <div class="hud toph"><span><b class="key">LMB</b>OR DRAG TO A SLOT: INTO BAG</span><span>DRAG SLOT TO SLOT: SWAP</span><span>DRAG A SLOT OUT: BACK IN TRUNK</span><span><b class="key">E</b>CLOSE</span></div>
   <div class="cnt" style="left:470px; top:610px">x3</div>
   <div class="cnt" style="left:712px; top:610px">x3</div>
-  <div class="cnt" style="left:740px; top:770px">x2</div>
   <div class="dot sw-only"></div>
   <div class="tag sw-only">CAR SEAT<small>LMB: INTO BAG</small></div>
 
@@ -51,7 +50,7 @@
 <script>
   const f = document.querySelector('.frame'), c = f.cloneNode(true);
   c.classList.replace('sw', 'idle');
-  Object.assign(c.querySelector('canvas.shot').dataset, { items: 'flare,cassette,vest,battery,stand,donuts,tape', hl: '' });
+  Object.assign(c.querySelector('canvas.shot').dataset, { items: 'flare,cassette,gascan,lighter,stand,handbag', hl: '' });
   const s8 = c.querySelector('.s8'); s8.classList.add('new'); s8.innerHTML = '<b class="k">8</b><canvas class="ic" data-ic="carseat"></canvas>';
   document.querySelector('.mini').appendChild(c);
 </script>
