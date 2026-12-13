@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Results option B: freeze frame</title>
+<link rel="stylesheet" href="../_kit/kit.css">
+<link rel="stylesheet" href="../p1-results/res.css">
+<style>
+  .vhs::before { display: none; }
+  .dim { position: absolute; inset: 0; background:
+    linear-gradient(90deg, rgba(5,6,9,.8) 0, rgba(5,6,9,.1) 34%, rgba(5,6,9,.1) 62%, rgba(5,6,9,.8) 100%),
+    linear-gradient(0deg, rgba(5,6,9,.85) 0, rgba(5,6,9,0) 24%); }
+  .bluescreen { position: absolute; inset: 0; background: #1f3a8f; }
+  .bluescreen::after { content: ""; position: absolute; inset: 0;
+    background: repeating-linear-gradient(180deg, rgba(255,255,255,.05) 0 2px, transparent 2px 6px); }
+  .ok .bluescreen { display: none; }
+  .fail canvas, .fail .dim { display: none; }
+  .pause { left: 120px; top: 96px; font-size: 28px; }
+  .tc { right: 120px; top: 96px; font-size: 28px; }
+  .head { left: 0; right: 0; top: 100px; text-align: center; font-size: 20px; color: var(--fog-light); }
+  .head .danger { color: var(--rec); }
+  .best { left: 120px; top: 190px; font-size: 24px; color: var(--sodium); }
+  .big { left: 100px; top: 240px; font-size: 300px; line-height: 1; color: var(--sodium); text-shadow: 12px 12px 0 #000; }
+  .fail .big { color: var(--rec); }
+  .say { left: 120px; top: 600px; width: 560px; text-shadow: 4px 4px 0 #000; }
+  .why { right: 120px; top: 170px; width: 540px; }
+  .tiles { position: absolute; left: 120px; top: 830px; display: flex; gap: 20px; }
+  .tile { background: rgba(11,13,18,.88); border: 4px solid var(--fog); padding: 14px 18px; width: 230px; white-space: nowrap;
+    font-family: "Pixel"; box-shadow: 4px 4px 0 #000; }
+  .tile .n { font-size: 14px; color: var(--fog-light); }
+  .tile .row { display: flex; justify-content: space-between; align-items: baseline; margin-top: 12px; }
+  .tile .g { font-size: 40px; }
+  .tile .s { font-size: 18px; }
+  .tile.top { border-color: var(--sodium); } .tile.top .g, .tile.top .n { color: var(--sodium); }
+  .tile.heat { width: 440px; }
+  .tile.heat .meter { position: relative; margin-top: 16px; height: 24px; }
+  .foot { right: 120px; bottom: 40px; }
+</style>
+</head>
+<body>
+<div class="sheet">
+<div class="frame ok">
+  <canvas class="shot" data-cop="far"></canvas>
+  <div class="bluescreen"></div>
+  <div class="dim"></div>
+  <div class="vhs"></div>
+
+  <div class="abs px pause shadow"><span class="ok-only">PAUSE ▮▮</span><span class="fail-only">NO TAPE</span></div>
+  <div class="abs px tc shadow ok-only">CLIP 3 00:00:41:08</div>
+  <div class="abs px head shadow"><span class="ok-only">WRAPPED AT 2:47</span><span class="fail-only"><span class="danger">TAPE CONFISCATED</span> AT 2:12</span></div>
+
+  <div class="abs px best shadow">BEST CLIP #3</div>
+  <div class="abs px big"><span class="ok-only">A</span><span class="fail-only">F</span></div>
+  <div class="abs line say ok-only">"Strong deliverable. Let's circle back to the bleeding."</div>
+  <div class="abs line say fail-only">"Setbacks are just setups. Also, they kept the tape."</div>
+
+  <div class="panel why">
+    <div class="title">Why this clip</div>
+    <div class="brow"><span>SIZE</span><div class="meter"><i style="width:82%"></i></div><b>82%</b></div>
+    <div class="brow"><span>CENTRE</span><div class="meter"><i style="width:91%"></i></div><b>91%</b></div>
+    <div class="brow"><span>STEADINESS</span><div class="meter"><i style="width:77%"></i></div><b>77%</b></div>
+    <div class="brow"><span>LIGHT</span><div class="meter"><i style="width:58%"></i></div><b>58%</b></div>
+    <div class="brow"><span>FRESHNESS<i>GOLDEN MINUTES</i></span><div class="meter"><i style="width:100%"></i></div><b>100%</b></div>
+    <div class="kv" style="margin-top:24px">COMBOS<em>FAMILY TRAGEDY x1</em></div>
+    <div class="kv">SCORE<em><span class="ok-only">18.4</span><span class="fail-only">0</span></em></div>
+    <div style="margin-top:16px"><span class="tag tragedy">TRAGEDY</span><span class="tag spectacle">SPECTACLE</span><span class="tag penalty fail-only">TAPE CONFISCATED</span></div>
+  </div>
+
+  <!-- Clip list as tiles along the bottom, plus peak Heat -->
+  <div class="tiles">
+    <div class="tile"><div class="n">CLIP 1 &nbsp;0:08</div><div class="row"><span class="g"><span class="ok-only">D</span><span class="fail-only">F</span></span><span class="s"><span class="ok-only">4.1</span><span class="fail-only">0</span></span></div></div>
+    <div class="tile"><div class="n">CLIP 2 &nbsp;0:41</div><div class="row"><span class="g"><span class="ok-only">B</span><span class="fail-only">F</span></span><span class="s"><span class="ok-only">13.6</span><span class="fail-only">0</span></span></div></div>
+    <div class="tile top"><div class="n">CLIP 3 &nbsp;1:02</div><div class="row"><span class="g"><span class="ok-only">A</span><span class="fail-only">F</span></span><span class="s"><span class="ok-only">18.4</span><span class="fail-only">0</span></span></div></div>
+    <div class="tile"><div class="n">CLIP 4 &nbsp;0:22</div><div class="row"><span class="g"><span class="ok-only">C</span><span class="fail-only">F</span></span><span class="s"><span class="ok-only">7.9</span><span class="fail-only">0</span></span></div></div>
+    <div class="tile heat"><div class="n">PEAK HEAT</div>
+      <div class="row" style="margin-top:8px"><span class="s"><span class="ok-only">41 - WARNING</span><span class="fail-only danger">84 - TAPE TAKEN</span></span></div>
+      <div class="meter heat"><i class="ok-only" style="width:41%"></i><i class="fail-only" style="width:84%"></i>
+        <div class="marks"><i style="left:25%"></i><i style="left:50%"></i><i style="left:80%"></i></div></div>
+    </div>
+  </div>
+
+  <div class="abs hint foot shadow"><b>R</b>GO AGAIN &nbsp;&nbsp;&nbsp; <b>ESC</b>PAUSE</div>
+  <div class="option suggested">B - Freeze frame</div>
+</div>
+<div class="strip">
+  <div class="mini"></div>
+  <div class="notes">
+    <h2>B - FREEZE FRAME (annotation)</h2>
+    <p>The tape pauses on the best moment of your best clip, dimmed. The big letter and the line sit on the picture; why it scored sits beside it; the clips run along the bottom like tape tabs.</p>
+    <p>You see the shot you are being graded on. One still frame saved while recording, so it costs almost nothing.</p>
+    <p>Left: tape confiscated. No picture, a blue "NO TAPE" screen, every clip F.</p>
+  </div>
+</div>
+</div>
+<script>
+  const f = document.querySelector('.frame'), c = f.cloneNode(true);
+  c.classList.replace('ok', 'fail'); document.querySelector('.mini').appendChild(c);
+</script>
+<script src="../p1-viewfinder/scene.js"></script>
+</body>
+</html>

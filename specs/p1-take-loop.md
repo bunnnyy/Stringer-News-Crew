@@ -6,9 +6,17 @@ Size: small. Ends batch 1: after it, Prototype 1 is playable and ships.
 - Start: at the car, a short line: "Golden minutes. Find the angle." A take clock runs top-centre.
 - The take ends when the player holds Tab for 1 s ("Wrap it up"), the tape is confiscated, or 5:00 passes
   ("Scene cleared").
-- Results screen (look from the user's pick in mockups/p1-results): the best clip's big letter, the clip list
-  (number, length, letter, score), the best clip's breakdown (size, centre, steadiness, light, freshness,
-  combos, category and penalty tags), peak Heat, and one deadpan line for the grade.
+- Results screen, the director's pick "B - Freeze frame" (mockups/approved/p1-results-2.png):
+  - Background: the best clip's still (from p1-viewfinder), darkened at the left, right and bottom edges.
+    Top-left "PAUSE", top-right "CLIP n" + its timecode at the still, top-centre how the take ended:
+    "WRAPPED AT m:ss" / "SCENE CLEARED AT 5:00" / "TAPE CONFISCATED AT m:ss" (REC red).
+  - Left: "BEST CLIP #n", the big letter (orange; red for F), the deadpan line in quotes under it.
+  - Right panel "WHY THIS CLIP": SIZE, CENTRE, STEADINESS, LIGHT, FRESHNESS (+ "GOLDEN MINUTES" or
+    "COPS ON SCENE") as percent + bar, then COMBOS, SCORE, category and penalty tags.
+  - Bottom row: a tile per clip ("CLIP n m:ss", letter, score; best clip bordered orange), the 6 best in
+    clip order when there are more; last tile PEAK HEAT (number, highest step or "NONE", Heat bar with marks).
+  - Bottom-right: "[R] GO AGAIN   [ESC] PAUSE".
+  - Tape confiscated or no clips: VHS blue screen instead of the still, "NO TAPE" top-left, every clip F.
 - R restarts a fresh take. Esc pauses: Resume, Restart, Pixel scale, Quit.
 
 ## Rules
@@ -29,11 +37,11 @@ Size: small. Ends batch 1: after it, Prototype 1 is playable and ships.
 
 ## Done when
 - [ ] PlayMode test: ending a take with one recorded clip shows the results with that clip and its letter.
-- [ ] Screenshot of the results screen beside the picked mockup, differences fixed or listed.
+- [ ] Screenshot of a finished take's results beside mockups/approved/p1-results-2.png, differences fixed or listed.
 
 ## Links
 - Design doc: design/concept.md "MVP / prototype goal" (end-of-take grade breakdown), "Narration".
-- Mockups: mockups/p1-results (to be drawn by Stringer · Mockups; the user picks before this UI is built).
+- Mockups: mockups/approved/p1-results-2.png (options in mockups/p1-results/README.md).
 
 ## Open questions
 - None.

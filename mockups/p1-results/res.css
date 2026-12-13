@@ -1,0 +1,39 @@
+/* Shared pieces for the p1-results options. Game UI unless marked "annotation". */
+canvas.shot { position: absolute; inset: 0; width: 1920px; height: 1080px; image-rendering: pixelated; }
+.sheet { width: 1920px; background: #000; }
+.strip { display: flex; height: 540px; border-top: 6px solid #2c6fff; }
+.mini { position: relative; width: 960px; height: 540px; overflow: hidden; flex: none; }
+.mini .frame { transform: scale(.5); transform-origin: 0 0; }
+.notes { flex: 1; padding: 28px 40px; background: #0d1a33; color: #fff; font-family: "Term"; font-size: 30px; line-height: 1.15; }
+.notes h2 { font-family: "Pixel"; font-size: 18px; color: #8fb6ff; margin: 0 0 14px; line-height: 1.4; }
+.notes p { margin-bottom: 12px; }
+.fail .ok-only, .ok .fail-only { display: none !important; }
+.fail .option { display: none; }
+
+.abs { position: absolute; }
+.px { font-family: "Pixel"; }
+.shadow { text-shadow: 4px 4px 0 #000; }
+.hint { font-family: "Pixel"; font-size: 18px; color: var(--fog-light); }
+.hint b { color: var(--paper); font-weight: normal; border: 4px solid var(--fog-light); padding: 4px 8px; margin-right: 10px; }
+.line { font-family: "Term"; font-size: 44px; line-height: 1.1; color: var(--paper); }
+
+/* Breakdown rows: label, bar, value. */
+.brow { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; margin-bottom: 22px; }
+.brow > span { font-family: "Pixel"; font-size: 16px; color: var(--fog-light); }
+.brow > span i { font-style: normal; color: var(--paper); margin-left: 10px; }
+.brow > b { font-family: "Pixel"; font-size: 18px; font-weight: normal; }
+.brow .meter { order: 3; flex: 0 0 100%; height: 20px; margin-top: 10px; }
+.kv { font-family: "Pixel"; font-size: 16px; color: var(--fog-light); margin-bottom: 16px; }
+.kv em { font-style: normal; color: var(--paper); margin-left: 12px; }
+
+/* Clip list table. */
+table.clips { border-collapse: collapse; width: 100%; font-family: "Pixel"; font-size: 20px; }
+table.clips th { font-size: 14px; color: var(--fog-light); font-weight: normal; text-align: left; padding: 0 0 12px; }
+table.clips td { padding: 12px 0; border-top: 4px dashed var(--fog); }
+table.clips th:nth-child(n+3), table.clips td:nth-child(n+3) { text-align: right; }
+table.clips th:first-child, table.clips td:first-child { width: 70px; }
+table.clips tr.best td { color: var(--sodium); }
+table.clips .g { font-size: 26px; }
+
+/* Heat marks on a horizontal bar. */
+.marks i { position: absolute; top: -6px; bottom: -6px; width: 4px; background: var(--paper); }

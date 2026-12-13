@@ -45,8 +45,8 @@
     // far cop lights at the intersection (on the way) or close (on scene)
     if (cop === 'far') { glow(g, 452, 126, 16, 10, '200,56,58', 0.55); glow(g, 466, 126, 16, 10, '63,114,201', 0.55); }
     g.save(); g.translate(-26, -14); // crash set sits around the frame centre
-    // blood stain under the adult victim
-    poly(g, '#3d0f11', [170, 218, 214, 215, 226, 222, 200, 228, 168, 225]);
+    // dark stain under the adult victim (Prototype 1: no blood pool, no gore)
+    poly(g, '#121316', [176, 219, 210, 217, 218, 222, 200, 226, 174, 224]);
     // wrecked sedan, nose into a hydrant, hood buckled
     g.save(); g.translate(258, 186); g.rotate(-0.07);
     rect(g, '#0c0e12', -66, 6, 136, 6);

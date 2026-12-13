@@ -27,6 +27,10 @@ Size: big (feeds the grading rules).
   distances; plus camera turn speed and the incident phase. Passed to the grading rules.
 - Sampling budget: 0.3 ms per sample with 20 subjects. No allocations per sample.
 - The viewfinder filter applies only while raised; it sits on top of the pixel render, not instead of it.
+- Best still (for the results screen, p1-take-loop): while recording, when a sample beats the take's best
+  sample so far, GPU-copy the camera's pixel-resolution image (before the viewfinder overlay) into a
+  render texture, with that clip's number and timecode. Two pooled render textures (take best, current
+  candidate); no readback, no allocation per sample.
 - Pop-ups are pooled. All numbers in a `CamcorderTuning` asset.
 
 ## Not in scope

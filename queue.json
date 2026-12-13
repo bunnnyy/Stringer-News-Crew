@@ -77,7 +77,7 @@
       "id": "p1-take-loop", "batch": 1, "areas": ["ui", "shared"],
       "title": "One take from arrival to the grade breakdown, then restart",
       "spec": "specs/p1-take-loop.md", "assigned": null,
-      "merged": false, "passes": false, "commit": null, "notes": "Prototype 1. Needs the user's mockup pick (mockups/p1-results) before its UI is built. Ends batch 1: first playable ship.", "files_checked": null
+      "merged": false, "passes": false, "commit": null, "notes": "Prototype 1. Mockup picked: \"B - Freeze frame (Recommended)\" (mockups/approved/p1-results-2.png). Ends batch 1: first playable ship.", "files_checked": null
     }
   ]
 }

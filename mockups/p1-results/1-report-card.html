@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Results option A: report card</title>
+<link rel="stylesheet" href="../_kit/kit.css">
+<link rel="stylesheet" href="res.css">
+<style>
+  .bg { position: absolute; inset: 0; background:
+    radial-gradient(ellipse 900px 300px at 50% 100%, rgba(240,150,47,.10), transparent 70%),
+    repeating-linear-gradient(180deg, rgba(0,0,0,.25) 0 2px, transparent 2px 6px), var(--night); }
+  .head { left: 120px; top: 80px; font-size: 22px; color: var(--fog-light); }
+  .head .danger { color: var(--rec); }
+  .col1 { left: 120px; top: 160px; width: 520px; }
+  .col1 .title { margin-bottom: 0; }
+  .big { font-size: 300px; line-height: 1; margin: 20px 0 28px -10px; color: var(--sodium); text-shadow: 12px 12px 0 #000; }
+  .fail .big { color: var(--rec); }
+  .col2 { left: 700px; top: 160px; width: 580px; }
+  .col3 { left: 1340px; top: 160px; width: 460px; }
+  .heatp { left: 1340px; top: 580px; width: 460px; }
+  .heatp .meter { position: relative; margin-top: 8px; }
+  .foot { left: 120px; bottom: 80px; }
+</style>
+</head>
+<body>
+<div class="sheet">
+<div class="frame ok">
+  <div class="bg"></div>
+  <div class="abs px head"><span class="ok-only">TAKE OVER - WRAPPED AT 2:47</span><span class="fail-only">TAKE OVER - <span class="danger">TAPE CONFISCATED</span> AT 2:12</span></div>
+
+  <div class="abs col1">
+    <div class="title">Best clip #3</div>
+    <div class="px big"><span class="ok-only">A</span><span class="fail-only">F</span></div>
+    <div class="line ok-only">"Strong deliverable. Let's circle back to the bleeding."</div>
+    <div class="line fail-only">"Setbacks are just setups. Also, they kept the tape."</div>
+  </div>
+
+  <div class="panel col2">
+    <div class="title">Why clip #3</div>
+    <div class="brow"><span>SIZE</span><div class="meter"><i style="width:82%"></i></div><b>82%</b></div>
+    <div class="brow"><span>CENTRE</span><div class="meter"><i style="width:91%"></i></div><b>91%</b></div>
+    <div class="brow"><span>STEADINESS</span><div class="meter"><i style="width:77%"></i></div><b>77%</b></div>
+    <div class="brow"><span>LIGHT</span><div class="meter"><i style="width:58%"></i></div><b>58%</b></div>
+    <div class="brow"><span>FRESHNESS<i>GOLDEN MINUTES</i></span><div class="meter"><i style="width:100%"></i></div><b>100%</b></div>
+    <div class="kv" style="margin-top:28px">COMBOS<em>FAMILY TRAGEDY x1</em></div>
+    <div class="kv">SCORE<em><span class="ok-only">18.4</span><span class="fail-only">0</span></em></div>
+    <div style="margin-top:20px"><span class="tag tragedy">TRAGEDY</span><span class="tag spectacle">SPECTACLE</span><span class="tag penalty fail-only">TAPE CONFISCATED</span></div>
+  </div>
+
+  <div class="panel col3">
+    <div class="title">Clips</div>
+    <table class="clips">
+      <tr><th>#</th><th>LENGTH</th><th>GRADE</th><th>SCORE</th></tr>
+      <tr><td>1</td><td>0:08</td><td class="g"><span class="ok-only">D</span><span class="fail-only">F</span></td><td><span class="ok-only">4.1</span><span class="fail-only">0</span></td></tr>
+      <tr><td>2</td><td>0:41</td><td class="g"><span class="ok-only">B</span><span class="fail-only">F</span></td><td><span class="ok-only">13.6</span><span class="fail-only">0</span></td></tr>
+      <tr class="best"><td>3</td><td>1:02</td><td class="g"><span class="ok-only">A</span><span class="fail-only">F</span></td><td><span class="ok-only">18.4</span><span class="fail-only">0</span></td></tr>
+      <tr><td>4</td><td>0:22</td><td class="g"><span class="ok-only">C</span><span class="fail-only">F</span></td><td><span class="ok-only">7.9</span><span class="fail-only">0</span></td></tr>
+    </table>
+  </div>
+
+  <div class="panel heatp">
+    <div class="title">Peak Heat</div>
+    <div class="px" style="font-size:22px"><span class="ok-only">41 - WARNING</span><span class="fail-only danger">84 - TAPE TAKEN</span></div>
+    <div class="meter heat" style="margin-top:18px"><i class="ok-only" style="width:41%"></i><i class="fail-only" style="width:84%"></i>
+      <div class="marks"><i style="left:25%"></i><i style="left:50%"></i><i style="left:80%"></i></div></div>
+  </div>
+
+  <div class="abs hint foot"><b>R</b>GO AGAIN &nbsp;&nbsp;&nbsp; <b>ESC</b>PAUSE</div>
+  <div class="option">A - Report card</div>
+</div>
+<div class="strip">
+  <div class="mini"></div>
+  <div class="notes">
+    <h2>A - REPORT CARD (annotation)</h2>
+    <p>A plain dark screen in three columns: the big letter and the line on the left, why the best clip scored what it did in the middle, all clips and peak Heat on the right.</p>
+    <p>Everything is visible at once, nothing moves. Simplest to build.</p>
+    <p>Left: the same screen when the cop takes the tape. Every clip is F.</p>
+  </div>
+</div>
+</div>
+<script>
+  const f = document.querySelector('.frame'), c = f.cloneNode(true);
+  c.classList.replace('ok', 'fail'); document.querySelector('.mini').appendChild(c);
+</script>
+</body>
+</html>
