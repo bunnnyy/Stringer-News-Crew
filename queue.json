@@ -705,10 +705,10 @@
       "title": "The whole game loop, rough: garage, scanner, drive, scene, deliver by 6 AM, payday, upgrades",
       "spec": "specs/loop-skeleton.md",
       "assigned": "Stringer · Build",
-      "merged": false,
+      "merged": true,
       "passes": false,
       "commit": null,
-      "notes": "Director: \"Can u super quickly just make the whole game loop. Super duper as quick as u can.\" Speed over polish; takes the next slot after p3-true-story; the rest of batch 3 waits. Defaults 1-10 accepted as sent (3x3 grid, one incident set moved to call sites, 12-min night, 3 calls, arcade car, drop tape at METRO 9 dock, payday via news flow, 4 upgrades, JSON save, F9 debug).",
+      "notes": "Director: \"Can u super quickly just make the whole game loop. Super duper as quick as u can.\" Speed over polish; takes the next slot after p3-true-story; the rest of batch 3 waits. Defaults 1-10 accepted as sent (3x3 grid, one incident set moved to call sites, 12-min night, 3 calls, arcade car, drop tape at METRO 9 dock, payday via news flow, 4 upgrades, JSON save, F9 debug). Merged 2026-12-13: NightSmokeTests pass; EditMode 31/31, PlayMode 12/12; preview 3 built. Night is default in builds, single take in the editor (F9 flips). Rough: same crash moved per call, night-wide stills, car over kerbs, dark garage.",
       "files_checked": null
     },
     {
