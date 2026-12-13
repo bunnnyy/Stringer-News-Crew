@@ -663,7 +663,9 @@
         "ui",
         "cops",
         "shared",
-        "project"
+        "project",
+        "news",
+        "debug"
       ],
       "title": "Bend the true story: the scene has a truth, your staging builds a lie that pays and risks more",
       "spec": "specs/p3-true-story.md",
@@ -671,7 +673,7 @@
       "merged": false,
       "passes": false,
       "commit": null,
-      "notes": "Director pick \"Just B (Recommended)\"; earlier \"queue it all yeah\".",
+      "notes": "Director pick \"Just B (Recommended)\"; earlier \"queue it all yeah\". Scope: all 10 accepted (lie = false claims + contradicted tags + hidden true items moved >1 m and never seen; live risk follows the read-out; bottle owned in the trunk). Category display-name fix (HUMAN INTEREST) rides here. Bagged story props return next take: confirmed.",
       "files_checked": null
     },
     {
