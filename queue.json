@@ -265,10 +265,28 @@
       "title": "A cop shows up after about a minute; get seen staging and your Heat rises",
       "spec": "specs/p1-cop-heat.md",
       "assigned": "Stringer · Build",
+      "merged": true,
+      "passes": false,
+      "commit": null,
+      "notes": "Prototype 1. Heat rail from the picked side-rails mockup; shows in third person too. Scope: all 8 accepted (arrival = car parks; thresholds re-fire; ring appears at once; TakeSignals.TapeConfiscated in Shared). Merged 2026-12-13: EditMode 10/10; pair picture OK. Fixed builders losing tuning refs (WorldLook, PropSet, RoadFlare). Default changed: kick-off does not drop held things -> p1-kickoff-release.",
+      "files_checked": null
+    },
+    {
+      "id": "p1-kickoff-release",
+      "batch": 1,
+      "areas": [
+        "shared",
+        "staging",
+        "recording",
+        "cops"
+      ],
+      "title": "Kicked off by the cop: you drop what you hold and lower the camcorder",
+      "spec": "specs/p1-kickoff-release.md",
+      "assigned": null,
       "merged": false,
       "passes": false,
       "commit": null,
-      "notes": "Prototype 1. Heat rail from the picked side-rails mockup; shows in third person too. Scope: all 8 accepted (arrival = car parks; thresholds re-fire; ring appears at once; TakeSignals.TapeConfiscated in Shared).",
+      "notes": "Gap from p1-cop-heat merge (default changed to avoid cross-area refs).",
       "files_checked": null
     },
     {
