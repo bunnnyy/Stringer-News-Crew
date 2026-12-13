@@ -33,6 +33,7 @@ stalls; you end with a fleet of vans, a newsroom and a detective on your trail.
 | Light | L / from the bag | Head torch (starter, weak, on/off), on-camera light, placeable light stands |
 | Grab | F / hold | Physics grab for the victim and scene objects (R.E.P.O.-style, weight matters); the grabbable part highlights under the aim dot |
 | Gaffer tape | G on held object | Freeze a prop/limb in place (GMod-style freeze) |
+| Drop | H | Drop what is in your hand where you stand (physics); LMB places it precisely instead |
 | Use item | Left mouse with an item in hand | Each item does its own thing anywhere: gas can pours where you aim, lighter lights it, prop places. No prompts |
 
 **Police scanner** - calls = code (what) + district (wealth multiplier) + urgency.
