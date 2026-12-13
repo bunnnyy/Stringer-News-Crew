@@ -16,7 +16,7 @@ design/concept.md (its sections are the tabs; Scope "Later" is the Later tab).
 | --- | --- | --- |
 | The user (director) | Pillars, designs, milestones; plays builds; reports bugs and ideas | anything |
 | Stringer · Manager | Decisions, final specs, queue order, areas, design doc, reviews, rules, memory, skills; for now also the bugs role | CLAUDE.md, PRODUCTION.md, Game/CLAUDE.md, queue.json (sole writer), specs/ (final), design/, memory, .claude/, bugs/, specs/drafts/bug-* |
-| Stringer · Mockups | The user's ideas: research, mockup pictures, the user's pick, draft spec | mockups/<topic>/, mockups/approved/, specs/drafts/mockup-* |
+| Stringer · Mockups | The user's ideas: research, mockup pictures, the user's pick, draft spec; keeps the art bible | mockups/<topic>/, mockups/approved/, specs/drafts/mockup-*, design/art-bible.md |
 | Stringer · Build | Builds items one at a time in the main checkout, drives the editor, ships | Game/, tools/, docs/PROGRESS.md |
 | Stringer · Tidy (weekly, starts once specs have shipped) | Memory tidy, shipped specs to specs/done/, report | memory, specs/done/, notes/ |
 | Reviewer (subagent, batch end only) | Fresh-eyes check against specs; read-only | nothing |
@@ -84,7 +84,7 @@ even when it quotes the user.
 - Between sessions: message by title. Reports to the Manager can also go in notes/<date>-<from>-<what>.md.
 
 ## Keeping things current
-- One home per fact: design -> design/concept.md; work order -> queue.json; how to work -> this file;
+- One home per fact: design -> design/concept.md; art rules -> design/art-bible.md; work order -> queue.json; how to work -> this file;
   production -> PRODUCTION.md; code rules -> Game/CLAUDE.md; quick reminders and turn-downs -> memory.
 - Edit in place. No history or "was changed from" wording in rules; git keeps history.
 - Keep files short by moving, never deleting: a fact leaves only once it lives in its full home.

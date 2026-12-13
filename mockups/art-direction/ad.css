@@ -1,0 +1,14 @@
+/* Art-direction style frames: the frame is the world at night (no viewfinder); the strip holds the palette and rules. */
+canvas.shot { position: absolute; inset: 0; width: 1920px; height: 1080px; image-rendering: pixelated; }
+.sheet { width: 1920px; background: #000; }
+.strip { display: flex; height: 640px; border-top: 6px solid #2c6fff; }
+.swatch { width: 760px; flex: none; padding: 28px 36px; background: #0d1a33; color: #fff; font-family: "Term"; font-size: 26px; }
+.swatch h2, .notes h2 { font-family: "Pixel"; font-size: 18px; color: #8fb6ff; margin: 0 0 16px; line-height: 1.4; }
+.chips { display: grid; grid-template-columns: repeat(6, 104px); gap: 8px; margin-bottom: 22px; }
+.chips i { display: block; height: 56px; border: 3px solid #000; }
+.swatch p { margin-bottom: 8px; line-height: 1.15; }
+.notes { flex: 1; padding: 28px 40px; background: #0d1a33; color: #fff; font-family: "Term"; font-size: 27px; line-height: 1.12; border-left: 4px solid #1d3466; }
+.notes b { color: #ffd08a; font-weight: normal; }
+.notes p { margin-bottom: 9px; }
+.mood { position: absolute; left: 40px; bottom: 40px; font-family: "Pixel"; font-size: 20px; color: #fff; background: rgba(0,0,0,.55); padding: 10px 14px; }
+canvas.dio { position: absolute; inset: 0; width: 1920px; height: 1080px; image-rendering: pixelated; }
