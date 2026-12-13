@@ -27,8 +27,7 @@ Size: big (feeds the grading rules).
 - Other camera tiers, audio, editing footage, replaying clips, battery drain.
 
 ## Done when
-- [ ] Rule test: screen area and off-centre from bounds corners (centred box, edge box, box behind camera).
-- [ ] PlayMode test: recording 3 s aimed at the victim gives 14-16 samples, each with the victim as a Tragedy subject.
+- [ ] Rule test: screen area and off-centre from bounds corners (centred box, box behind camera).
 - [ ] Screenshot beside the picked mockup (mockups/approved/p1-viewfinder-*), differences fixed or listed.
 
 ## Links

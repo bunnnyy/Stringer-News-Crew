@@ -37,8 +37,8 @@ phase (Golden or CopsOnScene) and camera tier quality (camcorder 0.8).
 - Money, stations, exclusivity, district wealth, audio quality, rivals, camera tiers above camcorder.
 
 ## Done when
-- [ ] Rule tests: one per bold rule above (size bands, centre, occlusion and Obstructed, steadiness and Shaky,
-  light and Dark, freshness, continuity and Fact-check, combo, best window, short clip, letter edges, tags).
+- [ ] Rule tests (a handful, not one per rule): a full sample score worked by hand; continuity + combo;
+  best window and short clip; letter edges and tags.
 
 ## Links
 - Design doc: design/concept.md "Video grading", "Staging" (Continuity & combos), "Cops & Heat".

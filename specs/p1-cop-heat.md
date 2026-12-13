@@ -29,8 +29,7 @@ Size: big (Heat rules).
 - Arrest, donuts, disguises, bribes, more cops, ambulance, the detective arc, a cop chasing the player.
 
 ## Done when
-- [ ] Rule tests: each gain rate, tape one-off, decay delay, the three thresholds, no Heat before arrival.
-- [ ] PlayMode test: with a fixed seed the cop arrives inside 50-70 s and the perimeter exists 10 s later.
+- [ ] Rule tests: gains and decay over a scripted 20 s; the three thresholds; no Heat before arrival.
 - [ ] Screenshot beside the picked Heat panel mockup, differences fixed or listed.
 
 ## Links

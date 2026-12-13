@@ -22,7 +22,7 @@ without a spec saying so.
 - Target: 60 fps (16.6 ms/frame) at 1080p output on a mid-range PC (GTX 1660 / RX 5600 class,
   6-core CPU, 16 GB RAM), with the pixel internal resolution at its default.
 - Main thread game code: 6 ms or less in a busy scene; physics 3 ms or less with the active ragdoll cap.
-- Status: proposed by the Manager, waiting for the director's OK.
+- Checked by the F3 overlay, the perf log in builds and one speed test in the full suite (p1-perf-probe).
 
 ## Shipping rhythm
 - At most one ship a day, only when something new is playable. The director may move or skip it.
@@ -41,6 +41,8 @@ without a spec saying so.
 4. Looks wrong.
 
 ## Proof sizes
+- **Lean by default.** The director: "dont overtest/overcheck stuff please, Goal is to get the game going".
+  Prove only what a spec's Done-when lists; never add extra tests or pictures; prototypes are throwaway.
 - **Small** (a look, text, one rule that touches no save, network or co-op state): one test or one picture.
 - **Big** (grading or Heat rules, saves, networked state, anything co-op): a test per rule it changes
   and a short look at the behaviour in play.

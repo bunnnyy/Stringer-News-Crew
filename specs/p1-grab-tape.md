@@ -1,6 +1,6 @@
 # Grab and gaffer tape (p1-grab-tape)
 Goal: the player physically drags things into place, feels their weight, and tapes them so they stay.
-Size: big (staging events feed Heat).
+Size: small (one rule test, one PlayMode test).
 
 ## Player sees / does
 - Aim the centre dot at a grabbable thing within 2.5 m and hold F: it is pulled to a point in front of you.
@@ -25,9 +25,8 @@ Size: big (staging events feed Heat).
 - Context actions (hold E), the hand truck/dolly, two-player carrying, throwing.
 
 ## Done when
-- [ ] Rule test: speed multiplier at 0.3 kg, 10 kg, 75 kg, 200 kg.
-- [ ] PlayMode test: a taped 10 kg crate is still within 1 cm of its spot after 2 s of physics.
-- [ ] PlayMode test: grab start raises one StagingAction(HandleProp); tape raises one StagingAction(Tape).
+- [ ] Rule test: speed multiplier at 0.3 kg, 75 kg, 200 kg.
+- [ ] PlayMode test: grab then tape a crate raises HandleProp then Tape, and the taped crate stays put for 2 s.
 
 ## Links
 - Design doc: design/concept.md "Mechanics & controls" (Grab, Gaffer tape), "Staging".

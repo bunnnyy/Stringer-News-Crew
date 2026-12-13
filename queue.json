@@ -9,6 +9,7 @@
     "world":     { "desc": "Street block greybox, crash set, fake lights, fog", "paths": ["Game/Assets/Prototype1/World/**", "Game/Assets/Prototype1/World.meta"] },
     "ui":        { "desc": "HUD pieces, results screen, UI styles", "paths": ["Game/Assets/Prototype1/UI/**", "Game/Assets/Prototype1/UI.meta"] },
     "render":    { "desc": "Pixel render feature, shaders, URP assets", "paths": ["Game/Assets/Prototype1/Render/**", "Game/Assets/Prototype1/Render.meta", "Game/Assets/Settings/**", "Game/Assets/Settings.meta"] },
+    "debug":     { "desc": "Frame-time overlay, perf log, speed tests", "paths": ["Game/Assets/Prototype1/Debug/**", "Game/Assets/Prototype1/Debug.meta"] },
     "shared":    { "desc": "Files most features touch: input actions, scenes, take flow, shared tuning", "paths": ["Game/Assets/InputSystem_Actions.inputactions", "Game/Assets/InputSystem_Actions.inputactions.meta", "Game/Assets/Scenes/**", "Game/Assets/Scenes.meta", "Game/Assets/Prototype1/Shared/**", "Game/Assets/Prototype1/Shared.meta"] },
     "project":   { "desc": "Packages, project settings, project-wide hard-limit tests, editor tools", "paths": ["Game/Packages/**", "Game/ProjectSettings/**", "Game/Assets/Prototype1.meta", "Game/Assets/Tests/**", "Game/Assets/Tests.meta", "Game/Assets/EditorTools/**", "Game/Assets/EditorTools.meta", "Game/.vsconfig"] },
     "tools":     { "desc": "Test runner, ship and build scripts, git hooks", "paths": ["tools/**", "docs/PROGRESS.md"] }
@@ -17,7 +18,7 @@
     {
       "id": "p1-pixel-render", "batch": 1, "areas": ["render", "project"],
       "title": "The pixel look: low-res image, chunky pixels, heavy fog, pixel size as a setting",
-      "spec": "specs/p1-pixel-render.md", "assigned": null,
+      "spec": "specs/p1-pixel-render.md", "assigned": "Stringer · Build",
       "merged": false, "passes": false, "commit": null,
       "notes": "Prototype 1 from design/concept.md 'MVP / prototype goal'. User: 'First batch = Prototype 1 from concept.md'.",
       "files_checked": null
@@ -63,6 +64,14 @@
       "title": "A cop shows up after about a minute; get seen staging and your Heat rises",
       "spec": "specs/p1-cop-heat.md", "assigned": null,
       "merged": false, "passes": false, "commit": null, "notes": "Prototype 1. Heat meter look comes from mockups/p1-viewfinder.", "files_checked": null
+    },
+    {
+      "id": "p1-perf-probe", "batch": 1, "areas": ["debug", "shared"],
+      "title": "Frame-time overlay (F3), a perf log in builds, and one speed test",
+      "spec": "specs/p1-perf-probe.md", "assigned": null,
+      "merged": false, "passes": false, "commit": null,
+      "notes": "User: 'Yes please' to adding speed tests and a frame-time log; 'dont overtest/overcheck stuff please, Goal is to get the game going'. One speed test only, full suite only.",
+      "files_checked": null
     },
     {
       "id": "p1-take-loop", "batch": 1, "areas": ["ui", "shared"],
